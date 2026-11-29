@@ -1,10 +1,10 @@
 # /bradfield-migration — Bradfield community conversation on migration
 
-Standalone single-page microsite presenting the **preliminary** results of the
-Bradfield community conversation on migration, run by the RadicalxChange
-Foundation with Nicolette Boele MP, Federal Member for Bradfield (online
-conversation open since 2 November 2026; priority vote at a community session
-on 3 November 2026).
+Standalone single-page microsite presenting the results of the Bradfield
+community conversation on migration, run by the RadicalxChange Foundation with
+Nicolette Boele MP, Federal Member for Bradfield (online conversation open from
+2 to 23 November 2026; priority vote at a community session on 3 November
+2026).
 
 Like the other migration results pages, this page shares **nothing** with the
 rest of the site: it does not extend `layouts/_base.njk`, and carries its own
@@ -28,49 +28,49 @@ light and dark modes.
 
 Its link-preview image is `src/site/assets/bradfield-migration-og.png`
 (1200×630, referenced by the `og:image` and `twitter:image` tags). It was
-rendered from the page's own fonts and copy: the boxed headline, "422 people
+rendered from the page's own fonts and copy: the boxed headline, "435 people
 took part", and two of the statements all three groups agreed with
 (statements 100 and 136). If the headline, the turnout or those statements change, regenerate
 it.
 
-## While the results are preliminary
+## Unlisted
 
 - The page carries `<meta name="robots" content="noindex">` and
   `eleventyExcludeFromCollections: true`, which keeps it out of the sitemap.
-  Remove both when the results are final.
 - It is not linked from /projects, the home page or anywhere else.
-- The status line reads "Preliminary results, data to 1:37pm AEDT, 18
-  November 2026". Update it with each new export.
-- The credit line, the Acknowledgement of Country (a placeholder for now) and
-  the "What happens next" line wait for the office's confirmation.
+- The status line reads "Completed, November 2026", with a dark dot: the
+  conversation closed on 23 November.
+- The Acknowledgement of Country in the footer is in the office's own words.
+  The credit line and the "What happens next" line wait for the office's
+  confirmation.
 
 ## What is counted
 
 - **Statements:** only the 339 statements people could vote on: 36 starter
-  statements and 303 written by people taking part. 214 others were held back
+  statements and 303 written by people taking part. 230 others were held back
   by the moderators before anyone else voted on them; they are not counted or
   shown.
-- **People:** the 422 people who voted on at least one of those statements,
-  casting 36,371 votes. Polis's own count (425) also includes 3 accounts whose
+- **People:** the 435 people who voted on at least one of those statements,
+  casting 37,913 votes. Polis's own count (438) also includes 3 accounts whose
   only votes were on their own held-back statements. The starter account never
   voted.
 - **Groups:** three, numbered left to right along the map. Polis finds two
   groups; inside its larger one, people split clearly on several questions (see
   "How we found three groups"), so the page shows that group as two: Group 1
-  "Migration works" (218 people), Group 2 "Works, but slower" (61) and Group 3 "Fewer,
-  chosen more carefully" (65, Polis's smaller group). As on the other migration
+  "Migration works" (222 people), Group 2 "Works, but slower" (66) and Group 3 "Fewer,
+  chosen more carefully" (66, Polis's smaller group). As on the other migration
   results pages, someone whose every vote was a pass is not placed in a group.
-  78 people are not in a group: 72 voted on too few statements for Polis to
-  place them, and 6 whom Polis placed (2 in its larger group, 4 in its smaller)
+  81 people are not in a group: 73 voted on too few statements for Polis to
+  place them, and 8 whom Polis placed (2 in its larger group, 6 in its smaller)
   never agreed or disagreed with any statement.
-- **Who stays in the groups:** 6 people voted on enough statements for Polis
+- **Who stays in the groups:** 8 people voted on enough statements for Polis
   to place them but cast nothing but passes. They count as taking part, but a
   pass doesn't show where someone stands, so they are in no group (Polis places
-  them because it reads a pass as halfway between agree and disagree). 4 more
-  cast only passes, on 1 to 5 statements, too few for Polis to place them. People who passed on most statements but agreed
+  them because it reads a pass as halfway between agree and disagree). 5 more
+  cast only passes, on 1 to 6 statements, too few for Polis to place them. People who passed on most statements but agreed
   or disagreed with at least one stay in their Polis groups: 6 grouped people
-  passed on at least 9 in 10 of the statements they voted on (5 in Group 3,
-  1 in Group 2), and their passes lower their group's figures; the notes say so
+  passed on at least 9 in 10 of the statements they voted on (4 in Group 3,
+  2 in Group 2), and their passes lower their group's figures; the notes say so
   and give an example. One person wrote 26 statements (8 of them open for
   voting) in one sitting and voted only on their own; they are in Group 2. Eight people's only vote was the
   agreement Polis records when someone adds a statement; they count as taking
@@ -81,7 +81,7 @@ it.
   many, on the priority cards too. The 7-in-10 bar applies before rounding, so a
   statement shown at 70% can still fall just short.
 - **Shared statements:** at least 70% agreement in all three groups, with at
-  least 10 voters in each: 12 statements, all listed in the fold under the
+  least 10 voters in each: 15 statements, all listed in the fold under the
   pairs. Group 2 voted on fewer of the later statements, so many fall below its
   10-voter floor. Each of the five pairs is titled by what all three groups
   back, and its halves are labelled "They disagree on" and "But all three
@@ -89,25 +89,23 @@ it.
   10+ voters in each group, a 30-point spread and a majority on one side.
 - **Statements where the groups took opposite sides:** at least one group's
   majority agreed and another group's majority disagreed (a group needs 8 or
-  more voters on a statement to take a side): 71 statements. The hover cards
+  more voters on a statement to take a side): 82 statements. The hover cards
   count each person's votes on these.
 - **Group names:** from the names ladder the migration results pages share,
   so a name means the same position on each of them.
 - **Group cards:** one per group, one under another, after the map. Groups 1
-  and 3 ("What sets them apart") show three statements most of the group
-  agreed with and far fewer of both other groups did (35% or less), ranked by
-  the gap to the nearer group, with every group's share, one per line. Only
-  four statements set Group 3 apart from both others, and three of them have
-  one writer, who also wrote a "But all three back" statement; Group 3's card
-  shows its top three, so that writer has three of the statements picked for
-  the page (cards, pairs and priority echoes; nobody else has more than two),
-  because the third is clearly the next best (a 42-point gap, against 28 for
-  the best statement by anyone else). Group 2's card, "Where they stand", has a
+  and 3 ("What sets them apart") show statements most of the group agreed with
+  and far fewer of both other groups did (35% or less), ranked by the gap to
+  the nearer group, with every group's share, one per line. Group 1's card
+  shows three. Only two statements set Group 3 apart from both others, so its
+  card shows those two, side by side. Group 2's card, "Where they stand", has a
   column for each neighbour it sides with (two statements each, 60%+ in both,
-  the other group 35% or less) and, across both, a statement it backs more than
-  both other groups on 20+ voters (statement 26). Each card's size is the
-  nearest simple fraction: 2 in 3, 1 in 6 and 1 in 5. RadicalxChange
-  chose them; the page's notes say so.
+  the other group 35% or less) and, across both, a statement it backs more
+  than both other groups, by at least 15 points on 20+ voters (statement 129).
+  No writer has more than two of the statements picked for the page (cards,
+  pairs and priority echoes). Each card's size is the nearest simple
+  fraction: 3 in 5, 1 in 5 and 1 in 5. RadicalxChange chose the statements;
+  the page's notes say so.
 - **Priority vote:** ballots that used fewer than 10 credits are set aside
   (there were none), names are matched ignoring capitals and spacing, and
   where someone voted more than once their last ballot counts: 49 voters. The
@@ -133,7 +131,7 @@ The map is one row along the main divide: the first principal component of
 the vote matrix, computed the way Polis does (centred on each statement's
 mean, missing votes left at the mean, and each person's projection scaled up
 by how few statements they voted on). Recomputed two-way groups agree with
-Polis's for 311 of 344 people; the people they differ on sit nearest the
+Polis's for 318 of 354 people; the people they differ on sit nearest the
 border, inside Polis's larger group. Near that border, Group 2's and Group 3's
 dots mix, because Polis places people using more than this one line.
 
@@ -160,17 +158,17 @@ and 2, which makes three. The split is found the way the stance analysis looks
 for stances: going along Polis's larger group from the border, cuts are tried
 every 1% from 20% to 80% of the group, and the cut is placed where the most
 statements flip (at least 65% agreeing on one side and at most 35% on the
-other, at least 10 voters a side, and z of at least 3.3). That gives 61 people
-(Group 2) and 25 statements; Group 2 voted on a median of 34 statements and
-Group 1 on 80. A permutation test puts the members of Polis's larger group in
+other, at least 10 voters a side, and z of at least 3.3). That gives 66 people
+(Group 2) and 26 statements; Group 2 voted on a median of 36 statements and
+Group 1 on 79. A permutation test puts the members of Polis's larger group in
 1,000 random orders (fixed seed) and runs the same search on each: no order
-finds more than 2 such statements, and 726 of the 1,000 find none. Earlier
+finds more than 2 such statements, and 668 of the 1,000 find none. Earlier
 versions of the page showed this as a closer look inside one group, with a
 dashed line, a bracket and a key; they are gone.
 
-Inside Group 3 the same search does find a split, but all 5 people in Group 3
+Inside Group 3 the same search does find a split, but all 4 people in Group 3
 who passed on at least 9 in 10 of their statements sit near the border, and
-the test counts a pass as not agreeing. Without them, only four statements
+the test counts a pass as not agreeing. Without them, only three statements
 split the group, too few to show it as two groups. The page's notes give every
 figure.
 
@@ -182,7 +180,7 @@ group, within 15 points), and asks whether the same people back both, allowing
 for people who agree with most things (a Mantel-Haenszel odds ratio across five
 strata of people's overall agreement; a pair passes with an odds ratio of at
 least 4, z of at least 3.3, 10+ backers, and 8+ backers in each of at least two
-groups). With three groups, 8 statements qualify, and the only pairs that pass
+groups). With three groups, 6 statements qualify, and the only pairs that pass
 say one thing in different words (social cohesion mattering more than
 migration numbers: statements 76, 227 and 235). None holds up as an alliance,
 so the page has no allies section, and the notes say so in one line.
@@ -191,7 +189,7 @@ so the page has no allies section, and the notes say so in one line.
 
 Hover-card examples follow the rule used on every Teals results page, applied
 across three groups. Each person's card shows up to three of their votes: one
-for each group they voted like. The candidates are the 71 statements where
+for each group they voted like. The candidates are the 82 statements where
 the groups took opposite sides, limited to those the person voted on the same
 way as that group. The card prefers, in order: a statement the person agreed
 with over one they disagreed with; the one that group most widely shared (the
@@ -222,13 +220,13 @@ same layout as on the other migration results pages.
   readers. The labels are white in both modes, so their small text keeps a
   fixed dark grey. The descriptions rest on
   statements 8 and 22 (Group 1), 30 and 3 (Group 2), and 3 and 177 (Group 3).
-  The turnout line adds how many are in a group: "· 344 in a group".
+  The turnout line adds how many are in a group: "· 354 in a group".
 - The circle reads "More than 7 in 10 in all three groups want housing and
   infrastructure to keep pace with population". It cites statement 103
   (governments planning housing and infrastructure for population growth
   before shortages emerge), which at least 73% of each group agreed with, on
-  21 or more voters in each; statement 100 says much the same, but its Group 2
-  figure rests on 17 people, and the first pair already shows it. It sits
+  22 or more voters in each; statement 100 says much the same, but its Group 2
+  figure rests on 20 people, and the first pair already shows it. It sits
   against the labels on the right and links to the
   agreement section (`#agree`). Its ring is in bands: Group 1's colour on top,
   Group 2's at the sides and Group 3's underneath. On phones it follows the
