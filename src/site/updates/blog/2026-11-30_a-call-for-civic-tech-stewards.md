@@ -5,25 +5,25 @@ date: "2026-11-30"
 title: "Reverse Alignment and Democracy: A Call for Civic Tech Stewards"
 postHeader: "Reverse Alignment and Democracy: A Call for Civic Tech Stewards"
 postAuthor: "RxC Team"
-description: "Results from our second Salon on Reverse Alignment: 21 participants, 607 responses, and a call for Civic Tech Stewards."
+description: "Results from our second Salon on Reverse Alignment, and a call for Civic Tech Stewards."
 ---
 
 Reverse Alignment is a big agenda: redesigning institutions so societies can harness AI safely and share its benefits. The hard part is knowing where to start. On November 24, our second Salon on Reverse Alignment took one pillar, democracy, and put that question to our community.
 
-Twenty-one participants gave 607 responses through Charlie Thompson's [Context Engine](https://contextengine.sh/about), typed, spoken or drafted by their own AI agents. Breakouts on pilots, power and participation then turned the answers into proposals. Charlie's full write-up is below.
+Twenty-one participants responded through Charlie Thompson's [Context Engine](https://contextengine.sh/about), in writing, by voice or through their own AI agents. Breakouts on pilots, power and participation then turned the answers into proposals. Charlie's full write-up is below.
 
 ## What we heard
 
-- **Start local.** Building trusted local civic capacity drew the widest agreement (15 of 19), and training local stewards to run civic AI tools topped the quadratic vote on projects for 2027.
+- **Start local.** Building trusted local civic capacity drew the widest agreement, and training local stewards to run civic AI tools topped the quadratic vote on projects for 2027.
 - **Build from the bottom up.** Both opinion groups preferred pilots driven by demand from civil society over pilots that need government approval.
-- **Power is the worry.** Corporate power concentration was the most-cited threat (83%), followed by AI's gains never reaching most people (56%), what Reverse Alignment calls productivity without prosperity.
-- **AI's role is contested.** Twelve participants were warmer to AI in democracy and eight were more doubtful that reform needs it. Most (74%) want to approve anything binding before an agent acts for them.
+- **Power is the worry.** Corporate power concentration was the most-cited threat, followed by AI's gains never reaching most people, what Reverse Alignment calls productivity without prosperity.
+- **AI's role is contested.** Participants split between those warmer to AI in democracy and those more doubtful that reform needs it. Most want to approve anything binding before an agent acts for them.
 
 ## Where to from here
 
-We read this as a call for Civic Tech Stewards: local people equipped to bring civic AI tools to their communities, backed by a network that shares what works. The session's responses now live in a group agent, or Kami, that can answer questions about them. Charlie's Agent Mirror evaluation is an early test of how well AI agents can speak for the people they represent.
+We read this as a call for Civic Tech Stewards: local people equipped to bring civic AI tools to their communities, backed by a network that shares what works. The session's responses now live in a [group agent](https://contextengine.sh/session/rxc-ra-2) that can answer questions about them, what Audrey Tang's [Civic AI](https://civic.ai/) project calls a [Kami](https://civic.ai/inside-the-kami/). Charlie's [Agent Mirror evaluation](https://github.com/AgalmicSoftware/context-engine/blob/main/docs/agent-fidelity.md) is an early test of how well AI agents can speak for the people they represent.
 
-To join a cohort of Civic Tech Stewards, or support one, fill in our onboarding form, [Pull Up a Chair](https://forms.gle/wTSxtACC4XDRbnwg9), and come to our [community call](/community/) on December 2.
+To join a cohort of Civic Tech Stewards, or support one, fill in our onboarding form, [Pull Up a Chair](https://forms.gle/wTSxtACC4XDRbnwg9), and come to our [community call](/community/).
 
 ---
 
@@ -31,7 +31,7 @@ To join a cohort of Civic Tech Stewards, or support one, fill in our onboarding 
 
 *Write-up by Charlie Thompson, [Context Engine](https://contextengine.sh/about)*
 
-<p><b>Reverse alignment</b> is the work of adapting institutions, norms, skills and governance so that societies can absorb AI safely and share its benefits.<sup><a href="#s1">1</a></sup> The <a href="https://luma.com/8fap6goj"><b>first RA salon</b></a> in August introduced grand challenges ranging from democracy to identity, provenance, and the value of data. Its participants expressed interest in future salons going deeper on specific topics, and concluded with open questions on trust, collaboration, and use of AI.<sup><a href="#s2">2</a></sup> The <a href="https://luma.com/6ls6lr33"><b>second RA salon</b></a>, hosted in November by <b>RadicalxChange</b>, focused on questions around democracy and AI.</p>
+<p><b>Reverse alignment</b> is the work of adapting institutions, norms, skills and governance so that societies can absorb AI safely and share its benefits.<sup><a href="#s1">1</a></sup> The <a href="https://luma.com/8fap6goj"><b>first RA salon</b></a>, hosted by <b>RadicalxChange</b> in August, introduced grand challenges ranging from democracy to identity, provenance, and the value of data. Its participants expressed interest in future salons going deeper on specific topics, and concluded with open questions on trust, collaboration, and use of AI.<sup><a href="#s2">2</a></sup> The <a href="https://luma.com/6ls6lr33"><b>second RA salon</b></a>, in November, focused on questions around democracy and AI.</p>
 
 <p><b>Context Engine</b> is an open-source toolkit for deliberation and negotiation in large groups (for people and AI agents). It builds on the pioneering work of Pol.is on sense-making and of RadicalxChange on quadratic voting, adding AI integrations (voice inputs and result synthesis) and privacy options via cryptography.<sup><a href="#s3">3</a></sup></p>
 
