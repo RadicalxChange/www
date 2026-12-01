@@ -10,7 +10,7 @@ description: "Results from our second Salon on Reverse Alignment, and a call for
 
 Reverse Alignment is a big agenda: redesigning institutions so societies can harness AI safely and share its benefits. The hard part is knowing where to start. On November 24, our second Salon on Reverse Alignment took one pillar, democracy, and put that question to our community.
 
-Twenty-one participants responded through Charlie Thompson's [Context Engine](https://contextengine.sh/about), in writing, by voice or through their own AI agents. Breakouts on pilots, power and participation then turned the answers into proposals. Charlie's full write-up is below.
+Twenty-one participants shared their views through [Context Engine](https://contextengine.sh/about), an open-source toolkit built by community member Charlie Thompson for discourse and negotiation within and between groups of humans and AI agents. Breakouts on pilots, power and participation then turned the answers into proposals. Charlie's full write-up is below, and you can also watch his [video summary](https://drive.google.com/file/d/1EkrhgGlFdnknu6W4ZP4gjEa03xWJzfUJ/view?usp=sharing).
 
 ## What we heard
 
@@ -21,7 +21,7 @@ Twenty-one participants responded through Charlie Thompson's [Context Engine](ht
 
 ## Where to from here
 
-We read this as a call for Civic Tech Stewards: local people equipped to bring civic AI tools to their communities, backed by a network that shares what works. The session's responses now live in a [group agent](https://contextengine.sh/session/rxc-ra-2) that can answer questions about them, what Audrey Tang's [Civic AI](https://civic.ai/) project calls a [Kami](https://civic.ai/inside-the-kami/). Charlie's [Agent Mirror evaluation](https://github.com/AgalmicSoftware/context-engine/blob/main/docs/agent-fidelity.md) is an early test of how well AI agents can speak for the people they represent.
+We read this as a call for Civic Tech Stewards: local people equipped to bring civic AI tools to their communities, backed by a network that shares what works. The session's responses now live in a [group agent](https://contextengine.sh/session/rxc-ra-2?open=agent) that can answer questions about them, what Audrey Tang's [Civic AI](https://civic.ai/) project calls a [Kami](https://civic.ai/inside-the-kami/). Charlie's [Agent Mirror evaluation](https://github.com/AgalmicSoftware/context-engine/blob/main/docs/agent-fidelity.md) is an early test of how well AI agents can speak for the people they represent.
 
 To join a cohort of Civic Tech Stewards, or support one, fill in our onboarding form, [Pull Up a Chair](https://forms.gle/wTSxtACC4XDRbnwg9), and come to our [community call](/community/).
 
