@@ -1,10 +1,10 @@
 # /warringah-migration — Warringah community conversation on migration
 
-Standalone single-page microsite presenting the **preliminary** results of the
+Standalone single-page microsite presenting the results of the
 Warringah community conversation on migration, run by the RadicalxChange
 Foundation with Zali Steggall OAM MP, Federal Member for Warringah (online
-conversation open since 30 October 2026; priority vote at a community session
-on 11 November 2026).
+conversation from 30 October 2026, final export 2 December 2026; priority vote
+at a community session on 11 November 2026).
 
 Like `/curtin-migration`, this page shares **nothing** with the rest of the
 site: it does not extend `layouts/_base.njk`, and carries its own `<style>`,
@@ -24,40 +24,42 @@ in text wherever it appears. The page has light and dark modes.
 
 Its link-preview image is `src/site/assets/warringah-migration-og.png`
 (1200×630, referenced by the `og:image` and `twitter:image` tags). It was
-rendered from the page's own fonts and copy: the boxed headline, "452 people
+rendered from the page's own fonts and copy: the boxed headline, "462 people
 took part", and the hero's three group labels and circle, laid out like the
 other three-group pages' images. If the headline, the turnout, the groups or
 the circle change, regenerate it.
 
-## While the results are preliminary
+## Live but unlinked
 
 - The page carries `<meta name="robots" content="noindex">` and
-  `eleventyExcludeFromCollections: true`, which keeps it out of the sitemap.
-  Remove both when the results are final.
+  `eleventyExcludeFromCollections: true`, which keeps it out of search engines
+  and the sitemap.
 - It is not linked from /projects, the home page or anywhere else.
-- The status line reads "Preliminary results, data to 6am AEDT, 18 November
-  2026". Update it with each new export.
+- The status line reads "Completed, December 2026", with a dark dot. The
+  results come from the final Polis export of 2 December 2026, 10:37am AEDT;
+  the last vote was cast on 29 November. The turnout line runs from 30 October
+  to 2 December 2026, the export's date.
 - The credit line and the "What happens next" line wait for the office's
   confirmation. The Acknowledgement of Country in the footer is the office's own
   wording, word for word in two paragraphs.
 
 ## What is counted
 
-- **Statements:** only the 155 statements people could vote on: 36 starter
-  statements, 46 added by the moderators during the conversation, and 73
-  written by residents. 331 others were removed by the moderators before
+- **Statements:** only the 156 statements people could vote on: 36 starter
+  statements, 46 added by the moderators during the conversation, and 74
+  written by residents. 333 others were removed by the moderators before
   anyone else voted on them; they are not counted or shown.
-- **People:** the 452 people who voted on at least one of those statements,
-  casting 23,944 votes. Polis's own count (468) also includes the moderator
+- **People:** the 462 people who voted on at least one of those statements,
+  casting 24,358 votes. Polis's own count (478) also includes the moderator
   account and 15 accounts whose only votes were on their own removed
   statements.
 - **Groups:** three, numbered left to right along the map (the rule for
   every results page where one of Polis's groups splits clearly). Polis
   found two groups, without the moderator account. The larger is
-  Group 1 "Migration works" (245 people). The other splits clearly on
+  Group 1 "Migration works" (251 people). The other splits clearly on
   several questions (see "How we found three groups"), so the page shows it as
-  Group 2 "Fewer, but flexible" (96) and Group 3 "Fewer, chosen more carefully"
-  (24), the people at its far end. 87 people aren't in a group: 84 voted on too few statements to be
+  Group 2 "Fewer, but flexible" (98) and Group 3 "Fewer, chosen more carefully"
+  (24), the people at its far end. 89 people aren't in a group: 86 voted on too few statements to be
   placed, and 3 others never agreed or disagreed with anything (every vote
   they cast was a pass). Polis places those 3, because it reads a pass as
   halfway between agree and disagree, but a pass doesn't show where someone
@@ -113,7 +115,7 @@ The map is one row along the main divide: the first principal component of
 the vote matrix, computed the way Polis does (centred on each statement's
 mean, missing votes left at the mean, and each person's projection scaled up
 by how few statements they voted on). Recomputed groups agree with Polis's two
-for 353 of 365 people. The dots are drawn as rounded heaps: taking people from
+for 363 of 373 people. The dots are drawn as rounded heaps: taking people from
 left to right, each dot drops near its true place on the line and settles in
 the lowest free spot up to three dot widths to its left or 1.25 to its right,
 paying for every step it moves sideways (a spot's cost is its height plus 0.9
@@ -124,7 +126,7 @@ Groups 2 and 3 most of all. Maps under 640px wide use smaller dots and let them 
 widths to the left at 0.6, so phone piles are less steep. This was chosen over
 a dot histogram, a swarm and two packed bubbles. Each
 group's label sits above the tallest heap in two lines, its name with its
-colour dot and then "Group 1 · 245 people", centred on its own heap (the 10th
+colour dot and then "Group 1 · 251 people", centred on its own heap (the 10th
 to 90th percentile of its dots) and nudged apart where two would touch. Where
 the names can't fit side by side, the labels fall back to "Group 1" with the
 count under it; maps under 640px wide show "Group 1", "Group 2" and "Group 3"
@@ -144,14 +146,15 @@ voters in each part and a two-proportion z of at least 3.3 (two-sided
 p < .001). The split with the most such statements wins. Inside the smaller
 group (Polis's group 0) that gives 24 people (Group 3) and seven statements, with at
 least 21 voters in each part; cuts every 1% give the same split. A
-permutation test checks for luck: 1,000 random orders of the same 120 people
+permutation test checks for luck: 1,000 random orders of the same 122 people
 (`random.Random(2026)` shuffling a list sorted by participant id), searched
-the same way, never produced more than two such statements, and 890 produced
+the same way, never produced more than two such statements, and 882 produced
 none. The typical person in each of Groups 2 and 3 voted on 53 statements. No
-dot rolls across the cut (`DATA.cut`, halfway between the last of the 96 and
+dot rolls across the cut (`DATA.cut`, halfway between the last of the 98 and
 the first of the 24), and no line is drawn. Inside Group 1 the same search
-finds only one statement, and random orders find one or more in 73 of 1,000,
-so it isn't split. The test for unlikely allies, with its
+finds only two statements (11 and 27). Random orders find two in only 1 of
+1,000, but two statements are too few to show it as two groups, so it isn't
+split. The test for unlikely allies, with its
 entry rule applied across the three groups (10+ voters and 30-70% agreeing in
 every group, within 15 points), leaves only one statement, so there is no pair
 to test. The page's notes give every figure.
@@ -189,7 +192,7 @@ The page is built on the Curtin template, including its rem-based width
 
 The hero follows the results pages' common format: on the
 right, one label per group instead of quote cards, and no at-a-glance row
-below. Each label gives the group's size ("Group 1 · 245 people"), its name and
+below. Each label gives the group's size ("Group 1 · 251 people"), its name and
 one line, under about 10 words, from the group's own defining statements, and
 links to its group card (`#group-1` to `#group-3`). Each link sits in its own
 list item (`<div role="listitem">`), so it keeps its link role, and the labels'
@@ -199,7 +202,7 @@ links to the agreement section (`#agree`). It reads "More than 3 in
 4 in all three groups want transport, schools and healthcare planned ahead"
 (statement 39: 85%, 88% and 77%, with 20+ voters in every group), and its ring
 is in bands: Group 1's colour on top, Group 2's at the sides and Group 3's
-underneath. The turnout line adds how many people are in a group ("· 365 in a
+underneath. The turnout line adds how many people are in a group ("· 373 in a
 group"). Under the headline, the intro shared by every results page sits in
 its own paragraph, word for word, styled like the
 finding sentence below it and one paragraph gap above it. Both run the full
@@ -222,8 +225,8 @@ Some things differ from the Curtin page:
   follow the window height, the hero fills the first screen with its content
   centred, and the buttons stay on one row on wide layouts and stack at full
   width on phones. The page sets only `--h1-fit`. With 20px text the buttons
-  end at 787 of 966 (1728×966), 589 of 720 (1280×720), 662 of 820 (1180×820)
-  and 624 of 700 (1024×700), with the turnout line on the first screen too,
+  end at 787 of 966 (1728×966), 606 of 720 (1280×720), 667 of 820 (1180×820)
+  and 584 of 700 (1024×700), with the turnout line on the first screen too,
   and the labels and circle stay on the first screen at every laptop size. On
   phones the labels and circle follow the text.
 - The map's height follows the highest pile, so it grows on narrow screens,
