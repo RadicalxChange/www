@@ -10,7 +10,7 @@ description: "Results from our second Salon on Reverse Alignment, and a call for
 
 Reverse Alignment is a big agenda: redesigning institutions so societies can harness AI safely and share its benefits. The hard part is knowing where to start. On November 24, our second Salon on Reverse Alignment took one pillar, democracy, and put that question to our community.
 
-Twenty-one participants shared their views through [Context Engine](https://contextengine.sh/about), an open-source toolkit built by community member Charlie Thompson for discourse and negotiation within and between groups of humans and AI agents. Breakouts on pilots, power and participation then turned the answers into proposals. Charlie's full write-up is below, and you can also watch his [video summary](https://drive.google.com/file/d/1EkrhgGlFdnknu6W4ZP4gjEa03xWJzfUJ/view?usp=sharing).
+Twenty-one participants shared their views through [Context Engine](https://contextengine.sh/about), an open-source toolkit built by community member Charlie Thompson for discourse and negotiation within and between groups of humans and AI agents. Breakouts on pilots, power and participation then turned the answers into proposals. Charlie's full write-up and a short video summary are below.
 
 ## What we heard
 
@@ -30,6 +30,8 @@ To join a cohort of Civic Tech Stewards, or support one, fill in our onboarding 
 ## Process, results, next steps
 
 *Write-up by Charlie Thompson, [Context Engine](https://contextengine.sh/about)*
+
+<p><iframe src="https://drive.google.com/file/d/1EkrhgGlFdnknu6W4ZP4gjEa03xWJzfUJ/preview" title="Video summary of the Salon by Charlie Thompson" style="width:100%;aspect-ratio:16/9;border:0" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></p>
 
 <p><b>Reverse alignment</b> is the work of adapting institutions, norms, skills and governance so that societies can absorb AI safely and share its benefits.<sup><a href="#s1">1</a></sup> The <a href="https://luma.com/8fap6goj"><b>first RA salon</b></a>, hosted by <b>RadicalxChange</b> in August, introduced grand challenges ranging from democracy to identity, provenance, and the value of data. Its participants expressed interest in future salons going deeper on specific topics, and concluded with open questions on trust, collaboration, and use of AI.<sup><a href="#s2">2</a></sup> The <a href="https://luma.com/6ls6lr33"><b>second RA salon</b></a>, in November, focused on questions around democracy and AI.</p>
 
