@@ -24,18 +24,19 @@ pairs scripts, with a short block of additions.
 
 It tells one story, in this order: the open conversation (the map with the
 three groups along the line and a "Where would you sit?" tool, a card for
-each group, then what all three
-share: the count of shared statements, two uncommon-ground pairs and all 22
-in a fold); the priority vote, which points the same way (one ranked list of
+each group, then the starting conditions all three share: the count of
+shared statements, two uncommon-ground pairs and all 22 in a fold); the priority vote, which points the same way (one ranked list of
 all 13 conditions, by net votes); what the small groups said, in residents'
 own words; the community's seven principles, each with where it came up in
 the open conversation, the priority vote and the small groups; how it worked
 (who took part, then one list of who did what); what happens next; and, at
 the bottom, the independence and partner credits and the notes. The hero
-states the finding (residents split on whether, and share the terms), so the
-sections that follow can show the split first, then what the groups share,
-then the vote and the small groups pointing the same way, and end on the
-principles residents made of it. Each section opens with a line that hands on
+keeps two layers apart: where residents stand (three groups, which differ on
+whether they want a data centre here at all) and where they meet (the
+starting conditions all three share). The sections that follow show the
+split first, then the starting conditions the groups share, then the vote
+and the small groups pointing the same way, and end on the principles
+residents made of it. Each section opens with a line that hands on
 from the one before. The order is logical, not the order things happened:
 the vote came first, in the first online sessions, so the page says it
 "points the same way", never that it followed the discussion. Backgrounds
@@ -45,16 +46,21 @@ The headline is "What Southern Highlands residents said about data centres".
 An earlier headline spoke of setting the terms, which could be read as the
 language of a deal. The lede: "After years of fighting proposals it never
 asked for, most recently a gas-powered data centre near Moss Vale, the
-Southern Highlands got on the front foot. Most residents who took part are
+Southern Highlands asked residents first. Most residents who took part are
 sceptical of a data centre here, and many don't want one at all. But
-together they set out the terms any proposal would have to meet before they
-would consider it." "Many don't want one at all" rests on the four
+whatever their view, they agree on the starting conditions any proposal
+would have to meet before they would even consider it. Meeting them would
+not mean a yes." "Many don't want one at all" rests on the four
 outright-no statements: 35 of the 54 people who voted on at least one agreed
-with at least one. The first sentence is the partners' framing, not a
-finding. The last says what meeting the terms gets a proposal, residents'
-consideration, and stops short of their support, which would contradict the
-line that the work is not evidence of support or consent. The lede names no
-terms: the principles section gives them in the community's own words. If a
+with at least one. The first sentence sets the scene, not a finding; "asked
+residents first" matches the line that opens What happens next. The last
+two say what meeting the starting conditions gets a proposal, residents'
+consideration, and no more: the conditions are necessary, not enough, and
+many in Not here would still say no. Don't write that they would "bring
+residents to the table", and don't drop "Meeting them would not mean a yes":
+support would contradict the line that the work is not evidence of support
+or consent. The lede names no conditions: the principles section gives them
+in the community's own words. If a
 list ever returns, back every item with a statement most of all three groups
 agreed with or a top-seven priority-vote condition. A smaller line under the
 buttons gives the dates and turnout, as on the other results pages
@@ -80,6 +86,17 @@ happens next".
   short names. Fewer boxes and shadows: space and thin rules group things
   instead. Labels in quiet grey text, not pills. Every section opens the same
   way: the heading, then its text underneath.
+- One name for the shared ground. In its own sentences the page calls what
+  all three groups share "the starting conditions": in the hero, the turning
+  point after the group cards ("They agree on what would have to come
+  first"), the vote's heading, the principles' heading and lead, the closing
+  line and the share text. Residents' statements, the ballot wording, theme
+  titles from the team's synthesis and the partner's independence lines keep
+  their own words ("terms", "conditions").
+- The question. The open conversation asked for reactions to a possible data
+  centre. What would have to come first is what the pilot set out to find
+  from those reactions, the vote and the small groups, so the page presents
+  it as the pilot's question, never as the prompt every participant answered.
 - Words the page avoids in its own sentences: "accept" (it read as the
   community giving in; residents' quotes keep their own words),
   "counter-offer" (it implies a negotiation the pilot was not part of),
@@ -90,10 +107,10 @@ happens next".
   this wording the same everywhere. The 48 delegates is the partner's
   figure; 37 of them voted in the priority vote.
 - The page has no section addressed to developers and no funding ask. The
-  next-step line names developers alongside governments ("Bringing community
-  terms like these to the table with governments and developers is the next
-  step in giving community voice real power.") and must not claim the pilot
-  did this. If a developer-facing section ever returns, don't credit
+  next-step line names developers alongside governments ("Bringing starting
+  conditions like these to the table with governments and developers, before
+  a proposal is made, is the next step in giving community voice real
+  power.") and must not claim the pilot did this. If a developer-facing section ever returns, don't credit
   residents with the project team's own words ("good for good developers"
   came from the draft model's rationale column).
 - The pilot ran alongside community opposition to the proposed gas plant and
@@ -145,15 +162,23 @@ happens next".
   measure the new longest line and set the
   cqi value to 96 divided by its width in em. There is no minimum size,
   because a floor would push the longest line out of a narrow phone column.
-- Screens under 45em tall get a smaller headline and lede, and screens under
-  36em tall a smaller lede still. The heights are in em, so they also catch
-  a taller window read at a larger text size.
+- The lede is 1.3rem on wide screens. Screens under 46.5em tall get a
+  smaller headline and lede (1.16rem), and screens under 38em tall a smaller
+  lede still (1.02rem). The heights are in em, so they also catch a taller
+  window read at a larger text size. Two-column windows up to 68.75em wide
+  give the lede a little more of the width (columns 1.2 to 1, a 36px gap).
+  These were tuned when the lede grew by about a fifth: a sweep of 216
+  window sizes at a 16px text size found nothing that fit before and
+  overflows now. At 20px, two-column windows under about 1100px wide were
+  already too narrow for the hero to fit one screen at most heights; the
+  stacked layout starts at 900px whatever the text size.
 - The hero buttons have slightly less side padding than the Curtin sheet's,
   so the two sit side by side in a 1440px window at a 20px text size.
 - The hero's right column holds one label per group (its count, name and a
-  one-line description, linking to its card) and the circle, which sits
-  against the labels and covers no text. On phones the circle follows the
-  labels. The labels have no caption: the turnout line under the buttons
+  one-line description, linking to its card) under a small heading, "Where
+  they stand", and the circle under its own, "Where they meet". The circle
+  and its heading sit against the labels and cover no text. On phones they
+  follow the labels. The labels have no caption: the turnout line under the buttons
   says how many people are in a group ("104 in a group").
 - Check any hero change at these sizes: 1728×966 with a 20px default text
   size, 1440×790 (at 16px and at 20px), 1536×730, 1366×650, 1024×700 and a
@@ -345,12 +370,16 @@ happens next".
 - "Where would you sit?" is the Curtin page's tool. Its button opens a strip
   in the map card that asks ten statements one at a time (agree, disagree or
   pass). After six agree or disagree answers a "You" dot appears on the map,
-  with a soft band for the uncertainty. At the end it names the closest
-  group, or both groups when the answer lands near the line between them, and
-  a visitor who agreed with statement 8 also gets the common-ground line
-  ("Like more than 3 in 4 people in every group, you want a say in whether
-  and how data centres proceed."). Nothing is sent or stored: the script
-  makes no requests and uses no storage.
+  with a soft band for the uncertainty. The result has two parts, like the
+  hero. "Where you stand" names the closest group, or both groups when the
+  answer lands near the line between them. "Where you meet the others"
+  follows for a visitor who agreed with statement 8 or 23, the two shared
+  statements among the ten: "Like more than 3 in 4 people in every group, you
+  want:" and the one or two they agreed with, each with the agreement ring,
+  worded as on the principle cards ("a say in whether and how data centres
+  proceed", "cooling that doesn't compete with the town water supply"). A
+  visitor who agreed with neither gets the first part only. Nothing is sent
+  or stored: the script makes no requests and uses no storage.
   - The statements are picked by rule, not by testing for accuracy: the
     seven starter statements most closely linked to the map position
     (Pearson's r, among statements with 35 or more grouped voters): 22, 1, 0,
@@ -379,7 +408,8 @@ happens next".
   - `#wwys-data` holds the statements, the fit (intercept, weights and the
     averages used for skipped statements), the boundaries, margin and band,
     the six-answer minimum, the group names with the hero labels'
-    descriptions and the common-ground line. The strip's markup, styles and script are
+    descriptions and `meet` (the lead and the short wording of statements 8
+    and 23). The strip's markup, styles and script are
     the Curtin page's, changed only to name groups with their colour dots
     and to say "closest to" or "between". The map shares its scale through
     `window.__mapLayout` and `window.__mapHooks`, so the dot sits on the same
@@ -408,9 +438,12 @@ happens next".
   groups agreed with. A statement can be compared only with at least 5
   voters in Open, if it's done well and 10 in each of the other two; 75 of
   the 179 statements had that many. In every group, most people backed at
-  least three in four of the shared statements they voted on. The count
-  opens "What all three share" in large type ("22 statements won at least 70%
-  support in all three groups."), then a line on what uncommon ground is.
+  least three in four of the shared statements they voted on. The turning
+  point after the group cards, "They agree on what would have to come first",
+  opens with the count in large type, marked with the agreement ring ("22
+  statements won at least 70% support in all three groups."). Then "People
+  who took part wrote 18 of them" (the other four, 8, 15, 23 and 30, are
+  starter statements) and a line on what uncommon ground is.
   The two pairs are its examples, and
   one fold after the pairs lists all 22, strongest first (by the lowest of
   the three groups' shares, then the average). With two groups the same rule
@@ -433,8 +466,9 @@ happens next".
   statement has the highest share in its least supportive group: 71 and 80
   (90%) and 22 and 23 (88%). 1 and 56 (87.5%) and 13 and 15 (71%) are left
   out, and their statements stay in the fold. The pairs sit inside the open
-  conversation, under "What all three share". Each split shows a gap of at
-  least 40 points between two groups.
+  conversation, under "They agree on what would have to come first". Each
+  split shows a gap of at least 40 points between two groups, and each
+  agreeing side carries the agreement ring.
   The dumbbells show all three groups, with one dot split into slices where
   shares tie, as on the Curtin page.
 - Priority vote (quadratic voting): 39 ballots exported. One empty ballot is
@@ -449,7 +483,7 @@ happens next".
   tie where nets tie (=2nd and =10th), the better-backed condition first.
   The notes state this rule. Order ties by this rule only, never by hand: an
   order that suits the story is special pleading.
-- The section ("The guardrails and requirements residents prioritised") is
+- The section ("The starting conditions residents put first") is
   one ranked list of all 13 conditions: one bar per condition, scaled to the
   top net vote, with its net votes only. Most voters backed most conditions,
   so per-row backing added little; the notes give the range instead (every
@@ -466,7 +500,7 @@ happens next".
   by theme only, since its closest statement is 33, an ongoing share of the
   value, and the pair's is 80, strengthen the community hosting it.) The
   caption explains the vote in three steps: 37 of the 48 delegates each had
-  99 credits for or against 13 conditions the project team drafted; each
+  99 credits for or against 13 possible conditions for any proposal; each
   extra vote on the same condition costs more; and the vote ranked
   conditions without asking whether a data centre should go ahead. How the
   team drafted the conditions is in the notes. The rows say "net votes" and
@@ -518,7 +552,13 @@ happens next".
   both halves of the process's position, whether and on what terms, in
   residents' own vote. Its ring shows the groups' colours: Not here on top,
   Worried, not settled at the sides, Open, if it's done well underneath.
-  `/projects` gives the statement's overall figure, 92% (45 of 49).
+  `/projects` gives the statement's overall figure, 92% (45 of 49), and
+  counts the priority vote as the page does (37 ballots).
+- The agreement ring. The circle's ring, small, marks ground all three
+  groups share wherever the page shows it: beside the 22, on each pair's
+  agreeing side, on the principle cards' open conversation lines and in the
+  tool's "Where you meet the others". It marks nothing else, so a reader
+  learns it once.
 - The seven principles appear word for word as Highlands Homegrown Economy
   publishes the Southern Highlands Model (the "Why" graphic on its project
   page, read 16 November 2026), with each description's first letter
@@ -528,18 +568,22 @@ happens next".
   Power"); the 26 October media release used earlier wording and called the
   fifth principle "Shared Value". The model's dollar benchmark is
   deliberately left out. The principles come after the small groups, as what
-  residents made of the evidence; their lead reads "Whether or not they want
-  a data centre here, all three groups back the same terms. Residents turned
-  them into seven principles." The cards' evidence rows show where the terms
-  came up: the open conversation, the priority vote and the small groups.
+  residents made of the evidence, under "The same starting conditions,
+  wherever residents were asked"; their lead reads "Whether or not they want
+  a data centre here, all three groups back the same starting conditions.
+  Residents turned them into seven principles." The cards' evidence rows show
+  where the conditions came up: the open conversation, the priority vote and
+  the small groups.
   The tags on the small-group themes, the vote rows and the pairs use the
   same three heading names, placing each item under the heading it plainly
   asks for (two themes fit none and have no tag).
 - What happens next opens with why the pilot matters: "Communities are
   usually asked too late, after the key choices are made. This pilot asked
-  residents first." It names the representatives once, in the photo caption;
-  its next paragraph says the community presented its principles to them,
-  "pictured below", word for word as before. The closing line leads into the
+  residents first." (The hero's first sentence ends the same way.) It names
+  the representatives once, in the photo caption; its next paragraph says the
+  community presented its principles to them, "pictured below", and that
+  they gave the seven principles in-principle support, so the support can't
+  be read as support for a data centre. The closing line leads into the
   asks, and "Thank you, Southern Highlands." closes the text. The data links
   sit once, at the end of "About this pilot"; the footer credits the photos,
   and the independence box names the partners and their roles.
