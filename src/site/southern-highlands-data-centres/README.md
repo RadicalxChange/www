@@ -49,19 +49,22 @@ fighting proposals it never asked for, most recently a gas-powered data
 centre near Moss Vale. This pilot asked a different question: what would any
 proposal have to meet before residents would even consider it? Most who took
 part are sceptical of a data centre here, and many don't want one at all.
-But whatever their view, they agree on the starting conditions. Meeting them
-would not mean a yes." "Many don't want one at all" rests on the four
+But whatever their view, they agree on some starting conditions. Meeting
+them would not mean a yes." "Many don't want one at all" rests on the four
 outright-no statements: 35 of the 54 people who voted on at least one agreed
 with at least one. The first sentence sets the scene, not a finding. The
 second says what the pilot asked, outright, so no reader has to guess:
 earlier openings ("got on the front foot", "asked residents first")
 described a change of stance, from defence to attack or consultation before
 a build, and that invited the reading that the pilot was a step towards a
-yes. The last two say where residents stand and where they meet, and what
-meeting the starting conditions gets a proposal: residents' consideration,
-and no more. The conditions are necessary, not enough, and many in Not here
-would still say no. Don't write that they would "bring residents to the
-table", and don't drop "Meeting them would not mean a yes": support would
+yes. The last three say where residents stand and where they meet, and
+what meeting the starting conditions gets a proposal: residents'
+consideration, and no more. It says "some" because the groups share some
+conditions, not all: 22 of the 75 statements that could be compared won at
+least 70% support in all three groups. The conditions are necessary, not
+enough, and many in Not here would still say no. Don't write that they
+would "bring residents to the table", and don't drop "Meeting them would
+not mean a yes": support would
 contradict the line that the work is not evidence of support or consent. The lede names no conditions: the principles section gives them
 in the community's own words. If a
 list ever returns, back every item with a statement most of all three groups
@@ -90,10 +93,10 @@ happens next".
   instead. Labels in quiet grey text, not pills. Every section opens the same
   way: the heading, then its text underneath.
 - One name for the shared ground. In its own sentences the page calls what
-  all three groups share "the starting conditions": in the hero, the turning
-  point after the group cards ("They agree on what would have to come
-  first"), the vote's heading, the principles' heading and lead, the closing
-  line and the share text. Residents' statements, the ballot wording, theme
+  all three groups share "starting conditions": in the hero ("some starting
+  conditions"), the turning point after the group cards ("They agree on what
+  would have to come first"), the vote's heading, the principles' heading
+  and lead, the closing line and the share text. Residents' statements, the ballot wording, theme
   titles from the team's synthesis and the partner's independence lines keep
   their own words ("terms", "conditions").
 - The question. The hero says it outright: "what would any proposal have to
