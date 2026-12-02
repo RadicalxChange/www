@@ -48,7 +48,6 @@ eleventyExcludeFromCollections: true
   --hzn-bg:#E6E9F2; --hzn-ink:#2B3A6E; --org-office:#1F6FB8; --org-res:#D9762B;
   --sky1:#9CB2D8; --sky2:#E7B08A; --sky3:#F4C892; --hero-ink:#101629; --hero-on:#FFFFFF;
   --m1:#8C9CC7; --m2:#6476AA; --m3:#46578C; --m4:#2B3A6E; --m5:#141B3C;
-  --draft-h:2.3rem;
   --display:"CO Display","Archivo Black","Archivo",Arial,sans-serif;
   --text:"CO Sans","Archivo",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
   --serif:"CO Serif","Source Serif 4",Georgia,serif;
@@ -105,9 +104,6 @@ a{color:inherit}
 .pill{display:inline-block;font-family:var(--text);font-weight:600;font-size:.9rem;line-height:1;background:var(--night);color:#fff;border-radius:99px;padding:.38rem .75rem .4rem}
 q{quotes:"\201C" "\201D"}
 
-.draft{background:var(--night);color:#F3F5FA;font-size:.9rem;line-height:1.35}
-.draft .wrap{padding-top:.55rem;padding-bottom:.55rem;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
-.draft b{background:var(--amber);color:#141B3C;border-radius:99px;padding:.06rem .6rem;font-weight:600}
 /* ---------- hero: the sky, the ranges, the boxed headline, one label per group and the circle ---------- */
 
 .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 64%,var(--sky3) 100%);color:var(--hero-ink);padding-bottom:var(--ridge-h);--ridge-h:clamp(64px,8.5vw,136px)}
@@ -125,7 +121,8 @@ q{quotes:"\201C" "\201D"}
 .hero h1 .box{display:inline-block;background:var(--water);color:#fff;padding:.02em .2em .1em;margin:.1em 0 .12em -.2em;border-radius:.08em}
 .hero .sub{max-width:31rem;font-weight:600}
 .hero .turnout{font-size:.95rem;font-weight:600}
-.hero .turnout span{display:inline-block}
+.hero .sub a{color:inherit;text-decoration:underline;text-decoration-thickness:.07em;text-underline-offset:.18em}
+.hero .sub a:hover{text-decoration-thickness:.13em}
 .hero .btn.solid{background:var(--hero-ink);color:var(--hero-on);border-color:var(--hero-ink)}
 .hero .btn.line{color:var(--hero-ink);border-color:var(--hero-ink)}
 .actions{display:flex;gap:14px;flex-wrap:wrap}
@@ -484,8 +481,6 @@ details.fine .arows{margin-top:14px}
 @media (max-width:900px){
   @container (max-width:30rem){ .hero .actions{flex-direction:column;align-items:stretch} .hero .btn{justify-content:center} }
 }
-/* This page only: the draft line sits above the hero too, so the hero's first screen leaves room for it. */
-@media (min-width:901px){ .hero{min-height:calc(100svh - 3.4rem - var(--draft-h))} }
 /* ---------- what we heard: four lines, each pointing into the page ---------- */
 
 .dawn{background:var(--dawn)}
@@ -584,16 +579,15 @@ details.fine .arows{margin-top:14px}
     <div class="right"><span class="status done"><i></i>Completed, October 2026</span><a class="btn" href="mailto:info@radicalxchange.org?subject=Coloradans%20on%20a%20changing%20climate">Contact the team</a></div>
   </div>
 </div>
-<div class="draft" role="note"><div class="wrap"><b>Draft</b><span>For the Office of Climate Preparedness and Disaster Recovery to review. Please don’t share yet.</span></div></div>
 <header class="hero" id="top">
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-text">
-        <h1><span class="ln">Coloradans put</span><span class="ln"><span class="box">water first</span></span></h1>
-        <p class="sub intro">To help shape the update to Colorado’s Climate Preparedness Roadmap, the state’s Office of Climate Preparedness and Disaster Recovery and RadicalxChange asked residents how a changing climate is affecting them and what the state should do first.</p>
+        <h1><span class="ln">Coloradans put</span> <span class="ln"><span class="box">water first</span></span></h1>
+        <p class="sub intro">To help shape the update to <a href="https://www.colorado.gov/governor/sites/default/files/2023-12/Colorado%20Climate%20Preparedness%20Roadmap_Low%20Resolution%20%281%29.pdf">Colorado’s Climate Preparedness Roadmap</a>, the state’s Office of Climate Preparedness and Disaster Recovery and RadicalxChange asked residents how a changing climate is affecting them and what the state should do first.</p>
         <p class="sub">The people who took part don’t agree on how much has changed. They do agree on what comes first: water, and getting Colorado ready.</p>
         <div class="actions"><a class="btn solid" href="#heard">See what people said</a><a class="btn line" href="#priorities">The priorities people chose</a></div>
-        <p class="turnout"><span>67 people online, September to October 2026&nbsp;·</span> <span>a live online session, October 7</span></p>
+        <p class="turnout">September to October 2026</p>
       </div>
       <div class="cards">
         <div class="glabels" role="list" aria-label="The two groups">
@@ -609,8 +603,7 @@ details.fine .arows{margin-top:14px}
 <main>
 <section class="block dawn heard" id="heard" aria-labelledby="heard-h">
   <div class="wrap">
-    <div class="head side"><h2 id="heard-h">What we heard</h2>
-      <p class="head-line">Four things to take away from the online conversation and the live online session.</p></div>
+    <div class="head"><h2 id="heard-h">What we heard</h2></div>
     <ol class="heard-list"><li><span class="hn" aria-hidden="true">1</span><div class="hb"><p class="hl">People differ on how much has changed.</p><p class="hd">One group is already losing summer days to smoke and heat. The other says daily life hasn’t changed much and expects their community to adapt.</p></div><a class="hgo" href="#groups">The two groups<span aria-hidden="true"> ↓</span></a></li><li><span class="hn" aria-hidden="true">2</span><div class="hb"><p class="hl">Both want Colorado ready.</p><p class="hd">Most in both groups backed investing in infrastructure built for future conditions, and both rejected putting day-to-day problems ahead of the next 10 to 30 years.</p></div><a class="hgo" href="#topic-ready">Getting ready<span aria-hidden="true"> ↓</span></a></li><li><span class="hn" aria-hidden="true">3</span><div class="hb"><p class="hl">Water comes first.</p><p class="hd">More than 4 in 5 in both online groups called water supply the most crucial issue Colorado will face, and using water more efficiently topped the priority vote by a wide margin.</p></div><a class="hgo" href="#topic-water">The water findings<span aria-hidden="true"> ↓</span></a></li><li><span class="hn" aria-hidden="true">4</span><div class="hb"><p class="hl">The hard questions are about fairness.</p><p class="hd">Who should use less water, who pays to get ready, and who carries the most risk are all still open.</p></div><a class="hgo" href="#open-use">What’s still open<span aria-hidden="true"> ↓</span></a></li></ol>
   </div>
 </section>
@@ -735,7 +728,7 @@ details.fine .arows{margin-top:14px}
     <div>
       <h2 id="next-h">What happens next</h2>
       <p>The Office is using what residents said, alongside its wider engagement across Colorado, in the update to the state’s Climate Preparedness Roadmap, due in December.</p>
-      <div class="actions"><a class="btn solid" href="https://climatepreparedness.colorado.gov/colorados-climate-preparedness-roadmap">About the Roadmap</a><a class="btn line" href="#top">Back to the top</a></div>
+      <div class="actions"><a class="btn solid" href="https://www.colorado.gov/governor/office-climate-preparedness-and-disaster-recovery">About the Roadmap</a><a class="btn line" href="#top">Back to the top</a></div>
     </div>
     <div class="sticker2" aria-hidden="true"><div><b>Thank you, Colorado</b></div></div>
   </div>

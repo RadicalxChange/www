@@ -19,14 +19,17 @@ the Office, but it is deliberately kept out of sight:
   it is not in `/sitemap.xml`;
 - it has no `data-pagefind-body`, so site search does not index it;
 - nothing links to it: it is not in `/projects/` (`_data/projects.yaml`,
-  `projects/*.md`), on the home page or in the menus;
-- a "Draft" bar under the breadcrumb says it is for the Office to review.
+  `projects/*.md`), on the home page or in the menus.
 
-Before it is listed publicly: remove the draft bar (`.draft`) and the noindex
-meta, add a link-preview image like the migration pages'
-(`/assets/<page>-og.png`, with `og:image` and `twitter:image`), decide on a
-projects entry, and update "What happens next" once the Roadmap is published
-(it says the update is due in December).
+Before it is listed publicly: remove the noindex meta, add a link-preview
+image like the migration pages' (`/assets/<page>-og.png`, with `og:image` and
+`twitter:image`), decide on a projects entry, and update "What happens next"
+once the Roadmap is published (it says the update is due in December).
+
+Links to the state: the hero links "Colorado's Climate Preparedness Roadmap"
+to the December 2023 Roadmap (PDF on colorado.gov), and the closing "About the
+Roadmap" button goes to the Office's page on colorado.gov. Point both at the
+updated Roadmap once it is out.
 
 ## Build
 
