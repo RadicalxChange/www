@@ -881,6 +881,11 @@ details.terms{margin-top:36px}
 #groups .legend{margin:0 0 22px}
 .terms .rest-list .s{grid-column:2;display:flex;flex-wrap:wrap;gap:2px 18px;text-align:left;white-space:normal;color:var(--muted)}
 .glance .photos{grid-template-columns:1fr}
+
+/* the story order: net votes only in the vote, white principle cards on the tint, lead rows for the vote and how it worked */
+@media (min-width:900.01px){ .qv li{grid-template-columns:3rem minmax(0,1.5fr) minmax(0,1fr) 4.4rem} }
+#principles .tcard,#principles .tseventh{background:var(--paper)}
+#priorities .lead-row,#how .lead-row{margin-bottom:36px}
 </style>
 </head>
 <body>
@@ -907,7 +912,7 @@ details.terms{margin-top:36px}
       <div>
         <h1><span class="nw">What Southern Highlands</span> <span class="nw">residents said about</span> <span class="nw">data centres</span></h1>
         <p class="sub">After years of fighting proposals it never asked for, most recently a gas-powered data centre near Moss Vale, the Southern Highlands got on the front foot. Most residents who took part are sceptical of a data centre here, and many don’t want one at all. But together they set out <b>the terms</b> any proposal would have to meet before they would consider&nbsp;it.</p>
-        <div class="actions"><a class="btn solid" href="#voices">See what residents said</a><a class="btn line" href="#next">What happens next</a></div>
+        <div class="actions"><a class="btn solid" href="#groups">See what residents said</a><a class="btn line" href="#next">What happens next</a></div>
         <p class="turnout"><span>September and October 2026 ·</span> <span><b>157 people</b> took part</span></p>
       </div>
       <div class="cards-col pos-col">
@@ -924,102 +929,6 @@ details.terms{margin-top:36px}
 </header>
 
 <main>
-<section class="glance" aria-label="At a glance">
-  <div class="wrap">
-    <div class="photos">
-      <figure><img src="/assets/southern-highlands/forum-hall.jpg" width="1600" height="1066" alt="A full community hall in Mittagong, with residents facing a speaker at a lectern."><figcaption>The report-back forum in Mittagong, 25 October 2026.</figcaption></figure>
-    </div>
-    <div class="threads">
-      <div class="threads-head"><h2 class="threads-h">The same terms, wherever residents were asked</h2><div class="threads-leads"><p class="threads-lead">Residents split three ways on whether a data centre belongs here. But all three groups back the same terms, and those terms came up wherever residents were asked: in the small groups, the priority vote and the open conversation. Residents turned them into seven principles, and meeting them would not guarantee a yes.</p></div></div>
-      <div class="threads-grid">
-        <article class="tcard"><h3>A real say</h3><div class="tc-prin"><p><b>Community leadership.</b> Support community decision-making about priorities and use of funds.</p><p><b>Transparent and accountable.</b> Share the full picture from the start, including what kind of computing is planned, with ongoing independent checks backed by enforceable rules.</p></div>
-          <dl class="tc-ev"><div><dt><a href="#voices">Small groups</a></dt><dd>Clear information and a real voice: 7 of 10 groups.</dd></div><div><dt><a href="#priorities">Priority vote</a></dt><dd>Independent checks on pollution and noise came fourth.</dd></div><div><dt><a href="#groups">Open conversation</a></dt><dd>More than 3 in 4 in every group want a say in whether and how data centres proceed.</dd></div></dl></article>
-        <article class="tcard"><h3>Protections</h3><div class="tc-prin"><p><b>Clean and green.</b> Run the data centre on clean energy and protect our local environment.</p><p><b>Smart water.</b> Water recycling and cooling tech that does not compete for town water or compromise water quality.</p></div>
-          <dl class="tc-ev"><div><dt><a href="#voices">Small groups</a></dt><dd>Protecting air, water, quiet and nature was the top theme: 8 of 10 groups.</dd></div><div><dt><a href="#priorities">Priority vote</a></dt><dd>Clean power came first, and water recycling tied for second with the widest backing.</dd></div><div><dt><a href="#groups">Open conversation</a></dt><dd>More than 3 in 4 in every group want cooling that doesn’t compete with the town water supply.</dd></div></dl></article>
-        <article class="tcard"><h3>Lasting value</h3><div class="tc-prin"><p><b>Fair share.</b> An ongoing share of benefits, including a permanent endowment for future generations.</p><p><b>Circular and local economy.</b> High quality, long-term local jobs including Aboriginal-identified roles, and bring compute, water, power and heat into local industry.</p></div>
-          <dl class="tc-ev"><div><dt><a href="#voices">Small groups</a></dt><dd>A community-controlled fund, independent of council: 7 of 10 groups.</dd></div><div><dt><a href="#priorities">Priority vote</a></dt><dd>An ongoing benefit, not a single payment, tied for second. Long-term local jobs came fifth.</dd></div><div><dt><a href="#groups">Open conversation</a></dt><dd>More than 3 in 4 in every group want a community investment fund.</dd></div></dl></article>
-      </div>
-      <p class="tseventh"><b>Respect diversity.</b> Accept that some community members may still oppose or question the project.</p>
-      <p class="threads-note">This is a non-statutory pilot, and the findings are intended to inform public discussion and policy development. This work is independent of the data centre’s proponent and does not assume that any development should proceed. It should not be cited by any proponent, consultant or party to proceedings as evidence of community support for, or consent to, a particular development.</p>
-    </div>
-  </div>
-</section>
-
-<section class="block tint" id="why" aria-labelledby="why-h">
-  <div class="wrap">
-    <div class="lead-row">
-      
-      <div class="head">
-        <h2 id="why-h">Communities are usually asked too&nbsp;late</h2>
-      </div>
-      <div class="deal-lead">
-        <p>Big projects, from data centres to renewable energy zones, usually reach a community after the key choices are made. Polls and planning processes ask people to react, and too often they work best for people who are well off or well educated. They rarely offer independent evidence, or time to say what matters, what must be protected and what a project would have to give back.</p>
-        <p>This pilot asked those questions first and set out to hear a wider range of voices. It did not ask residents to endorse a data centre. An informed no is as valid as a conditional yes.</p>
-      </div>
-    </div>
-    <div class="sub-head how-sub"><h3>How it worked</h3></div>
-    <div class="how-grid"><div class="how-main"><p class="who"><b>Who took part.</b> Delegates were invited, not chosen at random. We sought a broad cross-section of the community, especially voices often missing from consultation: First Nations people, young people and people with lived experience of disadvantage. We also sought people close to the issue, from environmental advocates, including people opposed to data centres, to business owners and the local IT sector. We reached them through community connectors, not-for-profits, business chambers and environmental groups. It was not designed to be a demographically representative sample. Sessions ran at lunchtime and in the evening so working parents could join.</p><ol class="flow2"><li><span class="fig">48</span><div><p><b>Invited delegates.</b> Five sessions: four online in September and one in person on 20 October. They heard independent evidence first.</p><ol class="flow2-sub"><li><span class="fig">10</span><p>small groups, nine online and one in person, talked through what matters here and what to ask for.</p></li><li><span class="fig">37</span><p>of the 48 delegates set priorities in the quadratic vote.</p></li></ol></div></li><li><span class="fig">157</span><div><p><b>Alongside, open to anyone.</b> People joined the open conversation online. They voted agree, disagree or pass on statements, and wrote 146 of their own.</p></div></li><li><span class="fig">160+</span><div><p><b>Where it came together.</b> Residents came to the forum in Mittagong on 25 October, and anyone could come. They heard and discussed the model and the results with their local, state and federal representatives.</p></div></li></ol><p class="flow-note">People could take part in more than one of these, so the numbers overlap.</p></div><div class="how-photos"><figure><img src="/assets/southern-highlands/forum-method.jpg" width="1200" height="800" alt="Jess Scully of RadicalxChange presents the method and results to the forum." loading="lazy"><figcaption>Jess Scully of RadicalxChange presents the method and results.</figcaption></figure><figure><img src="/assets/southern-highlands/forum-the-what.jpg" width="1200" height="800" alt="Phil Freeman of Regen Labs speaks beside a slide showing the Community Investment Fund and four pathways." loading="lazy"><figcaption>Phil Freeman of Regen Labs presents the draft model.</figcaption></figure></div></div>
-  </div>
-</section>
-
-
-<section class="block" id="voices" aria-labelledby="voices-h">
-  <div class="wrap">
-    <div class="lead-row">
-      <p class="eyebrow">The small groups</p>
-      <div class="head">
-        <h2 id="voices-h">In their own words</h2>
-      </div>
-      <p class="deal-lead">In ten small groups, nine online and one in person, residents talked about the challenges and joys of regional life, what matters here and what to ask for. Seven themes came up in at least half of the groups.</p>
-    </div>
-    <div class="voices">
-      <article class="voice feature" data-n="8"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i></span><span class="v-c"><b>8 of 10</b> small groups</span></p><h3>Protect air, water, quiet and nature<span class="thread">Protections</span></h3><div class="v-qs"><q>We have platypus in the Wingecarribee River that are already struggling and endangered.</q><q>We love the Southern Highlands because it’s so green, and it’s such a nice natural kind of space.</q><q>Remember that noise is cumulative, emissions are cumulative.</q></div></article>
-      <article class="voice" data-n="7"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i></i></span><span class="v-c"><b>7 of 10</b> small groups</span></p><h3>A community-controlled fund, independent of council<span class="thread">Lasting value</span></h3><div class="v-qs"><q>Some sort of a community trust arrangement, where some funding goes in on a continuous basis from the revenue stream of the developer.</q></div></article>
-      <article class="voice" data-n="7"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i></i></span><span class="v-c"><b>7 of 10</b> small groups</span></p><h3>Clear information and a real voice<span class="thread">A real say</span></h3><div class="v-qs"><q>Where does it actually go to? Who listens?</q></div></article>
-      <article class="voice" data-n="6"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i></i><i></i></span><span class="v-c"><b>6 of 10</b> small groups</span></p><h3>The real decisions sit with the state, not council</h3><div class="v-qs"><q>They’re state significant developments, and the decisions are made in Macquarie Street.</q></div></article>
-      <article class="voice" data-n="5"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i></i><i></i><i></i></span><span class="v-c"><b>5 of 10</b> small groups</span></p><h3>Renewable energy as a baseline<span class="thread">Protections</span></h3><div class="v-qs"><q>If it’s not renewable, there’s no opportunity there. That’s baseline.</q></div></article>
-      <article class="voice" data-n="5"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i></i><i></i><i></i></span><span class="v-c"><b>5 of 10</b> small groups</span></p><h3>Get on the front foot and set our own terms<span class="thread">A real say</span></h3><div class="v-qs"><q>We’re open for business still, and we’re open for investment, and we’re just looking for the right people to fill these boxes that we’re ticking.</q></div></article>
-      <article class="voice" data-n="5"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i></i><i></i><i></i></span><span class="v-c"><b>5 of 10</b> small groups</span></p><h3>Strong local skills, but stretched volunteers</h3><div class="v-qs"><q>We have local people ready to deliver the work, not just watch it.</q></div></article>
-    </div>
-    <p class="voices-also">Four more themes each came up in four groups: an ongoing share instead of a one-off payment, funding for the Southern Highlands Innovation Precinct master plan, food security, and an ongoing role for First Nations people in governance.</p>
-  </div>
-</section>
-
-<section class="block tint" id="priorities" aria-labelledby="prio-h">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">The priority vote, using quadratic voting</p>
-      <h2 id="prio-h">The guardrails and requirements residents prioritised</h2>
-    </div>
-    <div class="how">
-      <div class="costs" aria-hidden="true">
-        <div class="cost"><div class="sq s1"><i></i></div><p><b>1 vote</b><br>1 credit</p></div>
-        <div class="cost"><div class="sq s4"><i></i><i></i><i></i><i></i></div><p><b>2 votes</b><br>4 credits</p></div>
-        <div class="cost"><div class="sq s9"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p><b>3 votes</b><br>9 credits</p></div>
-      </div>
-      <p class="cap">The project team drafted 13 possible conditions for any proposal, drawing on research from around the world and local interviews. In the first online sessions, 37 of the 48 delegates each had 99 credits to spend for or against them. This is quadratic voting: each extra vote on the same condition costs more, so the totals show what people care about most. The vote ranked conditions. It did not ask whether a data centre should go ahead.</p>
-    </div>
-    <p class="finding" id="ranking">Clean power came first. Water recycling, an ongoing share and independent checks followed.</p>
-    <p class="qv-cap">Bars show net votes: votes for, minus votes against. Most voters backed every condition.</p>
-    <ol class="qv" id="qv" aria-label="All 13 conditions, ranked by net votes">
-      <li data-q="clean"><span class="r">1</span><p class="t">Run the data centre on clean, renewable energy. <span class="thread">Protections</span></p><div class="qv-bar" aria-hidden="true"><i style="width:100.0%"></i></div><p class="qv-n"><b>+126</b><span class="vh"> net votes</span></p><p class="qv-b"><b>33</b> of 37 backed it</p></li>
-      <li data-q="water"><span class="r">=2</span><p class="t">Use cooling systems that recycle their own water, instead of taking water the town needs. <span class="thread">Protections</span></p><div class="qv-bar" aria-hidden="true"><i style="width:78.6%"></i></div><p class="qv-n"><b>+99</b><span class="vh"> net votes</span></p><p class="qv-b"><b>36</b> of 37 backed it</p></li>
-      <li data-q="ongoing"><span class="r">=2</span><p class="t">Make sure any benefit is ongoing, not a single payment — and give the community a real, binding say in how it's spent. <span class="thread">Lasting value</span></p><div class="qv-bar" aria-hidden="true"><i style="width:78.6%"></i></div><p class="qv-n"><b>+99</b><span class="vh"> net votes</span></p><p class="qv-b"><b>35</b> of 37 backed it</p></li>
-      <li data-q="checks"><span class="r">4</span><p class="t">Have an independent group check and publish how much pollution and noise the site produces, and what it does to people's health. <span class="thread">A real say</span></p><div class="qv-bar" aria-hidden="true"><i style="width:73.8%"></i></div><p class="qv-n"><b>+93</b><span class="vh"> net votes</span></p><p class="qv-b"><b>35</b> of 37 backed it</p></li>
-      <li data-q="jobs"><span class="r">5</span><p class="t">Create long-term local jobs and training — not just short-term work during construction. <span class="thread">Lasting value</span></p><div class="qv-bar" aria-hidden="true"><i style="width:65.9%"></i></div><p class="qv-n"><b>+83</b><span class="vh"> net votes</span></p><p class="qv-b"><b>31</b> of 37 backed it</p></li>
-      <li data-q="compute"><span class="r">6</span><p class="t">Share some of the data centre's computing power with schools, researchers and businesses — to grow a tech and research hub with local jobs and training that come with it. <span class="thread">Lasting value</span></p><div class="qv-bar" aria-hidden="true"><i style="width:61.1%"></i></div><p class="qv-n"><b>+77</b><span class="vh"> net votes</span></p><p class="qv-b"><b>32</b> of 37 backed it, 1 opposed</p></li>
-      <li data-q="nature"><span class="r">7</span><p class="t">Protect local plants and animals — including species already at risk of dying out — and the places they live. <span class="thread">Protections</span></p><div class="qv-bar" aria-hidden="true"><i style="width:60.3%"></i></div><p class="qv-n"><b>+76</b><span class="vh"> net votes</span></p><p class="qv-b"><b>34</b> of 37 backed it</p></li>
-      <li data-q="heat"><span class="r">8</span><p class="t">Reuse the data centre's waste heat for local benefit — for example, to heat greenhouses for local farms. <span class="thread">Lasting value</span></p><div class="qv-bar" aria-hidden="true"><i style="width:58.7%"></i></div><p class="qv-n"><b>+74</b><span class="vh"> net votes</span></p><p class="qv-b"><b>33</b> of 37 backed it, 1 opposed</p></li>
-      <li data-q="rules"><span class="r">9</span><p class="t">Set rules for how the data centre looks and where it's built, to protect the Highlands' rural character. <span class="thread">Protections</span></p><div class="qv-bar" aria-hidden="true"><i style="width:53.2%"></i></div><p class="qv-n"><b>+67</b><span class="vh"> net votes</span></p><p class="qv-b"><b>31</b> of 37 backed it, 1 opposed</p></li>
-      <li data-q="sixweeks"><span class="r">=10</span><p class="t">Demand at least six weeks to respond to any proposal — time to get organised, understand it, and put in a real submission. <span class="thread">A real say</span></p><div class="qv-bar" aria-hidden="true"><i style="width:51.6%"></i></div><p class="qv-n"><b>+65</b><span class="vh"> net votes</span></p><p class="qv-b"><b>34</b> of 37 backed it, 1 opposed</p></li>
-      <li data-q="tourism"><span class="r">=10</span><p class="t">Don't let this damage the tourism and farming we already have — protect the industries that are already here. <span class="thread">Protections</span></p><div class="qv-bar" aria-hidden="true"><i style="width:51.6%"></i></div><p class="qv-n"><b>+65</b><span class="vh"> net votes</span></p><p class="qv-b"><b>33</b> of 37 backed it, 1 opposed</p></li>
-      <li data-q="infra"><span class="r">12</span><p class="t">Instead of deciding case by case, put benefit money straight into fixing rundown local infrastructure and restoring nature. <span class="thread">Lasting value</span></p><div class="qv-bar" aria-hidden="true"><i style="width:44.4%"></i></div><p class="qv-n"><b>+56</b><span class="vh"> net votes</span></p><p class="qv-b"><b>29</b> of 37 backed it, 2 opposed</p></li>
-      <li data-q="custodians"><span class="r">13</span><p class="t">Give Traditional Custodians a real, paid role in decisions about this project — not just a token consultation. <span class="thread">A real say</span></p><div class="qv-bar" aria-hidden="true"><i style="width:43.7%"></i></div><p class="qv-n"><b>+55</b><span class="vh"> net votes</span></p><p class="qv-b"><b>27</b> of 37 backed it, 3 opposed</p></li>
-    </ol>
-    <p class="qv-echo">In the open conversation, most people in every group agreed with five of the top six.</p>
-  </div>
-</section>
-
 <section class="block" id="groups" aria-labelledby="groups-h">
   <div class="wrap">
     <div class="lead-row">
@@ -1098,13 +1007,104 @@ details.terms{margin-top:36px}
   </div>
 </section>
 
+<section class="block tint" id="priorities" aria-labelledby="prio-h">
+  <div class="wrap">
+    <div class="lead-row">
+      <p class="eyebrow">The priority vote, using quadratic voting</p>
+      <div class="head">
+        <h2 id="prio-h">The guardrails and requirements residents prioritised</h2>
+      </div>
+      <p class="deal-lead">The priority vote points the same way. Five of its top six conditions match statements that most people in every group of the open conversation agreed with.</p>
+    </div>
+    <div class="how">
+      <div class="costs" aria-hidden="true">
+        <div class="cost"><div class="sq s1"><i></i></div><p><b>1 vote</b><br>1 credit</p></div>
+        <div class="cost"><div class="sq s4"><i></i><i></i><i></i><i></i></div><p><b>2 votes</b><br>4 credits</p></div>
+        <div class="cost"><div class="sq s9"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p><b>3 votes</b><br>9 credits</p></div>
+      </div>
+      <p class="cap">The project team drafted 13 possible conditions for any proposal, drawing on research from around the world and local interviews. In the first online sessions, 37 of the 48 delegates each had 99 credits to spend for or against them. This is quadratic voting: each extra vote on the same condition costs more, so the totals show what people care about most. The vote ranked conditions. It did not ask whether a data centre should go ahead.</p>
+    </div>
+    <p class="finding" id="ranking">Clean power came first. Tied for second were the themes of the two pairs above: an ongoing benefit for the host community and water recycling.</p>
+    <p class="qv-cap">Bars show net votes: votes for, minus votes against. Most voters backed every condition.</p>
+    <ol class="qv" id="qv" aria-label="All 13 conditions, ranked by net votes">
+      <li data-q="clean"><span class="r">1</span><p class="t">Run the data centre on clean, renewable energy. <span class="thread">Protections</span></p><div class="qv-bar" aria-hidden="true"><i style="width:100.0%"></i></div><p class="qv-n"><b>+126</b><span class="vh"> net votes</span></p></li>
+      <li data-q="water"><span class="r">=2</span><p class="t">Use cooling systems that recycle their own water, instead of taking water the town needs. <span class="thread">Protections</span></p><div class="qv-bar" aria-hidden="true"><i style="width:78.6%"></i></div><p class="qv-n"><b>+99</b><span class="vh"> net votes</span></p></li>
+      <li data-q="ongoing"><span class="r">=2</span><p class="t">Make sure any benefit is ongoing, not a single payment — and give the community a real, binding say in how it's spent. <span class="thread">Lasting value</span></p><div class="qv-bar" aria-hidden="true"><i style="width:78.6%"></i></div><p class="qv-n"><b>+99</b><span class="vh"> net votes</span></p></li>
+      <li data-q="checks"><span class="r">4</span><p class="t">Have an independent group check and publish how much pollution and noise the site produces, and what it does to people's health. <span class="thread">A real say</span></p><div class="qv-bar" aria-hidden="true"><i style="width:73.8%"></i></div><p class="qv-n"><b>+93</b><span class="vh"> net votes</span></p></li>
+      <li data-q="jobs"><span class="r">5</span><p class="t">Create long-term local jobs and training — not just short-term work during construction. <span class="thread">Lasting value</span></p><div class="qv-bar" aria-hidden="true"><i style="width:65.9%"></i></div><p class="qv-n"><b>+83</b><span class="vh"> net votes</span></p></li>
+      <li data-q="compute"><span class="r">6</span><p class="t">Share some of the data centre's computing power with schools, researchers and businesses — to grow a tech and research hub with local jobs and training that come with it. <span class="thread">Lasting value</span></p><div class="qv-bar" aria-hidden="true"><i style="width:61.1%"></i></div><p class="qv-n"><b>+77</b><span class="vh"> net votes</span></p></li>
+      <li data-q="nature"><span class="r">7</span><p class="t">Protect local plants and animals — including species already at risk of dying out — and the places they live. <span class="thread">Protections</span></p><div class="qv-bar" aria-hidden="true"><i style="width:60.3%"></i></div><p class="qv-n"><b>+76</b><span class="vh"> net votes</span></p></li>
+      <li data-q="heat"><span class="r">8</span><p class="t">Reuse the data centre's waste heat for local benefit — for example, to heat greenhouses for local farms. <span class="thread">Lasting value</span></p><div class="qv-bar" aria-hidden="true"><i style="width:58.7%"></i></div><p class="qv-n"><b>+74</b><span class="vh"> net votes</span></p></li>
+      <li data-q="rules"><span class="r">9</span><p class="t">Set rules for how the data centre looks and where it's built, to protect the Highlands' rural character. <span class="thread">Protections</span></p><div class="qv-bar" aria-hidden="true"><i style="width:53.2%"></i></div><p class="qv-n"><b>+67</b><span class="vh"> net votes</span></p></li>
+      <li data-q="sixweeks"><span class="r">=10</span><p class="t">Demand at least six weeks to respond to any proposal — time to get organised, understand it, and put in a real submission. <span class="thread">A real say</span></p><div class="qv-bar" aria-hidden="true"><i style="width:51.6%"></i></div><p class="qv-n"><b>+65</b><span class="vh"> net votes</span></p></li>
+      <li data-q="tourism"><span class="r">=10</span><p class="t">Don't let this damage the tourism and farming we already have — protect the industries that are already here. <span class="thread">Protections</span></p><div class="qv-bar" aria-hidden="true"><i style="width:51.6%"></i></div><p class="qv-n"><b>+65</b><span class="vh"> net votes</span></p></li>
+      <li data-q="infra"><span class="r">12</span><p class="t">Instead of deciding case by case, put benefit money straight into fixing rundown local infrastructure and restoring nature. <span class="thread">Lasting value</span></p><div class="qv-bar" aria-hidden="true"><i style="width:44.4%"></i></div><p class="qv-n"><b>+56</b><span class="vh"> net votes</span></p></li>
+      <li data-q="custodians"><span class="r">13</span><p class="t">Give Traditional Custodians a real, paid role in decisions about this project — not just a token consultation. <span class="thread">A real say</span></p><div class="qv-bar" aria-hidden="true"><i style="width:43.7%"></i></div><p class="qv-n"><b>+55</b><span class="vh"> net votes</span></p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" id="voices" aria-labelledby="voices-h">
+  <div class="wrap">
+    <div class="lead-row">
+      <p class="eyebrow">The small groups</p>
+      <div class="head">
+        <h2 id="voices-h">In their own words</h2>
+      </div>
+      <p class="deal-lead">In ten small groups, nine online and one in person, residents talked about the challenges and joys of regional life, what matters here and what to ask for. Seven themes came up in at least half of the groups. The three raised most often, in seven or eight groups each, come back to the same terms.</p>
+    </div>
+    <div class="voices">
+      <article class="voice feature" data-n="8"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i></span><span class="v-c"><b>8 of 10</b> small groups</span></p><h3>Protect air, water, quiet and nature<span class="thread">Protections</span></h3><div class="v-qs"><q>We have platypus in the Wingecarribee River that are already struggling and endangered.</q><q>We love the Southern Highlands because it’s so green, and it’s such a nice natural kind of space.</q><q>Remember that noise is cumulative, emissions are cumulative.</q></div></article>
+      <article class="voice" data-n="7"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i></i></span><span class="v-c"><b>7 of 10</b> small groups</span></p><h3>A community-controlled fund, independent of council<span class="thread">Lasting value</span></h3><div class="v-qs"><q>Some sort of a community trust arrangement, where some funding goes in on a continuous basis from the revenue stream of the developer.</q></div></article>
+      <article class="voice" data-n="7"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i></i></span><span class="v-c"><b>7 of 10</b> small groups</span></p><h3>Clear information and a real voice<span class="thread">A real say</span></h3><div class="v-qs"><q>Where does it actually go to? Who listens?</q></div></article>
+      <article class="voice" data-n="6"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i></i><i></i></span><span class="v-c"><b>6 of 10</b> small groups</span></p><h3>The real decisions sit with the state, not council</h3><div class="v-qs"><q>They’re state significant developments, and the decisions are made in Macquarie Street.</q></div></article>
+      <article class="voice" data-n="5"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i></i><i></i><i></i></span><span class="v-c"><b>5 of 10</b> small groups</span></p><h3>Renewable energy as a baseline<span class="thread">Protections</span></h3><div class="v-qs"><q>If it’s not renewable, there’s no opportunity there. That’s baseline.</q></div></article>
+      <article class="voice" data-n="5"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i></i><i></i><i></i></span><span class="v-c"><b>5 of 10</b> small groups</span></p><h3>Get on the front foot and set our own terms<span class="thread">A real say</span></h3><div class="v-qs"><q>We’re open for business still, and we’re open for investment, and we’re just looking for the right people to fill these boxes that we’re ticking.</q></div></article>
+      <article class="voice" data-n="5"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i></i><i></i><i></i></span><span class="v-c"><b>5 of 10</b> small groups</span></p><h3>Strong local skills, but stretched volunteers</h3><div class="v-qs"><q>We have local people ready to deliver the work, not just watch it.</q></div></article>
+    </div>
+    <p class="voices-also">Four more themes each came up in four groups: an ongoing share instead of a one-off payment, funding for the Southern Highlands Innovation Precinct master plan, food security, and an ongoing role for First Nations people in governance.</p>
+  </div>
+</section>
+
+<section class="block tint glance" id="principles" aria-labelledby="principles-h">
+  <div class="wrap">
+    <div class="photos">
+      <figure><img src="/assets/southern-highlands/forum-hall.jpg" width="1600" height="1066" alt="A full community hall in Mittagong, with residents facing a speaker at a lectern."><figcaption>The report-back forum in Mittagong, 25 October 2026.</figcaption></figure>
+    </div>
+    <div class="threads">
+      <div class="threads-head"><h2 class="threads-h" id="principles-h">The same terms, wherever residents were asked</h2><div class="threads-leads"><p class="threads-lead">Whether or not they want a data centre here, all three groups back the same terms. Those terms came up wherever residents were asked: in the open conversation, the priority vote and the small groups. Residents turned them into seven principles.</p></div></div>
+      <div class="threads-grid">
+        <article class="tcard"><h3>A real say</h3><div class="tc-prin"><p><b>Community leadership.</b> Support community decision-making about priorities and use of funds.</p><p><b>Transparent and accountable.</b> Share the full picture from the start, including what kind of computing is planned, with ongoing independent checks backed by enforceable rules.</p></div>
+          <dl class="tc-ev"><div><dt><a href="#groups">Open conversation</a></dt><dd>More than 3 in 4 in every group want a say in whether and how data centres proceed.</dd></div><div><dt><a href="#priorities">Priority vote</a></dt><dd>Independent checks on pollution and noise came fourth.</dd></div><div><dt><a href="#voices">Small groups</a></dt><dd>Clear information and a real voice: 7 of 10 groups.</dd></div></dl></article>
+        <article class="tcard"><h3>Protections</h3><div class="tc-prin"><p><b>Clean and green.</b> Run the data centre on clean energy and protect our local environment.</p><p><b>Smart water.</b> Water recycling and cooling tech that does not compete for town water or compromise water quality.</p></div>
+          <dl class="tc-ev"><div><dt><a href="#groups">Open conversation</a></dt><dd>More than 3 in 4 in every group want cooling that doesn’t compete with the town water supply.</dd></div><div><dt><a href="#priorities">Priority vote</a></dt><dd>Clean power came first, and water recycling tied for second.</dd></div><div><dt><a href="#voices">Small groups</a></dt><dd>Protecting air, water, quiet and nature was the top theme: 8 of 10 groups.</dd></div></dl></article>
+        <article class="tcard"><h3>Lasting value</h3><div class="tc-prin"><p><b>Fair share.</b> An ongoing share of benefits, including a permanent endowment for future generations.</p><p><b>Circular and local economy.</b> High quality, long-term local jobs including Aboriginal-identified roles, and bring compute, water, power and heat into local industry.</p></div>
+          <dl class="tc-ev"><div><dt><a href="#groups">Open conversation</a></dt><dd>More than 3 in 4 in every group want a community investment fund.</dd></div><div><dt><a href="#priorities">Priority vote</a></dt><dd>An ongoing benefit, not a single payment, tied for second. Long-term local jobs came fifth.</dd></div><div><dt><a href="#voices">Small groups</a></dt><dd>A community-controlled fund, independent of council: 7 of 10 groups.</dd></div></dl></article>
+      </div>
+      <p class="tseventh"><b>Respect diversity.</b> Accept that some community members may still oppose or question the project.</p>
+      <p class="threads-note">This is a non-statutory pilot, and the findings are intended to inform public discussion and policy development. This work is independent of the data centre’s proponent and does not assume that any development should proceed. It should not be cited by any proponent, consultant or party to proceedings as evidence of community support for, or consent to, a particular development.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="lead-row">
+      <div class="head">
+        <h2 id="how-h">How it worked</h2>
+      </div>
+    </div>
+    <div class="how-grid"><div class="how-main"><p class="who"><b>Who took part.</b> Delegates were invited, not chosen at random. We sought a broad cross-section of the community, especially voices often missing from consultation: First Nations people, young people and people with lived experience of disadvantage. We also sought people close to the issue, from environmental advocates, including people opposed to data centres, to business owners and the local IT sector. We reached them through community connectors, not-for-profits, business chambers and environmental groups. It was not designed to be a demographically representative sample. Sessions ran at lunchtime and in the evening so working parents could join.</p><ol class="flow2"><li><span class="fig">48</span><div><p><b>Invited delegates.</b> Five sessions: four online in September and one in person on 20 October. They heard independent evidence first.</p><ol class="flow2-sub"><li><span class="fig">10</span><p>small groups, nine online and one in person, talked through what matters here and what to ask for.</p></li><li><span class="fig">37</span><p>of the 48 delegates set priorities in the quadratic vote.</p></li></ol></div></li><li><span class="fig">157</span><div><p><b>Alongside, open to anyone.</b> People joined the open conversation online. They voted agree, disagree or pass on statements, and wrote 146 of their own.</p></div></li><li><span class="fig">160+</span><div><p><b>Where it came together.</b> Residents came to the forum in Mittagong on 25 October, and anyone could come. They heard and discussed the model and the results with their local, state and federal representatives.</p></div></li></ol><p class="flow-note">People could take part in more than one of these, so the numbers overlap.</p></div><div class="how-photos"><figure><img src="/assets/southern-highlands/forum-method.jpg" width="1200" height="800" alt="Jess Scully of RadicalxChange presents the method and results to the forum." loading="lazy"><figcaption>Jess Scully of RadicalxChange presents the method and results.</figcaption></figure><figure><img src="/assets/southern-highlands/forum-the-what.jpg" width="1200" height="800" alt="Phil Freeman of Regen Labs speaks beside a slide showing the Community Investment Fund and four pathways." loading="lazy"><figcaption>Phil Freeman of Regen Labs presents the draft model.</figcaption></figure></div></div>
+  </div>
+</section>
 
 <section class="next" id="next" aria-labelledby="next-h">
   <div class="wrap">
     <div class="next-grid">
       <div>
         <h2 id="next-h">What happens next</h2>
-        <p class="np">The project team is writing a final report, and a blueprint so other communities can run the same process. At the forum, the community presented its seven principles to its local, state and federal representatives, pictured below. They gave in-principle support, and agreed to arrange meetings with the relevant state and federal ministers.</p>
+        <p class="np">Communities are usually asked too late, after the key choices are made. This pilot asked residents first.</p>
+        <p class="np">At the forum, the community presented its seven principles to its local, state and federal representatives, pictured below. They gave in-principle support, and agreed to arrange meetings with the relevant state and federal ministers. The project team is writing a final report, and a blueprint so other communities can run the same process.</p>
         <p class="np">Residents are calling for community to be the fourth pillar of the national data centre standards now being developed, alongside energy, water and land. Many residents also want a pause first: 70% backed an immediate moratorium on new data centre approvals until the rules catch up. Highlands Homegrown Economy, the community partner, supports a moratorium so communities have time to run a process like this one. Next, we will push for processes like this in national standards and state planning, and support local leaders elsewhere to run their own.</p>
         <p class="np thanks">Thank you, Southern Highlands.</p>
       </div>
@@ -1149,7 +1149,7 @@ details.terms{margin-top:36px}
         <div class="arow"><h3>Pairing the statements</h3><p>RadicalxChange chose which statements to pair. Of the pairs whose shared statement all three groups back, we show the two where the group that backs it least backs it most. Every number comes straight from the results.</p></div>
         <div class="arow"><h3>The vote and the conversation</h3><p>We matched each of the vote’s top six to its closest statement in the open conversation (20, 23, 33, 39, 12 and 4). Most people in every group agreed with the first five. The sixth, sharing some of the computing power, is where Not here differs: 11 of 26 agreed.</p></div>
         <div class="arow"><h3>The three headings</h3><p>The community’s model groups its principles under three headings: A real say, Protections and Lasting value. The tags on the small-group themes, the vote and the pairs place each item under the heading it plainly asks for. Two themes fit none, so they have no tag.</p></div>
-        <div class="arow"><h3>The priority vote</h3><p>39 ballots from delegates, each with 99 credits. We set aside one empty ballot. Two ballots carry the same name, so we counted only the later one; the forum materials counted both. That leaves 37. Net votes are votes for minus votes against.</p></div>
+        <div class="arow"><h3>The priority vote</h3><p>39 ballots from delegates, each with 99 credits. We set aside one empty ballot. Two ballots carry the same name, so we counted only the later one; the forum materials counted both. That leaves 37. Net votes are votes for minus votes against. Every condition was backed by at least 27 of the 37 voters and opposed by no more than 3. Where net votes tie, the condition more voters backed comes first.</p></div>
         <div class="arow"><h3>The quotes</h3><p>Quotes come from the nine online small groups on 23 and 24 September, transcribed automatically. We removed repeated words and fillers, used Australian spelling, corrected one place name and left out names.</p></div>
         <div class="arow"><h3>The themes</h3><p>The project team read the transcripts of all ten small groups, sorted what people said into themes, and counted how many groups raised each one. We show the seven themes raised in at least half of the groups.</p></div>
         <div class="arow"><h3>The shared statements</h3><p>To compare the groups on a statement, we needed votes from at least 5 people in Open, if it’s done well and 10 in each of the other two groups. 75 statements had that many, and 22 of them won at least 70% support in all three groups.</p></div>

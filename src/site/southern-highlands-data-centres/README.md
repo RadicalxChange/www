@@ -22,17 +22,23 @@ and the site-wide posthtml transform. It reuses the Curtin page's stylesheet,
 typefaces (Messer Condensed and Suisse Intl, subset to Latin), opinion-map and
 pairs scripts, with a short block of additions.
 
-It tells the story in this order: the community's seven principles, right
-under the hero, each with where it came up in the small groups, the priority
-vote and the open conversation; why the pilot asked residents first and how it
-worked (who took part, then one list of who did what); what the small groups
-said, in residents' own words; the priority vote (one ranked list of all 13
-conditions); the open conversation (the map with the three groups along the
-line, a card for each group, then what all three share: the count of shared
-statements, two uncommon-ground pairs and all 22 in a fold); what happens
-next; and, at the bottom, the independence and partner credits and the notes.
-The principles come first, so a reader knows the terms from the start; the
-sections after them are the evidence, in the order it was gathered.
+It tells one story, in this order: the open conversation (the map with the
+three groups along the line, a card for each group, then what all three
+share: the count of shared statements, two uncommon-ground pairs and all 22
+in a fold); the priority vote, which points the same way (one ranked list of
+all 13 conditions, by net votes); what the small groups said, in residents'
+own words; the community's seven principles, each with where it came up in
+the open conversation, the priority vote and the small groups; how it worked
+(who took part, then one list of who did what); what happens next; and, at
+the bottom, the independence and partner credits and the notes. The hero
+states the finding (residents split on whether, and share the terms), so the
+sections that follow can show the split first, then what the groups share,
+then the vote and the small groups pointing the same way, and end on the
+principles residents made of it. Each section opens with a line that hands on
+from the one before. The order is logical, not the order things happened:
+the vote came first, in the first online sessions, so the page says it
+"points the same way", never that it followed the discussion. Backgrounds
+alternate down the page (paper, tint, paper, ...).
 
 The headline is "What Southern Highlands residents said about data centres".
 An earlier headline spoke of setting the terms, which could be read as the
@@ -52,20 +58,20 @@ list ever returns, back every item with a statement most of all three groups
 agreed with or a top-seven priority-vote condition. One participation figure
 ("September and October 2026 · 157 people took part", as on the
 link-preview image) sits in a smaller line under the buttons. The first
-button goes to the small groups, the second to "What happens next".
+button goes to the open conversation, the first section, the second to "What
+happens next".
 
 ## Design rules
 
 - Consent. The page must not read as consent, or as the language of a deal.
-  "Why we did this" says the pilot did not ask residents to endorse a data
-  centre, and that an informed no is as valid as a conditional yes. The
-  principles row's lead says residents turned the shared terms into seven
-  principles, and that meeting them would not guarantee a yes. The note under
-  the principles
-  carries the partner's own lines: the pilot is non-statutory and meant to
-  inform public discussion and policy development, and it "should not be
-  cited by any proponent, consultant or party to proceedings as evidence of
-  community support for, or consent to, a particular development".
+  The vote's explainer says the vote ranked conditions and did not ask
+  whether a data centre should go ahead, and the independence box says
+  residents may reach a conditional yes on better terms or a well-reasoned
+  no. The note under the principles carries the partner's own lines: the
+  pilot is non-statutory and meant to inform public discussion and policy
+  development, and it "should not be cited by any proponent, consultant or
+  party to proceedings as evidence of community support for, or consent to,
+  a particular development". Keep that note directly under the principles.
 - Calm design. One strong element per section: its heading, and at most one
   focal point. Yellow is a highlight, not a background, except in the hero.
   Regular weight for anything people read (quotes, list items), bold only for
@@ -159,17 +165,19 @@ button goes to the small groups, the second to "What happens next".
   happens next" puts the asks beside the text, centred against it. Each stacks
   to one column at 900px and under. After a wording change, check these at
   1728×966 with 20px text and at 1024px, for a column left half empty.
-- The principles row under the hero has three cards, one per heading of the
-  model. The cards share rows, so each kind of evidence lines up across them,
-  and stack to one column under 62em (in em, so a larger default text size
-  stacks them sooner). Respect diversity runs under them as a slim bar, and
-  the not-consent note under that, in quiet type.
+- The principles section opens with the forum photo, then three cards, one
+  per heading of the model, white on the tint. The cards share rows, so each
+  kind of evidence lines up across them, and stack to one column under 62em
+  (in em, so a larger default text size stacks them sooner). Each card gives
+  its evidence in the page's order: open conversation, priority vote, small
+  groups. Respect diversity runs under them as a slim bar, and the
+  not-consent note under that, in quiet type.
 - How it worked is one list: the 48 invited delegates, with the 10 small
   groups and the 37 who voted indented inside their sessions; the 157 in the
   open conversation alongside; the 160+ at the forum where both came
   together; and a line saying the numbers overlap. Every fact in it is the
   page's own (the earlier step cards said the same things).
-- The page is about 30 screens of 812px on a phone. The hero's second button
+- The page is about 29 screens of 812px on a phone. The hero's second button
   jumps to "What happens next", near the end.
 
 ## Assets
@@ -342,15 +350,13 @@ button goes to the small groups, the second to "What happens next".
   scepticism is "about how and where, not whether". The linked Polis report
   shows the four outright-no statements at 52% to 77% of the more concerned
   group, so a reader can check.
-- Two lines elsewhere on the page follow from the groups. First, the caveat
-  under the group cards: "People chose to take part, so these groups describe
-  who joined the conversation, not the whole Highlands." Second,
-  the principles section's lead-in says "For many residents, the
-  first question is where: they don't want a large data centre in the Sydney
-  water basin, which covers most of the Highlands". About half of those who
-  voted on statement 70 agreed (17 of 33). The "most of the Highlands" clause
-  rests on the project's blog: around 95% of the region sits in the Warragamba Dam
-  catchment.
+- The caveat under the group cards follows from the groups: "People chose to
+  take part, so these groups describe who joined the conversation, not the
+  whole Highlands." (An earlier lead-in to the principles, "For many
+  residents, the first question is where", is gone. If it returns: about half
+  of those who voted on statement 70 agreed, 17 of 33, and "most of the
+  Highlands" rests on the project's blog, around 95% of the region in the
+  Warragamba Dam catchment.)
 - The 17 concerns are the statements where Polis's two groups' net votes
   point opposite ways and differ by at least 0.5 (at least 3 decided votes in
   the more open group and 5 in the more concerned group), on the more
@@ -399,14 +405,27 @@ button goes to the small groups, the second to "What happens next".
   without it. The forum materials counted both (38 ballots), so their totals
   are slightly higher. Net votes are votes for minus votes against; ranks
   tie where nets tie (=2nd and =10th), the better-backed condition first.
+  The notes state this rule. Order ties by this rule only, never by hand: an
+  order that suits the story is special pleading.
 - The section ("The guardrails and requirements residents prioritised") is
-  one ranked list of all
-  13 conditions: one bar per condition, scaled to the top net vote, with the
-  net votes and how many of the 37 ballots backed or opposed it. Two lines
-  are checked. The finding is "Clean power came first. Water recycling, an
-  ongoing share and independent checks followed." (ranks 1, =2, =2 and 4).
-  The caption ends "Most voters backed every condition" (the fewest backers
-  is 27 of 37).
+  one ranked list of all 13 conditions: one bar per condition, scaled to the
+  top net vote, with its net votes only. Most voters backed most conditions,
+  so per-row backing added little; the notes give the range instead (every
+  condition backed by at least 27 of the 37, none opposed by more than 3),
+  and the ballots file has the rest. Its lead hands on from the pairs: "The
+  priority vote points the same way. Five of its top six conditions match
+  statements that most people in every group of the open conversation agreed
+  with." The notes name the statements matched to the top six (20, 23, 33,
+  39, 12 and 4) and the exception, shared computing power, which 11 of 26 in
+  Not here backed. The finding is "Clean power came first. Tied for second
+  were the themes of the two pairs above: an ongoing benefit for the host
+  community and water recycling." Water recycling is the vote's match for the
+  water pair's shared statement (23). The ongoing benefit matches the
+  host-community pair by theme only: its closest statement is 33 (an ongoing
+  share of the value), while the pair's is 80 (strengthen the community
+  hosting it). The sentence names the ongoing benefit first; the rows keep
+  the tie rule. The caption ends "Most voters backed every condition" (the
+  fewest backers is 27 of 37).
 
   An earlier version led with six cards for the top six, each with its
   closest statement from the conversation. They went when the full ranking
@@ -423,7 +442,10 @@ button goes to the small groups, the second to "What happens next".
   groups raised each. The ten are the nine online breakouts and one
   in-person session on 20 October. The page shows every theme raised in at
   least half of the groups, most common first, each with a ten-dot count and
-  one quote (three for the top theme):
+  one quote (three for the top theme). Its lead ends "The three raised most
+  often, in seven or eight groups each, come back to the same terms": the
+  same themes coming up from group to group is the agreement this section
+  shows.
 
   | Theme on the page | Groups |
   |---|---|
@@ -460,20 +482,22 @@ button goes to the small groups, the second to "What happens next".
   to match. The forum slides in the photos show earlier names ("Clean
   Power"); the 26 October media release used earlier wording and called the
   fifth principle "Shared Value". The model's dollar benchmark is
-  deliberately left out. The principles sit in the row under the hero; the
-  tags on the small-group themes, the vote rows and the pairs use the same
-  three heading names, placing each item under the heading it plainly asks
-  for (two themes fit none and have no tag).
-- The line under the vote: "In the open conversation, most people in every
-  group agreed with five of the top six." The notes name the statements
-  matched to the top six (20, 23, 33, 39, 12 and 4) and the exception, shared
-  computing power, which 11 of 26 in Not here backed.
-- What happens next names the representatives once, in the photo caption; its
-  first paragraph says the community presented its principles to them,
-  "pictured below". The closing line leads into the asks, and "Thank you,
-  Southern Highlands." closes the text. The data links sit once, at the end
-  of "About this pilot"; the footer credits the photos, and the independence
-  box names the partners and their roles.
+  deliberately left out. The principles come after the small groups, as what
+  residents made of the evidence; their lead reads "Whether or not they want
+  a data centre here, all three groups back the same terms. Those terms came
+  up wherever residents were asked: in the open conversation, the priority
+  vote and the small groups. Residents turned them into seven principles."
+  The tags on the small-group themes, the vote rows and the pairs use the
+  same three heading names, placing each item under the heading it plainly
+  asks for (two themes fit none and have no tag).
+- What happens next opens with why the pilot matters: "Communities are
+  usually asked too late, after the key choices are made. This pilot asked
+  residents first." It names the representatives once, in the photo caption;
+  its next paragraph says the community presented its principles to them,
+  "pictured below", word for word as before. The closing line leads into the
+  asks, and "Thank you, Southern Highlands." closes the text. The data links
+  sit once, at the end of "About this pilot"; the footer credits the photos,
+  and the independence box names the partners and their roles.
 
 The page supports light and dark mode. To update copy or figures, edit the
 HTML directly. Every figure on the page has been checked against the
