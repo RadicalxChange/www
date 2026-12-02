@@ -23,7 +23,8 @@ typefaces (Messer Condensed and Suisse Intl, subset to Latin), opinion-map and
 pairs scripts, with a short block of additions.
 
 It tells one story, in this order: the open conversation (the map with the
-three groups along the line, a card for each group, then what all three
+three groups along the line and a "Where would you sit?" tool, a card for
+each group, then what all three
 share: the count of shared statements, two uncommon-ground pairs and all 22
 in a fold); the priority vote, which points the same way (one ranked list of
 all 13 conditions, by net votes); what the small groups said, in residents'
@@ -55,9 +56,10 @@ consideration, and stops short of their support, which would contradict the
 line that the work is not evidence of support or consent. The lede names no
 terms: the principles section gives them in the community's own words. If a
 list ever returns, back every item with a statement most of all three groups
-agreed with or a top-seven priority-vote condition. One participation figure
-("September and October 2026 · 157 people took part", as on the
-link-preview image) sits in a smaller line under the buttons. The first
+agreed with or a top-seven priority-vote condition. A smaller line under the
+buttons gives the dates and turnout, as on the other results pages
+("September and October 2026 · 157 people took part · 104 in a group"; the
+link-preview image shows the first two parts). The first
 button goes to the open conversation, the first section, the second to "What
 happens next".
 
@@ -151,9 +153,8 @@ happens next".
 - The hero's right column holds one label per group (its count, name and a
   one-line description, linking to its card) and the circle, which sits
   against the labels and covers no text. On phones the circle follows the
-  labels. A caption under them gives the count: "104 people in three groups,
-  from the open conversation". The turnout line under the buttons keeps one
-  figure.
+  labels. The labels have no caption: the turnout line under the buttons
+  says how many people are in a group ("104 in a group").
 - Check any hero change at these sizes: 1728×966 with a 20px default text
   size, 1440×790 (at 16px and at 20px), 1536×730, 1366×650, 1024×700 and a
   375px phone. Headless Chrome takes `--blink-settings=defaultFontSize=20`,
@@ -177,7 +178,7 @@ happens next".
   open conversation alongside; the 160+ at the forum where both came
   together; and a line saying the numbers overlap. Every fact in it is the
   page's own (the earlier step cards said the same things).
-- The page is about 29 screens of 812px on a phone. The hero's second button
+- The page is about 28 screens of 812px on a phone. The hero's second button
   jumps to "What happens next", near the end.
 
 ## Assets
@@ -260,11 +261,12 @@ happens next".
   Worried's a little, because Polis grouped people on all their votes, not
   their place on the line: three people in Worried, not settled sit among
   Open's dots. Pointing at a name with a mouse fades everyone else.
-- The map card's lead reads "Each dot is one person, placed by how they
-  voted. People further to the left agreed with more of the concerns about a
-  data centre." (The concerns are the 17 statements the more concerned group
-  backed and the more open group didn't.) "Show me someone" and the hover
-  hint sit under the chart.
+- The map card's top row holds a one-line lead, "Each dot is one person,
+  placed by how they voted.", and the "Where would you sit?" button on the
+  right (it drops under the lead when the row is too narrow). The axis labels
+  say which end is more concerned, so the lead doesn't. The hover hint sits
+  under the chart. An earlier "Show me someone" button, which opened a random
+  person's card, went when the tool came in.
 - The group cards are stacked, in map order. Each starts with the group's
   count, name and a description that says where it stands on the two core
   questions:
@@ -316,9 +318,8 @@ happens next".
   outright no. Don't split the line further without checking how many voters
   stand behind each claim.
 - The hint under the map names the gesture that works on the device in hand:
-  "Hover over a dot" with a mouse, and "Tap the map or press 'Show me someone'" on
-  touch screens, where the dots are about 7px wide and a tap picks the
-  nearest person.
+  "Hover over a dot" with a mouse, and "Tap a dot" on touch screens, where
+  the dots are about 7px wide and a tap picks the nearest person.
 - The hover card leads with the person's group, then "Why they sit here":
   - how many of the 17 concerns they agreed with, out of those they voted on,
     with a small meter (this tracks position closely: correlation 0.81);
@@ -341,11 +342,52 @@ happens next".
   there is one. `#map-data` also carries `cut` (the line between Not here
   and Worried, not settled, in the same units), `groups` (the names in map
   order) and `texts` (the quoted statements as the page shows them).
+- "Where would you sit?" is the Curtin page's tool. Its button opens a strip
+  in the map card that asks ten statements one at a time (agree, disagree or
+  pass). After six agree or disagree answers a "You" dot appears on the map,
+  with a soft band for the uncertainty. At the end it names the closest
+  group, or both groups when the answer lands near the line between them, and
+  a visitor who agreed with statement 8 also gets the common-ground line
+  ("Like more than 3 in 4 people in every group, you want a say in whether
+  and how data centres proceed."). Nothing is sent or stored: the script
+  makes no requests and uses no storage.
+  - The statements are picked by rule, not by testing for accuracy: the
+    seven starter statements most closely linked to the map position
+    (Pearson's r, among statements with 35 or more grouped voters): 22, 1, 0,
+    13, 38, 35 and 27; statement 70, which splits Not here from Worried, not
+    settled more than any other; and two that all three groups share, 8 (the
+    hero circle) and 23 (the water pair's). Visitors see them in the order
+    8, 22, 1, 13, 70, 35, 38, 0, 27, 23. Nine are starter statements and
+    one, 70, was written by a resident. Their wording is the export's.
+  - Placement is a straight-line fit of each grouped person's map position
+    on their answers (agree 1, disagree -1, pass 0; a statement they didn't
+    vote on takes its average), as on the Curtin page.
+  - Boundaries: the page's line between Not here and Worried, not settled
+    (0.268), and the threshold between Worried, not settled and Open, if
+    it's done well that misplaces fewest people by where they sit on the map.
+    Two thresholds tie, each misplacing two people; the tool uses the lower,
+    0.643, which misplaces one person from each group, where 0.689 would
+    misplace two from Open.
+  - The test: each grouped person who agreed or disagreed with at least six
+    of the ten is placed by a fit to everyone else. Each person saw only
+    some statements, so only 33 of the 104 qualify. It put 28 of those 33 in
+    their own group, and 30 of the 33 in their own group or between it and a
+    neighbour. That is a thin check, and the page's note gives its figures.
+    The band is the test's root-mean-square error (0.114 on the 0-to-1
+    line). The margin, half of it rounded (0.06), is how close to a line an
+    answer has to land for the tool to name both groups.
+  - `#wwys-data` holds the statements, the fit (intercept, weights and the
+    averages used for skipped statements), the boundaries, margin and band,
+    the six-answer minimum, the group names with the hero labels'
+    descriptions and the common-ground line. The strip's markup, styles and script are
+    the Curtin page's, changed only to name groups with their colour dots
+    and to say "closest to" or "between". The map shares its scale through
+    `window.__mapLayout` and `window.__mapHooks`, so the dot sits on the same
+    line as everyone else's.
 - Framing without spin. The groups are reported as found, and the notes say
   which line Polis drew and which the page drew. The section heading is
-  "Mostly sceptical, but in different ways", and its lead says most are
-  sceptical in two different ways, the third group (1 in 8) is open to a data
-  centre if it's done well, and these are not a yes and a no. The page
+  "Mostly sceptical, but in different ways". It has no lead: the hero labels,
+  the map and the cards show the three groups and their sizes. The page
   deliberately does not say "it just comes down to conditions", or that the
   scepticism is "about how and where, not whether". The linked Polis report
   shows the four outright-no statements at 52% to 77% of the more concerned
@@ -368,8 +410,8 @@ happens next".
   the 179 statements had that many. In every group, most people backed at
   least three in four of the shared statements they voted on. The count
   opens "What all three share" in large type ("22 statements won at least 70%
-  support in all three groups. Here are two of them, each beside a big
-  question that splits the groups."), the two pairs are its examples, and
+  support in all three groups."), then a line on what uncommon ground is.
+  The two pairs are its examples, and
   one fold after the pairs lists all 22, strongest first (by the lowest of
   the three groups' shares, then the average). With two groups the same rule
   found 28; six drop with three
@@ -417,15 +459,18 @@ happens next".
   statements that most people in every group of the open conversation agreed
   with." The notes name the statements matched to the top six (20, 23, 33,
   39, 12 and 4) and the exception, shared computing power, which 11 of 26 in
-  Not here backed. The finding is "Clean power came first. Tied for second
-  were the themes of the two pairs above: an ongoing benefit for the host
-  community and water recycling." Water recycling is the vote's match for the
-  water pair's shared statement (23). The ongoing benefit matches the
-  host-community pair by theme only: its closest statement is 33 (an ongoing
-  share of the value), while the pair's is 80 (strengthen the community
-  hosting it). The sentence names the ongoing benefit first; the rows keep
-  the tie rule. The caption ends "Most voters backed every condition" (the
-  fewest backers is 27 of 37).
+  Not here backed. The ranked list shows what came first, so no finding
+  sentence sits over it. (An earlier one named the two pairs' themes, tied
+  for second. Water recycling is the vote's match for the water pair's
+  shared statement, 23; the ongoing benefit matches the host-community pair
+  by theme only, since its closest statement is 33, an ongoing share of the
+  value, and the pair's is 80, strengthen the community hosting it.) The
+  caption explains the vote in three steps: 37 of the 48 delegates each had
+  99 credits for or against 13 conditions the project team drafted; each
+  extra vote on the same condition costs more; and the vote ranked
+  conditions without asking whether a data centre should go ahead. How the
+  team drafted the conditions is in the notes. The rows say "net votes" and
+  the notes define them, so there is no caption under the bars.
 
   An earlier version led with six cards for the top six, each with its
   closest statement from the conversation. They went when the full ranking
@@ -442,8 +487,8 @@ happens next".
   groups raised each. The ten are the nine online breakouts and one
   in-person session on 20 October. The page shows every theme raised in at
   least half of the groups, most common first, each with a ten-dot count and
-  one quote (three for the top theme). Its lead ends "The three raised most
-  often, in seven or eight groups each, come back to the same terms": the
+  one quote (three for the top theme). Its lead says only what the small
+  groups did: the ten-dot counts show how often each theme came up, and the
   same themes coming up from group to group is the agreement this section
   shows.
 
@@ -484,9 +529,9 @@ happens next".
   fifth principle "Shared Value". The model's dollar benchmark is
   deliberately left out. The principles come after the small groups, as what
   residents made of the evidence; their lead reads "Whether or not they want
-  a data centre here, all three groups back the same terms. Those terms came
-  up wherever residents were asked: in the open conversation, the priority
-  vote and the small groups. Residents turned them into seven principles."
+  a data centre here, all three groups back the same terms. Residents turned
+  them into seven principles." The cards' evidence rows show where the terms
+  came up: the open conversation, the priority vote and the small groups.
   The tags on the small-group themes, the vote rows and the pairs use the
   same three heading names, placing each item under the heading it plainly
   asks for (two themes fit none and have no tag).

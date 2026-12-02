@@ -109,7 +109,6 @@ section.block{padding:110px 0}
 .map-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:6px}
 .map-legend{display:flex;gap:22px;flex-wrap:wrap;font-size:.98rem;font-weight:500}
 .map-legend span{display:inline-flex;align-items:center;gap:8px}
-.someone{font:inherit;font-size:.95rem;font-weight:600;background:var(--ink);color:var(--paper);border:0;border-radius:99px;padding:.55rem 1.1rem;cursor:pointer}
 #map{display:block;width:100%;height:auto;touch-action:manipulation;cursor:crosshair;overflow:visible}
 #map .pdot{transition:transform 1.2s cubic-bezier(.2,.75,.2,1),fill .6s ease,opacity .6s ease}
 #map .axis{stroke:var(--ink);stroke-width:2}
@@ -283,7 +282,6 @@ details.rest summary{cursor:pointer;font-weight:600;font-size:1.05rem;padding:.2
 .deep .common{color:var(--ink);margin:0 0 30px}
 .harder{font-size:1.2rem;line-height:1.45;max-width:40rem;color:#d6d6d6;margin:56px 0 22px}
 .harder b{color:#fff;font-weight:600}
-.finding{font-family:var(--display);font-size:clamp(1.9rem,3vw,2.6rem);line-height:1;margin:0 0 30px;max-width:46rem;font-feature-settings:"lnum" 1}
 .echo{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}
 .echo .el{font-size:.85rem;font-weight:600;margin-bottom:6px}
 .echo q{display:block;font-size:.95rem;line-height:1.38;margin-bottom:4px}
@@ -432,7 +430,6 @@ footer{background:#000;color:#fff;padding:48px 0 56px}
 .turnout span{white-space:nowrap}
 /* the quote cards sit in a list of their own; their caption and the sticker follow it */
 .cards-col{position:relative;display:flex;flex-direction:column}
-.cards-cap{font-size:.9rem;line-height:1.4;font-weight:500;margin-top:16px;padding:0 4px;opacity:.85}
 .card{width:78%;padding:22px 26px 18px}
 .card q{font-size:1.24rem;line-height:1.32}
 .sticker{width:9.4rem;height:9.4rem}
@@ -476,9 +473,6 @@ figcaption{font-size:.88rem;color:var(--muted);margin-top:10px;line-height:1.4}
 .gtop .big small{font-family:var(--text);font-weight:600;font-size:.3em;margin:0 .14em;vertical-align:.9em}
 .gtop .who{font-size:1.05rem}
 .split84 i.one{background:var(--g1)} .split84 i.two{background:var(--g2)}
-.map-foot .map-legend span{white-space:nowrap}
-.map-foot{display:flex;justify-content:space-between;align-items:center;gap:10px 1rem;flex-wrap:wrap;margin-top:10px}
-.map-foot .map-legend{font-size:.92rem;gap:6px 18px}
 .deal-lead{font-size:1.18rem;line-height:1.55;max-width:46rem;margin:-4px 0 24px;text-wrap:pretty}
 .head h2,.sub-head h3{text-wrap:balance}
 /* hover card: the stance first, then why, then the two groups */
@@ -501,7 +495,7 @@ figcaption{font-size:.88rem;color:var(--muted);margin-top:10px;line-height:1.4}
 .cons-n{font-family:var(--display);font-size:clamp(5.5rem,9vw,8.5rem);line-height:.78;color:var(--fizz);font-feature-settings:"lnum" 1}
 .head .cons p{font-size:1.2rem;line-height:1.45;color:#d6d6d6;max-width:38rem;margin:0}
 .head .cons p b{color:#fff;font-weight:600}
-#shared,#ranking{scroll-margin-top:28px}  /* in-page links land with a little air above the heading */
+#shared{scroll-margin-top:28px}  /* in-page links land with a little air above the heading */
 details.terms{margin-top:36px}
 .deep details.terms{border-top-color:#fff;color:#fff}
 .deep .rest-list li{border-top-color:rgba(255,255,255,.2)}
@@ -512,7 +506,6 @@ details.terms{margin-top:36px}
 @media (max-width:900px){ .cons{gap:18px;margin-top:22px;align-items:flex-start} .head .cons p{font-size:1.08rem} .deep .rest-list .s{text-align:left} }
 /* the priority vote: one ranked list of all the conditions, one bar each on one baseline */
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.qv-cap{font-size:.95rem;color:var(--muted);margin:0 0 14px}
 .qv{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
 .qv li{display:grid;grid-template-columns:3rem minmax(0,1.55fr) minmax(0,1fr) 3.4rem 13.6rem;gap:8px 22px;align-items:center;padding:15px 0;border-top:1px solid var(--line)}
 .qv .r{font-family:var(--display);font-size:2rem;line-height:1;font-feature-settings:"lnum" 1}
@@ -772,7 +765,6 @@ details.terms{margin-top:36px}
 /* the vote: the heading, then one finding sentence, then a quiet list */
 .how{border:0;background:none;padding:0;margin-bottom:36px;gap:32px}
 .sq i{background:var(--ink);box-shadow:none;opacity:.85}
-.finding{font-family:var(--text);font-size:1.45rem;line-height:1.35;font-weight:600;margin:0 0 8px;max-width:44rem}
 .qv .r{font-family:var(--text);font-size:1.05rem;font-weight:600;color:var(--muted)}
 .qv .t{font-weight:400}
 .qv-bar{height:8px}
@@ -886,6 +878,45 @@ details.terms{margin-top:36px}
 @media (min-width:900.01px){ .qv li{grid-template-columns:3rem minmax(0,1.5fr) minmax(0,1fr) 4.4rem} }
 #principles .tcard,#principles .tseventh{background:var(--paper)}
 #priorities .lead-row,#how .lead-row{margin-bottom:36px}
+
+/* the map card's top row: a one-line lead on the left, "Where would you sit?" on the right */
+.map-top{display:flex;justify-content:space-between;align-items:center;gap:10px 1rem;flex-wrap:wrap;margin-bottom:12px}
+.map-top .map-lead{margin:0}
+.wwys-you .dot,.wwys-dotline .dot{margin-right:.3em}
+/* ---------- "Where would you sit?", inside the map card: the button above the map opens a strip between it and the
+   map that asks ten statements one at a time; after six agree-or-disagree answers the reader's dot appears on the map
+   and moves with each answer. It reads #wwys-data and draws through window.__mapHooks. Nothing is sent or stored. ---------- */
+.map-top .wwys-open{margin-left:auto;font-size:1rem;padding:.72rem 1.35rem;background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.wwys-strip{margin:6px 0 12px;padding:14px 20px 12px;border-radius:18px;background:var(--tint)}
+.wwys-stmt{font-weight:600;font-size:1.05rem;line-height:1.4;margin-bottom:10px}
+.wwys-stmt:focus{outline:none}
+.wwys-stmt:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:4px}
+.wwys-count{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.02em;color:var(--muted);margin-right:.6rem;white-space:nowrap}
+.wwys-row{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap}
+.wwys-answers{display:flex;gap:8px}
+.wwys-ans{font:inherit;font-size:.95rem;font-weight:600;line-height:1.2;color:var(--ink);background:var(--card);border:2px solid var(--ink);border-radius:99px;padding:.55rem 1.05rem;min-height:2.6rem;cursor:pointer}
+.wwys-ans[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.wwys-back{font:inherit;font-size:.9rem;font-weight:600;color:var(--ink);background:none;border:0;padding:.4rem .3rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.wwys-back[disabled]{opacity:.35;cursor:default;text-decoration:none}
+.wwys-ans:focus-visible,.wwys-back:focus-visible,.wwys-acts .btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.wwys-dotline{font-size:.9rem;color:var(--muted);margin-left:auto}
+.wwys-done:focus{outline:none}
+.wwys-you{font-size:1.1rem;line-height:1.4;font-weight:600;display:flex;gap:10px;align-items:baseline}
+.wwys-you .you-dot{flex:none;width:14px;height:14px;border-radius:50%;background:var(--fizz);box-shadow:0 0 0 2px var(--ink)}
+.wwys-done p + p{margin-top:4px}
+.wwys-acts{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;margin-top:10px}
+.wwys-acts .btn{font-size:.95rem;padding:.55rem 1.15rem;border-color:var(--ink);color:var(--ink);background:transparent}
+.wwys-privacy{font-size:.88rem;color:var(--muted)}
+.wwys-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (max-width:900px){
+  .wwys-strip{padding:12px 14px 10px}
+  .wwys-answers{flex:1 1 100%}
+  .wwys-ans{flex:1 1 0;padding-left:.4rem;padding-right:.4rem}
+  .wwys-dotline{margin-left:0;flex:1 1 10rem}
+}
+#map .wwys-band{fill:var(--fizz);opacity:.32;pointer-events:none}
+#map .wwys-dot{fill:var(--fizz);stroke:var(--ink)}
+#map .wwys-lab{fill:var(--ink);font-family:var(--text);font-weight:700;paint-order:stroke;stroke:var(--card);stroke-linejoin:round}
 </style>
 </head>
 <body>
@@ -913,7 +944,7 @@ details.terms{margin-top:36px}
         <h1><span class="nw">What Southern Highlands</span> <span class="nw">residents said about</span> <span class="nw">data centres</span></h1>
         <p class="sub">After years of fighting proposals it never asked for, most recently a gas-powered data centre near Moss Vale, the Southern Highlands got on the front foot. Most residents who took part are sceptical of a data centre here, and many don’t want one at all. But together they set out <b>the terms</b> any proposal would have to meet before they would consider&nbsp;it.</p>
         <div class="actions"><a class="btn solid" href="#groups">See what residents said</a><a class="btn line" href="#next">What happens next</a></div>
-        <p class="turnout"><span>September and October 2026 ·</span> <span><b>157 people</b> took part</span></p>
+        <p class="turnout"><span>September and October 2026 ·</span> <span><b>157 people</b> took part ·</span> <span>104 in a group</span></p>
       </div>
       <div class="cards-col pos-col">
         <div class="pos-list" role="list" aria-label="Three groups in the open conversation, and what all three share">
@@ -922,7 +953,6 @@ details.terms{margin-top:36px}
           <div role="listitem"><a class="plabel" href="#group-op" style="--gc:var(--g1)"><small>13 people</small><b>Open, if it’s done well</b><em>Good design and the right conditions can avoid lasting harm.</em><span class="chev" aria-hidden="true">↓</span></a></div>
           <a class="sticker3" href="#agree" aria-label="More than 3 in 4 in all three groups want a say in whether and how data centres proceed. See what they agree on."><span class="s-in"><small>More than</small><b>3 in 4</b><span>in all three want a say<br>in whether and how<br>data centres proceed</span></span></a>
         </div>
-        <p class="cards-cap">104 people in three groups, from the open conversation</p>
       </div>
     </div>
   </div>
@@ -936,18 +966,32 @@ details.terms{margin-top:36px}
       <div class="head">
         <h2 id="groups-h">Mostly sceptical, but in different&nbsp;ways</h2>
       </div>
-      <p class="deal-lead">Anyone could join the open conversation, and 157 people voted. Their votes place 104 of them in three groups. Most are sceptical, in two different ways. The third group, 1 in 8, is open to a data centre if it’s done well. These are not a yes and a no, and the pairs below show what they agree on.</p>
     </div>
     <div class="sub-head"><h3>Where each person sits</h3></div>
     <div class="map-card" id="map-card">
-      <p class="map-lead">Each dot is one person, placed by how they voted. People further to the left agreed with more of the concerns about a data centre.</p>
-      <svg id="map" viewBox="0 0 1000 300" role="img" aria-labelledby="map-desc"><desc id="map-desc">104 people placed along the main divide in the votes, in three groups. Not here, 44 people, sits on the left, where people agreed with the most concerns. Worried, not settled, 47 people, sits in the middle. Open, if it’s done well, 13 people, sits on the right.</desc></svg>
-      <div class="map-foot">
-        
-        <button class="someone" type="button" id="someone">Show me someone</button>
+      <div class="map-top">
+        <p class="map-lead">Each dot is one person, placed by how they voted.</p>
+        <button class="btn solid wwys-open" type="button" id="wwys-open" aria-expanded="false" aria-controls="wwys-strip">Where would you sit?</button>
       </div>
+      <div class="wwys-strip" id="wwys-strip" hidden>
+        <div class="wwys-ask" id="wwys-ask">
+          <p class="wwys-stmt" id="wwys-stmt" tabindex="-1"><span class="wwys-count" id="wwys-count" aria-hidden="true">1 of 10</span><q id="wwys-text"></q></p>
+          <div class="wwys-row">
+            <div class="wwys-answers" role="group" aria-labelledby="wwys-text">
+              <button class="wwys-ans" type="button" data-v="1" aria-pressed="false">Agree</button>
+              <button class="wwys-ans" type="button" data-v="-1" aria-pressed="false">Disagree</button>
+              <button class="wwys-ans" type="button" data-v="0" aria-pressed="false">Pass</button>
+            </div>
+            <button class="wwys-back" type="button" id="wwys-back">Back</button>
+            <p class="wwys-dotline" id="wwys-dotline" aria-live="polite"></p>
+          </div>
+          <p class="wwys-sr" id="wwys-progress" aria-live="polite"></p>
+        </div>
+        <div class="wwys-done" id="wwys-done" tabindex="-1" hidden></div>
+      </div>
+      <svg id="map" viewBox="0 0 1000 300" role="img" aria-labelledby="map-desc"><desc id="map-desc">104 people placed along the main divide in the votes, in three groups. Not here, 44 people, sits on the left, where people agreed with the most concerns. Worried, not settled, 47 people, sits in the middle. Open, if it’s done well, 13 people, sits on the right.</desc></svg>
       <div class="person" id="person" aria-live="polite"></div>
-      <p class="map-hint"><span class="h-fine">Hover over a dot to see how that person voted.</span><span class="h-touch">Tap the map or press “Show me someone” to see how one person voted.</span></p>
+      <p class="map-hint"><span class="h-fine">Hover over a dot to see how that person voted.</span><span class="h-touch">Tap a dot to see how that person voted.</span></p>
     </div>
     <div class="groups-stack">
       <div class="gcard3 nh" id="group-nh">
@@ -973,7 +1017,7 @@ details.terms{margin-top:36px}
     <div class="sub-head" id="agree"><h3>What all three share</h3></div>
     <div class="cons" id="shared">
         <span class="cons-n" aria-hidden="true">22</span>
-        <p><b>22 statements won at least 70% support in all three groups.</b> Here are two of them, each beside a big question that splits the groups. This is uncommon ground: agreement between people who usually disagree. It sits alongside their differences, not in place of them.</p>
+        <p><b>22 statements won at least 70% support in all three groups.</b> This is uncommon ground: agreement between people who usually disagree. It sits alongside their differences, not in place of them.</p>
       </div>
     <div class="legend" aria-hidden="true"><span><i class="dot g2"></i>Not here</span><span><i class="dot g2b"></i>Worried, not settled</span><span><i class="dot g1"></i>Open, if it’s done well</span></div>
     <div id="pairs"></div>
@@ -1022,10 +1066,8 @@ details.terms{margin-top:36px}
         <div class="cost"><div class="sq s4"><i></i><i></i><i></i><i></i></div><p><b>2 votes</b><br>4 credits</p></div>
         <div class="cost"><div class="sq s9"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p><b>3 votes</b><br>9 credits</p></div>
       </div>
-      <p class="cap">The project team drafted 13 possible conditions for any proposal, drawing on research from around the world and local interviews. In the first online sessions, 37 of the 48 delegates each had 99 credits to spend for or against them. This is quadratic voting: each extra vote on the same condition costs more, so the totals show what people care about most. The vote ranked conditions. It did not ask whether a data centre should go ahead.</p>
+      <p class="cap">In the first online sessions, 37 of the 48 delegates each had 99 credits to spend for or against 13 conditions the project team drafted. Each extra vote on the same condition costs more, so the totals show what people care about most. The vote ranked conditions. It did not ask whether a data centre should go ahead.</p>
     </div>
-    <p class="finding" id="ranking">Clean power came first. Tied for second were the themes of the two pairs above: an ongoing benefit for the host community and water recycling.</p>
-    <p class="qv-cap">Bars show net votes: votes for, minus votes against. Most voters backed every condition.</p>
     <ol class="qv" id="qv" aria-label="All 13 conditions, ranked by net votes">
       <li data-q="clean"><span class="r">1</span><p class="t">Run the data centre on clean, renewable energy. <span class="thread">Protections</span></p><div class="qv-bar" aria-hidden="true"><i style="width:100.0%"></i></div><p class="qv-n"><b>+126</b><span class="vh"> net votes</span></p></li>
       <li data-q="water"><span class="r">=2</span><p class="t">Use cooling systems that recycle their own water, instead of taking water the town needs. <span class="thread">Protections</span></p><div class="qv-bar" aria-hidden="true"><i style="width:78.6%"></i></div><p class="qv-n"><b>+99</b><span class="vh"> net votes</span></p></li>
@@ -1051,7 +1093,7 @@ details.terms{margin-top:36px}
       <div class="head">
         <h2 id="voices-h">In their own words</h2>
       </div>
-      <p class="deal-lead">In ten small groups, nine online and one in person, residents talked about the challenges and joys of regional life, what matters here and what to ask for. Seven themes came up in at least half of the groups. The three raised most often, in seven or eight groups each, come back to the same terms.</p>
+      <p class="deal-lead">In ten small groups, nine online and one in person, residents talked about the challenges and joys of regional life, what matters here and what to ask for.</p>
     </div>
     <div class="voices">
       <article class="voice feature" data-n="8"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i></span><span class="v-c"><b>8 of 10</b> small groups</span></p><h3>Protect air, water, quiet and nature<span class="thread">Protections</span></h3><div class="v-qs"><q>We have platypus in the Wingecarribee River that are already struggling and endangered.</q><q>We love the Southern Highlands because it’s so green, and it’s such a nice natural kind of space.</q><q>Remember that noise is cumulative, emissions are cumulative.</q></div></article>
@@ -1072,7 +1114,7 @@ details.terms{margin-top:36px}
       <figure><img src="/assets/southern-highlands/forum-hall.jpg" width="1600" height="1066" alt="A full community hall in Mittagong, with residents facing a speaker at a lectern."><figcaption>The report-back forum in Mittagong, 25 October 2026.</figcaption></figure>
     </div>
     <div class="threads">
-      <div class="threads-head"><h2 class="threads-h" id="principles-h">The same terms, wherever residents were asked</h2><div class="threads-leads"><p class="threads-lead">Whether or not they want a data centre here, all three groups back the same terms. Those terms came up wherever residents were asked: in the open conversation, the priority vote and the small groups. Residents turned them into seven principles.</p></div></div>
+      <div class="threads-head"><h2 class="threads-h" id="principles-h">The same terms, wherever residents were asked</h2><div class="threads-leads"><p class="threads-lead">Whether or not they want a data centre here, all three groups back the same terms. Residents turned them into seven principles.</p></div></div>
       <div class="threads-grid">
         <article class="tcard"><h3>A real say</h3><div class="tc-prin"><p><b>Community leadership.</b> Support community decision-making about priorities and use of funds.</p><p><b>Transparent and accountable.</b> Share the full picture from the start, including what kind of computing is planned, with ongoing independent checks backed by enforceable rules.</p></div>
           <dl class="tc-ev"><div><dt><a href="#groups">Open conversation</a></dt><dd>More than 3 in 4 in every group want a say in whether and how data centres proceed.</dd></div><div><dt><a href="#priorities">Priority vote</a></dt><dd>Independent checks on pollution and noise came fourth.</dd></div><div><dt><a href="#voices">Small groups</a></dt><dd>Clear information and a real voice: 7 of 10 groups.</dd></div></dl></article>
@@ -1146,10 +1188,11 @@ details.terms{margin-top:36px}
         <div class="arow"><h3>The groups and the map</h3><p>Polis, an open-source tool, placed the 104 people who voted on at least seven statements into two groups by how they voted: 13 more open to a data centre here, and 91 more concerned. Nobody chose a group; we named them. The map places each of them along the main divide in the votes. We rebuilt it from the published votes with the same method Polis uses, so it is close to the Polis report but not identical. Where many people sit close together, their dots pile up, so a dot can sit a little to one side of its exact place.</p></div>
         <div class="arow"><h3>How we found three groups</h3><p>Open, if it’s done well is Polis’s more open group. Inside the more concerned group, people split on two core questions, so we show it as two groups. That makes three. We drew the line between them where agreement with statement 70, on keeping a large data centre out of the Sydney water basin, changes most along the map: 1 of 10 people in Worried, not settled agreed, and 16 of 18 in Not here. On the other question, four statements say no to a data centre outright (83, 84, 98 and 129): 10 of 19 in Worried, not settled agreed with at least one, and 23 of 24 in Not here. In Open, if it’s done well, 9 people voted on at least one, and none agreed. Our usual test for a split looks for several statements that flip between two halves of a group. Here it found only one, statement 70, so this line is softer than the one Polis drew.</p></div>
         <div class="arow"><h3>Behind each group</h3><p>Each description sums up how the people in that group voted. Each person saw only some statements, so a description fits most of the people who voted, not everyone. Moving left on the map, people agreed more often with the 17 concerns, the statements that the more concerned group backed and the more open group did not: 15% of votes in Open, if it’s done well, 61% in Worried, not settled and 87% in Not here. In every group, most people backed at least three in four of the shared statements they voted on.</p></div><div class="arow"><h3>The group cards</h3><p>The cards at each end show three statements most of the group agreed with, ranked by how far its support runs ahead of the nearer other group. The middle card shows the two statements where Worried, not settled sides most with each of the other groups. A group needs at least 10 voters on a statement (5 for Open, if it’s done well). The cards skip statements the pairs already show, and a tie goes to the statement more of the group agreed with.</p></div><div class="arow"><h3>The hover cards</h3><p>Each person’s card quotes the statement highest on their group’s list, the ranking behind the group cards, that they agreed with. Five people agreed with none of them, so their card shows no quote.</p></div>
+        <div class="arow"><h3>Where would you sit?</h3><p>The tool uses ten statements from the open conversation: nine starter statements and one written by a resident. It works out where you’d sit from how the people who took part answered the same statements, and where they sit on the map. We tested it on them, placing each person using only everyone else’s answers. Each person saw only some statements, so only 33 of the 104 people in a group agreed or disagreed with at least six of the ten. It put 28 of those 33 in their own group. Near the line between two groups, it names both.</p></div>
         <div class="arow"><h3>Pairing the statements</h3><p>RadicalxChange chose which statements to pair. Of the pairs whose shared statement all three groups back, we show the two where the group that backs it least backs it most. Every number comes straight from the results.</p></div>
         <div class="arow"><h3>The vote and the conversation</h3><p>We matched each of the vote’s top six to its closest statement in the open conversation (20, 23, 33, 39, 12 and 4). Most people in every group agreed with the first five. The sixth, sharing some of the computing power, is where Not here differs: 11 of 26 agreed.</p></div>
         <div class="arow"><h3>The three headings</h3><p>The community’s model groups its principles under three headings: A real say, Protections and Lasting value. The tags on the small-group themes, the vote and the pairs place each item under the heading it plainly asks for. Two themes fit none, so they have no tag.</p></div>
-        <div class="arow"><h3>The priority vote</h3><p>39 ballots from delegates, each with 99 credits. We set aside one empty ballot. Two ballots carry the same name, so we counted only the later one; the forum materials counted both. That leaves 37. Net votes are votes for minus votes against. Every condition was backed by at least 27 of the 37 voters and opposed by no more than 3. Where net votes tie, the condition more voters backed comes first.</p></div>
+        <div class="arow"><h3>The priority vote</h3><p>The project team drafted the 13 conditions, drawing on research from around the world and local interviews. 39 ballots from delegates, each with 99 credits. We set aside one empty ballot. Two ballots carry the same name, so we counted only the later one; the forum materials counted both. That leaves 37. Net votes are votes for minus votes against. Every condition was backed by at least 27 of the 37 voters and opposed by no more than 3. Where net votes tie, the condition more voters backed comes first.</p></div>
         <div class="arow"><h3>The quotes</h3><p>Quotes come from the nine online small groups on 23 and 24 September, transcribed automatically. We removed repeated words and fillers, used Australian spelling, corrected one place name and left out names.</p></div>
         <div class="arow"><h3>The themes</h3><p>The project team read the transcripts of all ten small groups, sorted what people said into themes, and counted how many groups raised each one. We show the seven themes raised in at least half of the groups.</p></div>
         <div class="arow"><h3>The shared statements</h3><p>To compare the groups on a statement, we needed votes from at least 5 people in Open, if it’s done well and 10 in each of the other two groups. 75 statements had that many, and 22 of them won at least 70% support in all three groups.</p></div>
@@ -1157,7 +1200,7 @@ details.terms{margin-top:36px}
         <div class="arow"><h3>The principles</h3><p>Residents presented the seven principles at the forum on 25 October. The wording here follows the Southern Highlands Model as the project now publishes it.</p></div>
       </div>
     </details>
-    <div class="links"><a class="btn solid" href="https://pol.is/report/r4utekxcdbdadnswzmipc">Full Polis report</a><a class="btn line" href="#ranking">Priority vote results</a><a class="btn line" href="/assets/southern-highlands/priority-vote-ballots.csv" download>Priority vote ballots (CSV)</a></div>
+    <div class="links"><a class="btn solid" href="https://pol.is/report/r4utekxcdbdadnswzmipc">Full Polis report</a><a class="btn line" href="#priorities">Priority vote results</a><a class="btn line" href="/assets/southern-highlands/priority-vote-ballots.csv" download>Priority vote ballots (CSV)</a></div>
   </div>
 </section>
 </main>
@@ -1314,6 +1357,8 @@ function layout() {
   ring.setAttribute('stroke-width', (2 * k).toFixed(1));
   if (settled) { dots.forEach((d, i) => { d.style.transition = 'none'; d.style.transform = `translate(${people[i].x}px, ${people[i].y}px)`; }); svg.getBoundingClientRect(); dots.forEach(d => d.style.transition = ''); }
   hidePerson && hidePerson();
+  window.__mapLayout = { lo, hi, axY: y0, k, r: R, fs };  // for blocks that draw on the map (Where would you sit?)
+  (window.__mapHooks || []).forEach(f => f(window.__mapLayout));
 }
 function placeAll(final) {
   dots.forEach((d, i) => {
@@ -1386,13 +1431,6 @@ function nearest(evt) {
 svg.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const i = nearest(e); if (i < 0) hidePerson(); else showPerson(i); });
 svg.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') hidePerson(); });
 svg.addEventListener('click', e => { const i = nearest(e); if (i >= 0) showPerson(i); });
-const candidates = people.filter(p => p.cN >= 2 && p.tId >= 0).map(p => p.i);
-document.getElementById('someone').addEventListener('click', () => {
-  let i; do { i = candidates[Math.floor(Math.random() * candidates.length)]; } while (i === current && candidates.length > 1);
-  placeAll(true); dots.forEach((d, j) => { d.style.opacity = finalOp(people[j]); d.style.fill = finalFill(people[j]); });
-  stanceLayer.style.opacity = 1;
-  showPerson(i);
-});
 
 // groups: pointing at one's name on the map fades everyone else
 const stanceItems = [...document.querySelectorAll('.st-list li[data-stance]')];
@@ -1451,6 +1489,135 @@ PAIRS.forEach(p => {
   d.querySelector('.agree').appendChild(dumbbell(p.agree.v, p.agree.n));
   pairsRoot.appendChild(d);
 });
+</script>
+<script type="application/json" id="wwys-data">{"statements":[{"id":8,"text":"The community should have a meaningful say in whether and under what conditions major data centres proceed.","shared":true},{"id":22,"text":"Southern Highlands water is already under pressure, and a data centre would make that worse.","shared":false},{"id":1,"text":"If a data centre meets all government planning requirements, that should be sufficient for it to proceed.","shared":false},{"id":13,"text":"Approving a data centre here risks damage to local land and ecosystems that can't be undone.","shared":false},{"id":70,"text":"A large data centre should not be in the Sydney water basin.","shared":false},{"id":35,"text":"With the right design and conditions in place, a data centre can be built here without lasting harm to the environment.","shared":false},{"id":38,"text":"A large data centre building would visually harm the small village and rural character that makes the Highlands what it is, and this matters to me.","shared":false},{"id":0,"text":"The Southern Highlands should not have to accommodate new data centres unless there is a clear benefit for the local community.","shared":false},{"id":27,"text":"Constant low-level noise from cooling systems, day and night, would be a real quality-of-life cost for nearby residents.","shared":false},{"id":23,"text":"A data centre should have to use water recycling and cooling technology that doesn't compete with the town water supply.","shared":true}],"intercept":0.65065,"weights":[0.0693,-0.16409,0.04953,-0.04978,-0.12885,0.07943,-0.06848,-0.01118,-0.13896,0.00334],"means":[0.89583,0.59524,-0.61111,0.66667,0.33333,0.08108,0.5,0.8,0.80435,0.89796],"boundaries":[0.268,0.643],"margin":0.06,"band":0.1142,"min_answers":6,"groups":[{"name":"Not here","desc":"No data centre here, and no large one in the Sydney water basin."},{"name":"Worried, not settled","desc":"Expect harm and want a pause, but split on saying no."},{"name":"Open, if it’s done well","desc":"Good design and the right conditions can avoid lasting harm."}],"common":{"id":8,"text":"Like more than 3 in 4 people in every group, you want a say in whether and how data centres proceed."}}</script>
+<script>
+/* ================= Where would you sit? (reads #wwys-data; no requests, no cookies, no storage) ================= */
+(function () {
+  const src = document.getElementById('wwys-data'), open = document.getElementById('wwys-open'), strip = document.getElementById('wwys-strip');
+  if (!src || !open || !strip) return;
+  const D = JSON.parse(src.textContent), N = D.statements.length;
+  const ask = document.getElementById('wwys-ask'), done = document.getElementById('wwys-done'), stmt = document.getElementById('wwys-stmt');
+  const count = document.getElementById('wwys-count'), text = document.getElementById('wwys-text'), back = document.getElementById('wwys-back');
+  const dotline = document.getElementById('wwys-dotline'), progress = document.getElementById('wwys-progress');
+  const ans = [...strip.querySelectorAll('.wwys-ans')], card = document.getElementById('map-card');
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const WORD = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+  const answers = new Array(N).fill(null);           // 1 agree, -1 disagree, 0 pass, null not answered yet
+  let at = 0, finished = false, placed = null;
+  const sides = () => answers.filter(v => v === 1 || v === -1).length;
+  // the placement: a straight-line fit to how the people who took part answered; statements not answered yet take the average
+  const place = () => Math.min(1, Math.max(0, answers.reduce((x, v, i) => x + D.weights[i] * (v === null ? D.means[i] : v), D.intercept)));
+  const DOT = ['g2', 'g2b', 'g1'], esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const name = g => `<i class="dot ${DOT[g]}" aria-hidden="true"></i>${esc(D.groups[g].name)}`;
+  function verdict(x) {
+    const [t1, t2] = D.boundaries, g = x < t1 ? 0 : (x < t2 ? 1 : 2), d1 = Math.abs(x - t1), d2 = Math.abs(x - t2);
+    return { g, between: Math.min(d1, d2) < D.margin ? (d1 <= d2 ? [0, 1] : [1, 2]) : null };
+  }
+  const where = v => v.between ? `between <b>${name(v.between[0])}</b> and <b>${name(v.between[1])}</b>` : `closest to <b>${name(v.g)}</b>`;
+  // the dot: once six answers agree or disagree, and after every answer from then on
+  function update() {
+    const n = sides();
+    placed = n >= D.min_answers ? place() : null;
+    draw();
+    dotline.innerHTML = placed === null
+      ? `Your dot appears on the map after ${WORD[D.min_answers]} agree or disagree answers` + (n ? ` (${n} so far).` : '.')
+      : `Your dot is on the map below, ${where(verdict(placed))}.`;
+  }
+  // the statement area keeps the height of the longest statement, so the map doesn't jump between questions
+  function steady() {
+    if (ask.hidden || strip.hidden) return;
+    stmt.style.minHeight = ''; const keep = text.textContent; let hi = 0;
+    D.statements.forEach(st => { text.textContent = st.text; hi = Math.max(hi, stmt.offsetHeight); });
+    text.textContent = keep; stmt.style.minHeight = hi + 'px';
+  }
+  function show(i, focus) {
+    at = i; finished = false; ask.hidden = false; done.hidden = true;
+    count.textContent = `${i + 1} of ${N}`; text.textContent = D.statements[i].text;
+    ans.forEach(b => b.setAttribute('aria-pressed', String(answers[i] !== null && +b.dataset.v === answers[i])));
+    back.disabled = i === 0;
+    progress.textContent = `${i + 1} of ${N}`;
+    if (!stmt.style.minHeight) steady();
+    if (focus) stmt.focus();
+  }
+  function finish() {
+    finished = true; ask.hidden = true; done.hidden = false;
+    const n = sides(); let h;
+    if (n < D.min_answers) {
+      h = `<p class="wwys-you">You agreed or disagreed with ${WORD[n]} of the ${WORD[N]}. Agree or disagree with at least ${WORD[D.min_answers]} to see where you’d sit.</p>`
+        + `<div class="wwys-acts"><button class="btn line" type="button" data-act="back">Back</button><button class="btn line" type="button" data-act="again">Start again</button></div>`;
+    } else {
+      const v = verdict(placed);
+      h = `<p class="wwys-you"><i class="you-dot" aria-hidden="true"></i><span>` + (v.between
+        ? `You’re between <b>${name(v.between[0])}</b> and <b>${name(v.between[1])}</b>.`
+        : `You’d be closest to <b>${name(v.g)}</b>.`) + `</span></p>`;
+      // the page's main finding, named, and only for a reader who agreed with it (the circle at the top makes the same claim)
+      const ci = D.common ? D.statements.findIndex(st => st.id === D.common.id) : -1;
+      if (ci >= 0 && answers[ci] === 1) h += `<p>${D.common.text}</p>`;
+      h += `<p class="wwys-sr">Your dot is on the map below, ${where(v)}.</p>`;
+      h += `<div class="wwys-acts"><button class="btn line" type="button" data-act="again">Start again</button><p class="wwys-privacy">Your answers stay in your browser. Nothing is sent or saved.</p></div>`;
+    }
+    done.innerHTML = h; done.focus();
+  }
+  ans.forEach(b => b.addEventListener('click', () => {
+    answers[at] = +b.dataset.v; update();
+    if (at < N - 1) show(at + 1, true); else finish();
+  }));
+  back.addEventListener('click', () => { if (at > 0) show(at - 1, true); });
+  done.addEventListener('click', e => {
+    const b = e.target.closest('[data-act]'); if (!b) return;
+    if (b.dataset.act === 'back') show(N - 1, true);
+    else { answers.fill(null); update(); show(0, true); }
+  });
+  // keep the strip and the map on screen together when it opens
+  function inView() {
+    const r = card.getBoundingClientRect(), s = strip.getBoundingClientRect(), H = innerHeight;
+    if (r.top >= 0 && r.bottom <= H) return;
+    const y = r.height <= H ? r.bottom - H : s.top - 12;       // the whole card if it fits, otherwise from the strip down
+    window.scrollBy({ top: y, behavior: still ? 'auto' : 'smooth' });
+  }
+  open.addEventListener('click', () => {
+    const on = open.getAttribute('aria-expanded') !== 'true';
+    open.setAttribute('aria-expanded', String(on)); strip.hidden = !on;
+    if (on) {
+      update();
+      if (finished) { ask.hidden = true; done.hidden = false; } else { show(at, false); steady(); }
+      inView();
+      (finished ? done : stmt).focus({ preventScroll: true });
+    } else draw();
+  });
+  window.addEventListener('resize', () => { clearTimeout(steady.t); steady.t = setTimeout(steady, 150); });
+  // the reader's dot: on the map's line, with a soft band for the uncertainty; drawn only while the strip is open,
+  // and redrawn whenever the map is laid out
+  function draw(L) {
+    L = L || window.__mapLayout;
+    const svg = document.getElementById('map'); if (!L || !svg) return;
+    svg.querySelectorAll('.wwys-pin, .wwys-band').forEach(e => e.remove());
+    if (placed === null || strip.hidden) return;
+    const NS = 'http://www.w3.org/2000/svg';
+    const mk = (n, at, p) => { const e = document.createElementNS(NS, n); for (const k in at) e.setAttribute(k, at[k]); p.appendChild(e); return e; };
+    const g = mk('g', { class: 'wwys-pin', 'aria-hidden': 'true' }, svg); g.style.pointerEvents = 'none';
+    const X = v => L.lo + Math.min(1, Math.max(0, v)) * (L.hi - L.lo), cx = X(placed), k = L.k, h = 14 * k;
+    const b0 = X(placed - D.band), b1 = X(placed + D.band);
+    // the band goes behind the axis and the dots, so the dots keep their group colours
+    const band = mk('rect', { class: 'wwys-band', 'aria-hidden': 'true', x: b0.toFixed(1), y: (L.axY - h).toFixed(1), width: (b1 - b0).toFixed(1), height: (2 * h).toFixed(1), rx: h.toFixed(1) }, g);
+    const axisG = (svg.querySelector('line.axis') || {}).parentNode;
+    if (axisG && axisG.parentNode === svg) svg.insertBefore(band, axisG);
+    const r = Math.max(8 * k, 2 * L.r);
+    mk('circle', { class: 'wwys-dot', cx: cx.toFixed(1), cy: L.axY.toFixed(1), r: r.toFixed(1), 'stroke-width': (2.5 * k).toFixed(1) }, g);
+    const t = mk('text', { class: 'wwys-lab', x: cx.toFixed(1), y: (L.axY + r + L.fs * 1.05).toFixed(1), 'text-anchor': 'middle' }, g);
+    t.style.fontSize = L.fs + 'px'; t.style.strokeWidth = (5 * k).toFixed(1) + 'px'; t.textContent = 'You';
+    // keep "You" clear of the axis labels at either end: if they would touch, put it above the dot instead (its halo keeps it readable over the dots)
+    const tb = t.getBBox();
+    for (const lab of svg.querySelectorAll('.axis-label')) {
+      const lb = lab.getBBox();
+      if (tb.x < lb.x + lb.width && lb.x < tb.x + tb.width && tb.y < lb.y + lb.height && lb.y < tb.y + tb.height) {
+        t.setAttribute('y', (L.axY - r - L.fs * .45).toFixed(1)); break;
+      }
+    }
+  }
+  (window.__mapHooks = window.__mapHooks || []).push(draw);
+})();
 </script>
 <div class="rxc-shell bottom" role="contentinfo">
   <div class="wrap">
