@@ -3,8 +3,8 @@
 Standalone single-page microsite presenting the results of the
 Warringah community conversation on migration, run by the RadicalxChange
 Foundation with Zali Steggall OAM MP, Federal Member for Warringah (online
-conversation from 30 October 2026, final export 2 December 2026; priority vote
-at a community session on 11 November 2026).
+conversation from 30 October to 29 November 2026, final export 2 December
+2026; priority vote at a community session on 11 November 2026).
 
 Like `/curtin-migration`, this page shares **nothing** with the rest of the
 site: it does not extend `layouts/_base.njk`, and carries its own `<style>`,
@@ -35,10 +35,10 @@ the circle change, regenerate it.
   `eleventyExcludeFromCollections: true`, which keeps it out of search engines
   and the sitemap.
 - It is not linked from /projects, the home page or anywhere else.
-- The status line reads "Completed, December 2026", with a dark dot. The
+- The status line reads "Completed, November 2026", with a dark dot. The
   results come from the final Polis export of 2 December 2026, 10:37am AEDT;
   the last vote was cast on 29 November. The turnout line runs from 30 October
-  to 2 December 2026, the export's date.
+  to 29 November 2026, the day of the last vote.
 - The credit line and the "What happens next" line wait for the office's
   confirmation. The Acknowledgement of Country in the footer is the office's own
   wording, word for word in two paragraphs.
