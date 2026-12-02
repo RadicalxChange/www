@@ -44,22 +44,25 @@ alternate down the page (paper, tint, paper, ...).
 
 The headline is "What Southern Highlands residents said about data centres".
 An earlier headline spoke of setting the terms, which could be read as the
-language of a deal. The lede: "After years of fighting proposals it never
-asked for, most recently a gas-powered data centre near Moss Vale, the
-Southern Highlands asked residents first. Most residents who took part are
-sceptical of a data centre here, and many don't want one at all. But
-whatever their view, they agree on the starting conditions any proposal
-would have to meet before they would even consider it. Meeting them would
-not mean a yes." "Many don't want one at all" rests on the four
+language of a deal. The lede: "The Southern Highlands has spent years
+fighting proposals it never asked for, most recently a gas-powered data
+centre near Moss Vale. This pilot asked a different question: what would any
+proposal have to meet before residents would even consider it? Most who took
+part are sceptical of a data centre here, and many don't want one at all.
+But whatever their view, they agree on the starting conditions. Meeting them
+would not mean a yes." "Many don't want one at all" rests on the four
 outright-no statements: 35 of the 54 people who voted on at least one agreed
-with at least one. The first sentence sets the scene, not a finding; "asked
-residents first" matches the line that opens What happens next. The last
-two say what meeting the starting conditions gets a proposal, residents'
-consideration, and no more: the conditions are necessary, not enough, and
-many in Not here would still say no. Don't write that they would "bring
-residents to the table", and don't drop "Meeting them would not mean a yes":
-support would contradict the line that the work is not evidence of support
-or consent. The lede names no conditions: the principles section gives them
+with at least one. The first sentence sets the scene, not a finding. The
+second says what the pilot asked, outright, so no reader has to guess:
+earlier openings ("got on the front foot", "asked residents first")
+described a change of stance, from defence to attack or consultation before
+a build, and that invited the reading that the pilot was a step towards a
+yes. The last two say where residents stand and where they meet, and what
+meeting the starting conditions gets a proposal: residents' consideration,
+and no more. The conditions are necessary, not enough, and many in Not here
+would still say no. Don't write that they would "bring residents to the
+table", and don't drop "Meeting them would not mean a yes": support would
+contradict the line that the work is not evidence of support or consent. The lede names no conditions: the principles section gives them
 in the community's own words. If a
 list ever returns, back every item with a statement most of all three groups
 agreed with or a top-seven priority-vote condition. A smaller line under the
@@ -93,10 +96,12 @@ happens next".
   line and the share text. Residents' statements, the ballot wording, theme
   titles from the team's synthesis and the partner's independence lines keep
   their own words ("terms", "conditions").
-- The question. The open conversation asked for reactions to a possible data
-  centre. What would have to come first is what the pilot set out to find
-  from those reactions, the vote and the small groups, so the page presents
-  it as the pilot's question, never as the prompt every participant answered.
+- The question. The hero says it outright: "what would any proposal have to
+  meet before residents would even consider it?" It is the pilot's question,
+  answered across its parts: the open conversation asked for reactions to a
+  possible data centre, the vote ranked 13 possible conditions and the small
+  groups talked through what to ask for. So the page says "This pilot asked",
+  never that every participant was asked it.
 - Words the page avoids in its own sentences: "accept" (it read as the
   community giving in; residents' quotes keep their own words),
   "counter-offer" (it implies a negotiation the pilot was not part of),
@@ -577,9 +582,10 @@ happens next".
   The tags on the small-group themes, the vote rows and the pairs use the
   same three heading names, placing each item under the heading it plainly
   asks for (two themes fit none and have no tag).
-- What happens next opens with why the pilot matters: "Communities are
+- What happens next opens with the early-say principle: "Communities are
   usually asked too late, after the key choices are made. This pilot asked
-  residents first." (The hero's first sentence ends the same way.) It names
+  residents early on." (Not "first": the team drafted the vote's conditions
+  and the model before residents saw them.) It names
   the representatives once, in the photo caption; its next paragraph says the
   community presented its principles to them, "pictured below", and that
   they gave the seven principles in-principle support, so the support can't
