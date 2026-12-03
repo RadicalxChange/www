@@ -92,6 +92,15 @@ happens next".
   short names. Fewer boxes and shadows: space and thin rules group things
   instead. Labels in quiet grey text, not pills. Every section opens the same
   way: the heading, then its text underneath.
+- Spacing follows the migration results pages, measured on the built pages:
+  110px around each section (72px on phones); 52px from a section's opening
+  (eyebrow, heading and lead) to its content (32px on phones), with the
+  heading 18px above its lead; 88px above a sub-heading and 26px below it;
+  44px between a section's main parts; 28px before a fold; 22px before a
+  small note; 20 to 24px between cards. The 22 count after the group cards
+  opens the pairs, so the key and the pairs start 52px below it. What happens
+  next keeps its asks centred beside the text, as the migration pages centre
+  their closing circle, with its heading 26px above the text.
 - One name for the shared ground. In its own sentences the page calls what
   all three groups share "starting conditions": in the hero ("some starting
   conditions"), the turning point after the group cards ("They agree on what

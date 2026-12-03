@@ -944,6 +944,28 @@ details.terms{margin-top:36px}
 .wwys-meet li{position:relative;padding-left:1.45em;font-size:1.02rem;line-height:1.4}
 .wwys-meet li + li{margin-top:2px}
 .wwys-meet .ring3{position:absolute;left:0;top:.26em;margin:0}
+
+/* spacing, in line with the migration results pages: 52px from a section's opening to its content (32px on phones),
+   44px between a section's main parts, 28px before a fold, 22px before a small note, 20 to 24px between cards */
+.lead-row,#priorities .lead-row,#how .lead-row{margin-bottom:52px}
+.lead-row .head{margin-bottom:18px}
+#groups .cons{margin-bottom:52px}
+#groups .legend{row-gap:10px}
+.threads-head{margin-bottom:52px}
+.how{margin-bottom:44px}
+details.terms{margin-top:28px}
+.indep{margin-bottom:30px}
+.threads-note{margin-top:22px}
+.voices{gap:24px}
+.tseventh{margin-top:20px}
+.next h2{margin-bottom:26px}
+.next .np + .np{margin-top:.75em}
+.next .np + .np.thanks{margin-top:18px}
+.next .asks-h{margin:44px 0 26px}
+@media (max-width:900px){
+  .lead-row,#priorities .lead-row,#how .lead-row,#groups .cons,.threads-head{margin-bottom:32px}
+  .next .asks-h{margin-top:32px}
+}
 </style>
 </head>
 <body>
