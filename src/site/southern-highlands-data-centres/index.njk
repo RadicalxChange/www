@@ -19,12 +19,12 @@ eleventyExcludeFromCollections: true
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="What Southern Highlands residents said about data centres. 157 people took part. Beside it, the full hall at the report-back forum in Mittagong.">
+<meta property="og:image:alt" content="What Southern Highlands residents said about data centres. 157 people took part. Beside it, the full hall at the report-back forum in Mittagong, and a circle that reads: more than 3 in 4 in all three groups want a say in whether and how data centres proceed.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="What Southern Highlands residents said about data centres">
 <meta name="twitter:description" content="Results from the Southern Highlands data centre pilot, September to October 2026: three groups, the starting conditions they share, and what residents want most.">
 <meta name="twitter:image" content="https://www.radicalxchange.org/assets/southern-highlands-data-centres-og.png">
-<meta name="twitter:image:alt" content="What Southern Highlands residents said about data centres. 157 people took part. Beside it, the full hall at the report-back forum in Mittagong.">
+<meta name="twitter:image:alt" content="What Southern Highlands residents said about data centres. 157 people took part. Beside it, the full hall at the report-back forum in Mittagong, and a circle that reads: more than 3 in 4 in all three groups want a say in whether and how data centres proceed.">
 <link rel="canonical" href="https://www.radicalxchange.org/southern-highlands-data-centres/">
 <link rel="icon" type="image/png" href="/images/logos/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -968,6 +968,79 @@ details.terms{margin-top:28px}
   .lead-row,#priorities .lead-row,#how .lead-row,#groups .cons,.threads-head{margin-bottom:32px}
   .next .asks-h{margin-top:32px}
 }
+
+/* ---------- the partners' colours: navy, yellow, olive and lavender ----------
+   Navy is the ink and the hero's ground. The yellow (RxC's, and the palette's chartreuse) means where the groups
+   meet and what to do next: never text or a thin line on white. Lavender tints the quiet bands. The three groups
+   take the nearest steps of navy's blue, olive and lavender's violet that keep 3:1 on the page and stay apart for
+   colour-blind readers, in both themes. */
+:root{
+  --fizz:#EDFD38; --on-fizz:#003C5F; --navy:#003C5F; --lav:#C0B7F1; --olive:#7C7F3E;
+  --paper:#ffffff; --ink:#003C5F; --card:#ffffff; --muted:#4D6070;
+  --line:rgba(0,60,95,.16); --track:#E0E5ED; --tint:#F1EEFC; --deep:#003C5F;
+  --g2:#165D8B; --g2b:#7D8033; --g1:#9181D2;
+  --agree:color-mix(in srgb,var(--fizz) 28%,#fff); --agree-edge:transparent; --edge:var(--navy);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#081D2C; --ink:#ffffff; --card:#112636; --muted:#B6BDD2;
+    --line:rgba(255,255,255,.16); --track:#2D3D49; --tint:#16243A; --deep:#03131F;
+    --g2:#206FA3; --g2b:#898C35; --g1:#A08EE8;
+    --agree:var(--tint); --agree-edge:var(--fizz); --edge:var(--fizz);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#081D2C; --ink:#ffffff; --card:#112636; --muted:#B6BDD2;
+  --line:rgba(255,255,255,.16); --track:#2D3D49; --tint:#16243A; --deep:#03131F;
+  --g2:#206FA3; --g2b:#898C35; --g1:#A08EE8;
+  --agree:var(--tint); --agree-edge:var(--fizz); --edge:var(--fizz);
+}
+::selection{background:var(--fizz);color:var(--navy)}
+.btn{border-color:var(--ink)}
+.btn.line{color:var(--ink)}
+/* solid buttons in yellow everywhere, as in the hero; on the page they keep a navy edge, since yellow on white has none */
+.btn.solid,.next .btn.solid,.links .btn.solid,.map-top .wwys-open{background:var(--fizz);color:var(--navy);border-color:var(--edge)}
+/* the hero: navy in both themes */
+.hero{background:var(--navy);color:#fff}
+.hero :focus-visible{outline-color:var(--fizz)}
+.hero .sub b{background:var(--fizz);color:var(--navy)}
+.hero .btn.solid{border-color:var(--fizz)}
+.hero .btn.line{color:#fff;border-color:rgba(255,255,255,.75);background:transparent}
+.turnout{opacity:1;color:var(--lav)}
+.pos-h{opacity:1;color:var(--lav)}
+.plabel{color:var(--navy);box-shadow:0 14px 30px -18px rgba(0,0,0,.7)}
+.plabel small,.plabel .chev{color:#4D6070}
+.plabel em{color:#2C4A60}
+/* each group's bar sits inside its white card, so the darkest of the three still shows against the navy; the text
+   keeps its place (8px of border and 20px of padding before, 28px of padding now) */
+.plabel{border-left:0;padding-left:28px}
+.plabel::before{content:"";position:absolute;left:10px;top:12px;bottom:12px;width:6px;border-radius:3px;background:var(--gc)}
+/* where they meet: yellow, inside the three groups' colours, and straight, like the labels beside it (beside the
+   labels, as in version B, it keeps its centring; in a row of its own it needs none) */
+.sticker3{color:var(--navy);box-shadow:0 0 0 2.5px var(--lav);background:linear-gradient(var(--fizz),var(--fizz)) padding-box,conic-gradient(from 0deg,var(--g2) 0 60deg,var(--g2b) 0 120deg,var(--g1) 0 240deg,var(--g2b) 0 300deg,var(--g2) 0) border-box;transform:translateY(-50%)}
+@media (max-width:900px){ .sticker3{transform:none} }
+.meet .sticker3{transform:none}
+.ring3{background:conic-gradient(from 0deg,var(--g2) 0 60deg,var(--g2b) 0 120deg,var(--g1) 0 240deg,var(--g2b) 0 300deg,var(--g2) 0)}
+/* the same mark on the count of statements all three groups backed */
+#groups .cons-n{display:grid;place-items:center;flex:none;width:1.7em;height:1.7em;border-radius:50%;border:6px solid transparent;
+  font-size:clamp(3.4rem,5vw,4.4rem);line-height:1;color:var(--navy);padding-top:.06em;
+  background:linear-gradient(var(--fizz),var(--fizz)) padding-box,conic-gradient(from 0deg,var(--g2) 0 60deg,var(--g2b) 0 120deg,var(--g1) 0 240deg,var(--g2b) 0 300deg,var(--g2) 0) border-box}
+/* "They agree" in a pale yellow, the colour of where they meet (in the dark theme a yellow edge: a dark yellow reads as olive) */
+.half.agree{background:var(--agree);--ring:var(--agree);box-shadow:inset 0 0 0 2px var(--agree-edge)}
+/* the phrase that names the shared ground, marked in the headings that use it, as in the hero */
+.hl{background:var(--fizz);color:var(--navy);padding:0 .08em .07em;border-radius:.08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* the vote's bars in full ink, so they don't read as the blue of one group */
+.qv-bar i{opacity:1}
+/* the vote marks on the small-group cards, and the one navy card among them */
+.vm i{background:color-mix(in srgb,currentColor 20%,transparent)}
+.vm i.y{background:currentColor}
+.voice.feature{background:var(--navy);color:#fff}
+.voice.feature .vm i{background:rgba(255,255,255,.24)}
+.voice.feature .vm i.y{background:var(--fizz)}
+.voice.feature .thread{color:var(--lav)}
+.next :focus-visible{outline-color:var(--ink)}
+footer{background:var(--navy);color:#fff}
+.foot .ack{color:#C9D3DC}
 </style>
 </head>
 <body>
@@ -1108,7 +1181,7 @@ details.terms{margin-top:28px}
     <div class="lead-row">
       <p class="eyebrow">The priority vote, using quadratic voting</p>
       <div class="head">
-        <h2 id="prio-h">The starting conditions residents put first</h2>
+        <h2 id="prio-h">The <span class="hl">starting conditions</span> residents put first</h2>
       </div>
       <p class="deal-lead">The priority vote points the same way. Five of its top six conditions match statements that most people in every group of the open conversation agreed with.</p>
     </div>
@@ -1166,7 +1239,7 @@ details.terms{margin-top:28px}
       <figure><img src="/assets/southern-highlands/forum-hall.jpg" width="1600" height="1066" alt="A full community hall in Mittagong, with residents facing a speaker at a lectern."><figcaption>The report-back forum in Mittagong, 25 October 2026.</figcaption></figure>
     </div>
     <div class="threads">
-      <div class="threads-head"><h2 class="threads-h" id="principles-h">The same starting conditions, wherever residents were asked</h2><div class="threads-leads"><p class="threads-lead">Whether or not they want a data centre here, all three groups back the same starting conditions. Residents turned them into seven principles.</p></div></div>
+      <div class="threads-head"><h2 class="threads-h" id="principles-h">The same <span class="hl">starting conditions</span>, wherever residents were asked</h2><div class="threads-leads"><p class="threads-lead">Whether or not they want a data centre here, all three groups back the same starting conditions. Residents turned them into seven principles.</p></div></div>
       <div class="threads-grid">
         <article class="tcard"><h3>A real say</h3><div class="tc-prin"><p><b>Community leadership.</b> Support community decision-making about priorities and use of funds.</p><p><b>Transparent and accountable.</b> Share the full picture from the start, including what kind of computing is planned, with ongoing independent checks backed by enforceable rules.</p></div>
           <dl class="tc-ev"><div><dt><i class="ring3" aria-hidden="true"></i><a href="#groups">Open conversation</a></dt><dd>More than 3 in 4 in every group want a say in whether and how data centres proceed.</dd></div><div><dt><a href="#priorities">Priority vote</a></dt><dd>Independent checks on pollution and noise came fourth.</dd></div><div><dt><a href="#voices">Small groups</a></dt><dd>Clear information and a real voice: 7 of 10 groups.</dd></div></dl></article>
