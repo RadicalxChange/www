@@ -17,8 +17,9 @@ Fonts) as the other project microsites, and carries the site's Fathom
 analytics snippet.
 
 `index.njk` is raw HTML wrapped in `{% raw %}` so Nunjucks passes it through
-untouched; the only Eleventy features used are the front-matter `permalink`
-and the site-wide posthtml transform. It reuses the Curtin page's stylesheet,
+untouched; the only Eleventy features used are the front matter (`permalink`,
+and `eleventyExcludeFromCollections` while the page is unlisted) and the
+site-wide posthtml transform. It reuses the Curtin page's stylesheet,
 typefaces (Messer Condensed and Suisse Intl, subset to Latin), opinion-map and
 pairs scripts, with a short block of additions.
 
@@ -74,6 +75,46 @@ buttons gives the dates and turnout, as on the other results pages
 link-preview image shows the first two parts). The first
 button goes to the open conversation, the first section, the second to "What
 happens next".
+
+## Unlisted, in two versions
+
+The page is unlisted for now, in two versions, so they can be compared:
+
+- `/southern-highlands-data-centres/` (`index.njk`): the version this README
+  describes, in story order, with the open conversation first and the
+  principles as the payoff.
+- `/southern-highlands-data-centres/b/` (`b/index.njk`): the page as it stood
+  at commit `ea533f3`, before the sections were put in story order. It opens
+  on the seven principles, then how it worked, the small groups and the
+  priority vote, with the open conversation last. The README as of that
+  commit describes it. It is that page byte for byte except for its address
+  (permalink, canonical link and link-preview URL) and the two unlisting
+  lines below. Don't edit it: it is there to compare, as it was.
+
+Both carry `<meta name="robots" content="noindex">`, and
+`eleventyExcludeFromCollections: true` keeps them out of the sitemap. Nothing
+on the site links to either: the home page and `/projects` list the pilot
+under "In the field now", with a link to the partners' project page, not to
+these results.
+
+When one version is chosen, it lives at `/southern-highlands-data-centres/`
+and `b/` goes. If it is the second, move `b/index.njk` here, set its
+permalink, canonical link and link-preview URL back to this address, and
+bring this README in line with it. To list the page, remove the noindex
+line and `eleventyExcludeFromCollections`, and add this card at the top of
+"Recently completed" on `/projects`:
+
+```html
+      <article class="result">
+        <div>
+          <p class="num"><mark>92%</mark></p>
+          <p class="claim">agreed the community should have a meaningful say in whether and under what conditions major data centres proceed, though residents were far apart on the risks of a data centre.</p>
+          <p class="where">Southern Highlands data centres. 157 people cast 4,823 votes on Pol.is and added 146 statements, and 37 ranked 13 conditions with quadratic voting. With Highlands Homegrown Economy, Regen Labs and BWD Strategic, September to October 2026.</p>
+          <a class="more" href="/southern-highlands-data-centres/">Read the results</a>
+        </div>
+        <div class="visual"><svg data-field="southern-highlands-data-centres" viewBox="0 0 160 160" aria-hidden="true"></svg></div>
+      </article>
+```
 
 ## Design rules
 
@@ -569,8 +610,9 @@ happens next".
   both halves of the process's position, whether and on what terms, in
   residents' own vote. Its ring shows the groups' colours: Not here on top,
   Worried, not settled at the sides, Open, if it's done well underneath.
-  `/projects` gives the statement's overall figure, 92% (45 of 49), and
-  counts the priority vote as the page does (37 ballots).
+  The Projects card (under "Unlisted, in two versions" until the page is
+  listed) gives the statement's overall figure, 92% (45 of 49), and counts
+  the priority vote as the page does (37 ballots).
 - The agreement ring. The circle's ring, small, marks ground all three
   groups share wherever the page shows it: beside the 22, on each pair's
   agreeing side, on the principle cards' open conversation lines and in the
