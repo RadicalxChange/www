@@ -21,7 +21,8 @@ untouched; the only Eleventy features used are the front matter (`permalink`,
 and `eleventyExcludeFromCollections` while the page is unlisted) and the
 site-wide posthtml transform. It reuses the Curtin page's stylesheet,
 typefaces (Messer Condensed and Suisse Intl, subset to Latin), opinion-map and
-pairs scripts, with a short block of additions.
+pairs scripts, with a short block of additions, and ends with the partners'
+colours in place of the Curtin page's (see Design rules).
 
 It tells one story, in this order: the open conversation (the map with the
 three groups along the line and a "Where would you sit?" tool, a card for
@@ -60,7 +61,10 @@ described a change of stance, from defence to attack or consultation before
 a build, and that invited the reading that the pilot was a step towards a
 yes. The last three say where residents stand and where they meet, and
 what meeting the starting conditions gets a proposal: residents'
-consideration, and no more. It says "some" because the groups share some
+consideration, and no more. The first two sentences and the last three are
+two paragraphs, as on the migration pages: the setting and the pilot's
+question, then the answer.
+It says "some" because the groups share some
 conditions, not all: 22 of the 75 statements that could be compared won at
 least 70% support in all three groups. The conditions are necessary, not
 enough, and many in Not here would still say no. Don't write that they
@@ -71,8 +75,7 @@ in the community's own words. If a
 list ever returns, back every item with a statement most of all three groups
 agreed with or a top-seven priority-vote condition. A smaller line under the
 buttons gives the dates and turnout, as on the other results pages
-("September and October 2026 · 157 people took part · 104 in a group"; the
-link-preview image shows the first two parts). The first
+("September and October 2026 · 157 people took part · 104 in a group"). The first
 button goes to the open conversation, the first section, the second to "What
 happens next".
 
@@ -88,8 +91,11 @@ The page is unlisted for now, in two versions, so they can be compared:
   on the seven principles, then how it worked, the small groups and the
   priority vote, with the open conversation last. The README as of that
   commit describes it. It is that page byte for byte except for its address
-  (permalink, canonical link and link-preview URL) and the two unlisting
-  lines below. Don't edit it: it is there to compare, as it was.
+  (permalink, canonical link and link-preview URL), the two unlisting lines
+  below and the partners' colours, which both versions share so the
+  comparison stays about the story (its headings predate the name "starting
+  conditions", so none carries the mark). Otherwise don't edit it: it is
+  there to compare, as it was.
 
 Both carry `<meta name="robots" content="noindex">`, and
 `eleventyExcludeFromCollections: true` keeps them out of the sitemap. Nothing
@@ -128,11 +134,22 @@ line and `eleventyExcludeFromCollections`, and add this card at the top of
   party to proceedings as evidence of community support for, or consent to,
   a particular development". Keep that note directly under the principles.
 - Calm design. One strong element per section: its heading, and at most one
-  focal point. Yellow is a highlight, not a background, except in the hero.
+  focal point. Yellow is a highlight, never a background (see Colours).
   Regular weight for anything people read (quotes, list items), bold only for
   short names. Fewer boxes and shadows: space and thin rules group things
   instead. Labels in quiet grey text, not pills. Every section opens the same
   way: the heading, then its text underneath.
+- Colours. The partners' palette: navy #003C5F is the ink, the hero and the
+  footer; lavender #C0B7F1 labels the hero and tints the quiet bands
+  (#F1EEFC); RxC's yellow #EDFD38 (the palette's chartreuse) is the
+  highlight. Yellow has one meaning all the way down, where the groups meet
+  and what to do next: the hero's key phrase and the same phrase in the two
+  headings that name it, the hero circle and the 22 beside the shared
+  statements, the "They agree" side of each pair, and the solid buttons. It
+  is never text or a thin line on white, where it can't be seen; on white,
+  buttons keep a navy edge. The circle sits straight, like the labels beside
+  it. In the dark theme the "They agree" sides get a yellow edge, not a
+  fill: a dark yellow reads as olive, a group's colour.
 - Spacing follows the migration results pages, measured on the built pages:
   110px around each section (72px on phones); 52px from a section's opening
   (eyebrow, heading and lead) to its content (32px on phones), with the
@@ -220,16 +237,19 @@ line and `eleventyExcludeFromCollections`, and add this card at the top of
   measure the new longest line and set the
   cqi value to 96 divided by its width in em. There is no minimum size,
   because a floor would push the longest line out of a narrow phone column.
-- The lede is 1.3rem on wide screens. Screens under 46.5em tall get a
+- The lede is 1.3rem on wide screens. Screens under 47.5em tall get a
   smaller headline and lede (1.16rem), and screens under 38em tall a smaller
   lede still (1.02rem). The heights are in em, so they also catch a taller
   window read at a larger text size. Two-column windows up to 68.75em wide
-  give the lede a little more of the width (columns 1.2 to 1, a 36px gap).
-  These were tuned when the lede grew by about a fifth: a sweep of 216
-  window sizes at a 16px text size found nothing that fit before and
-  overflows now. At 20px, two-column windows under about 1100px wide were
-  already too narrow for the hero to fit one screen at most heights; the
-  stacked layout starts at 900px whatever the text size.
+  give the lede a little more of the width (columns 1.2 to 1, a 36px gap),
+  and set it about 8% smaller at each of those heights (1.2rem, 1.07rem and
+  0.94rem), since it runs longest there. The lede's second paragraph costs
+  about a line, so the shorter hero now starts at 47.5em (it was 46.5em): a
+  sweep of 216 window sizes at a 16px text size and 204 at 20px found
+  nothing that fit with one paragraph and overflows with two. At 20px,
+  two-column windows under about 1100px wide were already too narrow for
+  the hero to fit one screen at most heights; the stacked layout starts at
+  900px whatever the text size.
 - The hero buttons have slightly less side padding than the Curtin sheet's,
   so the two sit side by side in a 1440px window at a 20px text size.
 - The hero's right column holds one label per group (its count, name and a
@@ -270,10 +290,15 @@ line and `eleventyExcludeFromCollections`, and add this card at the top of
   of the forum photos by John Swainston (the "JDS" files in the project's
   media folder).
 - Link-preview image: `src/site/assets/southern-highlands-data-centres-og.png`
-  (1200×630), rendered from the page's own fonts and copy. It shows the
-  headline, the head count, a forum photo and two quotes from the small
-  groups that the hero no longer carries. Regenerate it if the headline or
-  the head count change.
+  (1200×630), rendered from the page's own fonts and copy, in the partners'
+  colours. It shows the headline, the pilot's question under the words that
+  introduce it in the hero ("This pilot asked a different question:"), a
+  forum photo and the hero circle, each as the page has it, so it says
+  nothing the page doesn't. The question says what the pilot was for, where
+  a head count said only how many took part. Version B shares the image,
+  though its hero doesn't ask the question: if B is the version kept, drop
+  the question from the image. Regenerate it if the headline, the question
+  or the circle change.
 - Priority vote ballots: `src/site/assets/southern-highlands/priority-vote-ballots.csv`,
   the 37 counted ballots with voter names removed and the order scrambled.
   Never publish the raw QV export: it carries voter names.
@@ -334,9 +359,13 @@ line and `eleventyExcludeFromCollections`, and add this card at the top of
   as on the Curtin page, so none wall up against it. There is no vertical
   scale. Dots glide into place when the map scrolls into view (reduced motion
   shows them in place).
-- Each group is drawn in its colour: Not here #D6286A, Worried, not settled
-  #EE8DB0 (a lighter shade of the same hue, since both come from Polis's
-  more concerned group) and Open, if it's done well #6F45F0. Each name sits
+- Each group is drawn in one of the partners' hues, at the nearest step that
+  keeps 3:1 against the page and stays apart from the other two for
+  colour-blind readers, in both themes: Not here #165D8B (navy's blue),
+  Worried, not settled #7D8033 (olive) and Open, if it's done well #9181D2
+  (lavender's violet); in the dark theme #206FA3, #898C35 and #A08EE8. The
+  partners' own lavender is too pale for a dot on white, and their navy is
+  the ink. Each name sits
   over the middle of its heap (between its 10th and 90th percentile dots),
   nudged apart where two would touch, with its count under it on wide
   screens; on phones a name may take two lines and the counts are left to
