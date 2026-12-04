@@ -75,8 +75,7 @@ in the community's own words. If a
 list ever returns, back every item with a statement most of all three groups
 agreed with or a top-seven priority-vote condition. A smaller line under the
 buttons gives the dates and turnout, as on the other results pages
-("September and October 2026 · 157 people took part · 104 in a group"; the
-link-preview image shows the head count). The first
+("September and October 2026 · 157 people took part · 104 in a group"). The first
 button goes to the open conversation, the first section, the second to "What
 happens next".
 
@@ -292,9 +291,14 @@ line and `eleventyExcludeFromCollections`, and add this card at the top of
   media folder).
 - Link-preview image: `src/site/assets/southern-highlands-data-centres-og.png`
   (1200×630), rendered from the page's own fonts and copy, in the partners'
-  colours. It shows the headline, the head count, a forum photo and the
-  hero circle, each as the page has it, so it says nothing the page doesn't.
-  Regenerate it if the headline, the head count or the circle change.
+  colours. It shows the headline, the pilot's question under the words that
+  introduce it in the hero ("This pilot asked a different question:"), a
+  forum photo and the hero circle, each as the page has it, so it says
+  nothing the page doesn't. The question says what the pilot was for, where
+  a head count said only how many took part. Version B shares the image,
+  though its hero doesn't ask the question: if B is the version kept, drop
+  the question from the image. Regenerate it if the headline, the question
+  or the circle change.
 - Priority vote ballots: `src/site/assets/southern-highlands/priority-vote-ballots.csv`,
   the 37 counted ballots with voter names removed and the order scrambled.
   Never publish the raw QV export: it carries voter names.
