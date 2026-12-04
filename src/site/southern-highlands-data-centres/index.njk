@@ -453,7 +453,7 @@ footer{background:#000;color:#fff;padding:48px 0 56px}
 }
 /* short laptop screens (1366 by 768 leaves about 650px): a smaller headline and lede keep the buttons in view.
    The height is in em so it also catches a taller screen read at a larger browser text size. */
-@media (min-width:901px) and (max-height:46.5em){
+@media (min-width:901px) and (max-height:47.5em){
   .hero-grid{padding-top:28px}
   .hero h1{font-size:min(13.7cqi,10vh,6.6rem);margin-bottom:18px}
   .hero .sub{font-size:1.16rem;margin-bottom:22px}
@@ -1041,6 +1041,14 @@ details.terms{margin-top:28px}
 .next :focus-visible{outline-color:var(--ink)}
 footer{background:var(--navy);color:#fff}
 .foot .ack{color:#C9D3DC}
+
+/* the hero's paragraph in two, as on the migration pages: the setting and the pilot's question, then the answer */
+.hero .sub.intro{margin-bottom:.55em}
+/* narrow two-column windows, where the lede runs longest: about 8% smaller at each window height, so the split
+   pushes nothing off the first screen that fit there before */
+@media (min-width:901px) and (max-width:68.75em){ .hero .sub{font-size:1.2rem} }
+@media (min-width:901px) and (max-width:68.75em) and (max-height:47.5em){ .hero .sub{font-size:1.07rem} }
+@media (min-width:901px) and (max-width:68.75em) and (max-height:38em){ .hero .sub{font-size:.94rem} }
 </style>
 </head>
 <body>
@@ -1066,7 +1074,8 @@ footer{background:var(--navy);color:#fff}
     <div class="hero-grid">
       <div>
         <h1><span class="nw">What Southern Highlands</span> <span class="nw">residents said about</span> <span class="nw">data centres</span></h1>
-        <p class="sub">The Southern Highlands has spent years fighting proposals it never asked for, most recently a gas-powered data centre near Moss Vale. This pilot asked a different question: what would any proposal have to meet before residents would even consider&nbsp;it? Most who took part are sceptical of a data centre here, and many don’t want one at all. But whatever their view, they agree on some <b>starting conditions</b>. Meeting them would not mean a&nbsp;yes.</p>
+        <p class="sub intro">The Southern Highlands has spent years fighting proposals it never asked for, most recently a gas-powered data centre near Moss Vale. This pilot asked a different question: what would any proposal have to meet before residents would even consider&nbsp;it?</p>
+        <p class="sub">Most who took part are sceptical of a data centre here, and many don’t want one at all. But whatever their view, they agree on some <b>starting conditions</b>. Meeting them would not mean a&nbsp;yes.</p>
         <div class="actions"><a class="btn solid" href="#groups">See what residents said</a><a class="btn line" href="#next">What happens next</a></div>
         <p class="turnout"><span>September and October 2026 ·</span> <span><b>157 people</b> took part ·</span> <span>104 in a group</span></p>
       </div>

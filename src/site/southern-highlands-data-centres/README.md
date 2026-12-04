@@ -61,7 +61,10 @@ described a change of stance, from defence to attack or consultation before
 a build, and that invited the reading that the pilot was a step towards a
 yes. The last three say where residents stand and where they meet, and
 what meeting the starting conditions gets a proposal: residents'
-consideration, and no more. It says "some" because the groups share some
+consideration, and no more. The first two sentences and the last three are
+two paragraphs, as on the migration pages: the setting and the pilot's
+question, then the answer.
+It says "some" because the groups share some
 conditions, not all: 22 of the 75 statements that could be compared won at
 least 70% support in all three groups. The conditions are necessary, not
 enough, and many in Not here would still say no. Don't write that they
@@ -235,16 +238,19 @@ line and `eleventyExcludeFromCollections`, and add this card at the top of
   measure the new longest line and set the
   cqi value to 96 divided by its width in em. There is no minimum size,
   because a floor would push the longest line out of a narrow phone column.
-- The lede is 1.3rem on wide screens. Screens under 46.5em tall get a
+- The lede is 1.3rem on wide screens. Screens under 47.5em tall get a
   smaller headline and lede (1.16rem), and screens under 38em tall a smaller
   lede still (1.02rem). The heights are in em, so they also catch a taller
   window read at a larger text size. Two-column windows up to 68.75em wide
-  give the lede a little more of the width (columns 1.2 to 1, a 36px gap).
-  These were tuned when the lede grew by about a fifth: a sweep of 216
-  window sizes at a 16px text size found nothing that fit before and
-  overflows now. At 20px, two-column windows under about 1100px wide were
-  already too narrow for the hero to fit one screen at most heights; the
-  stacked layout starts at 900px whatever the text size.
+  give the lede a little more of the width (columns 1.2 to 1, a 36px gap),
+  and set it about 8% smaller at each of those heights (1.2rem, 1.07rem and
+  0.94rem), since it runs longest there. The lede's second paragraph costs
+  about a line, so the shorter hero now starts at 47.5em (it was 46.5em): a
+  sweep of 216 window sizes at a 16px text size and 204 at 20px found
+  nothing that fit with one paragraph and overflows with two. At 20px,
+  two-column windows under about 1100px wide were already too narrow for
+  the hero to fit one screen at most heights; the stacked layout starts at
+  900px whatever the text size.
 - The hero buttons have slightly less side padding than the Curtin sheet's,
   so the two sit side by side in a 1440px window at a 20px text size.
 - The hero's right column holds one label per group (its count, name and a
