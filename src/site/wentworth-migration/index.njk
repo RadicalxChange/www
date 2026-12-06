@@ -10,8 +10,8 @@ eleventyExcludeFromCollections: true
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Wentworth on migration: preliminary results">
-<meta property="og:description" content="Preliminary results from the Wentworth community conversation on migration: three groups, where they agree, and the changes people want most.">
+<meta property="og:title" content="Wentworth on migration: what 258 people told us">
+<meta property="og:description" content="Results from the Wentworth community conversation on migration, November and December 2026: four groups, where they agree, and the changes people want most.">
 <meta property="og:url" content="https://www.radicalxchange.org/wentworth-migration/">
 <meta property="og:site_name" content="RadicalxChange">
 <meta property="og:image" content="https://www.radicalxchange.org/assets/wentworth-migration-og.png">
@@ -19,29 +19,31 @@ eleventyExcludeFromCollections: true
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Wentworth wants joined-up planning for migration. Preliminary results from the Wentworth community conversation on migration: 154 people took part. Beside it, the three groups and what all three agree on." data-k-attr="ogalt">
+<meta property="og:image:alt" content="Wentworth wants joined-up planning for migration. Results from the Wentworth community conversation on migration, beside the four groups and what all four agree on." data-k-attr="ogalt">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Wentworth on migration: preliminary results">
-<meta name="twitter:description" content="Preliminary results from the Wentworth community conversation on migration: three groups, where they agree, and the changes people want most.">
+<meta name="twitter:title" content="Wentworth on migration: what 258 people told us">
+<meta name="twitter:description" content="Results from the Wentworth community conversation on migration, November and December 2026: four groups, where they agree, and the changes people want most.">
 <meta name="twitter:image" content="https://www.radicalxchange.org/assets/wentworth-migration-og.png">
-<meta name="twitter:image:alt" content="Wentworth wants joined-up planning for migration. Preliminary results from the Wentworth community conversation on migration: 154 people took part. Beside it, the three groups and what all three agree on." data-k-attr="ogalt">
+<meta name="twitter:image:alt" content="Wentworth wants joined-up planning for migration. Results from the Wentworth community conversation on migration, beside the four groups and what all four agree on." data-k-attr="ogalt">
 <link rel="canonical" href="https://www.radicalxchange.org/wentworth-migration/">
 <link rel="icon" type="image/png" href="/images/logos/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Figtree:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap">
-<title>Wentworth on migration: preliminary results</title>
-<meta name="description" content="Preliminary results from the Wentworth community conversation on migration: three groups, where they agree, and the changes people want most.">
+<title>Wentworth on migration: what 258 people told us</title>
+<meta name="description" content="Results from the Wentworth community conversation on migration, November and December 2026: four groups, where they agree, and the changes people want most.">
 <style>
 /* Layout: the RxC results template, in Allegra Spender's brand (allegraspender.com.au): the logo teal #25C8CF
    for the hero and closing band, near-black #1D1F2D type, the rose #BF0059 for the boxed headline line and the
-   main buttons, the dark teal #0E788F for the agreement band, Lora headings and Figtree text. Three group
-   colours: gold for Group 1, violet for Group 3, and a lighter violet for Group 2, the part of Polis's violet
-   group nearest the border (the results pages' rule, in the same values as the other three-group pages). None of them is the
-   brand's teal or rose, and nothing on the page is red. */
+   main buttons, the dark teal #0E788F for the agreement band, Lora headings and Figtree text. Four group
+   colours, one hue for each of Polis's two groups: gold for Group 1 and a lighter gold for Group 2, the part of
+   the gold group nearest the border; violet for Group 4 and a lighter violet for Group 3, the part of the violet
+   group nearest the border (the results pages' rule). The lighter shades sit below 3:1 against the page, so every
+   figure is also written out. None of them is the brand's teal or rose, and nothing on the page is red. */
 :root{
   --cyan:#25C8CF; --on-cyan:#1D1F2D; --navy:#1D1F2D; --rose:#BF0059; --bar:#1DABB8;
-  --g1:#a97c0c; --g2:#a497ef; --g3:#7562d4; --g1-soft:#f6f0e1; --g2-soft:#f5f3fe; --g3-soft:#efedfb;
+  --g1:#a97c0c; --g2:#dbb030; --g3:#a497ef; --g4:#7562d4;
+  --g1-soft:#f6f0e1; --g2-soft:#fcf7e8; --g3-soft:#f5f3fe; --g4-soft:#efedfb;
   --paper:#ffffff; --ink:#212529; --heading:#1D1F2D; --card:#ffffff; --muted:#585d6b;
   --line:rgba(29,31,45,.16); --track:#e4e6eb; --tint:#F9F7F5; --deep:#0E788F; --on-deep:#eaf6f7;
   --display:"Lora",Georgia,"Times New Roman",serif;
@@ -53,13 +55,15 @@ eleventyExcludeFromCollections: true
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --g1:#bb8b1a; --g2:#8f86e7; --g3:#6250c1; --g1-soft:#272212; --g2-soft:#252340; --g3-soft:#1e1c36;
+    --g1:#8a6713; --g2:#bc9729; --g3:#8f86e7; --g4:#6250c1;
+    --g1-soft:#272212; --g2-soft:#2d2816; --g3-soft:#252340; --g4-soft:#1e1c36;
     --paper:#12131b; --ink:#e9ebf1; --heading:#e9ebf1; --card:#1c1e2b; --muted:#a9aebc;
     --line:rgba(255,255,255,.15); --track:#2c2f3f; --tint:#171922; --deep:#0b4652; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --g1:#bb8b1a; --g2:#8f86e7; --g3:#6250c1; --g1-soft:#272212; --g2-soft:#252340; --g3-soft:#1e1c36;
+  --g1:#8a6713; --g2:#bc9729; --g3:#8f86e7; --g4:#6250c1;
+  --g1-soft:#272212; --g2-soft:#2d2816; --g3-soft:#252340; --g4-soft:#1e1c36;
   --paper:#12131b; --ink:#e9ebf1; --heading:#e9ebf1; --card:#1c1e2b; --muted:#a9aebc;
   --line:rgba(255,255,255,.15); --track:#2c2f3f; --tint:#171922; --deep:#0b4652; color-scheme:dark;
 }
@@ -77,7 +81,7 @@ a{color:inherit}
 .btn.line{background:transparent;color:var(--navy)}
 .btn:hover{transform:translateY(-1px)}
 .dot{width:12px;height:12px;border-radius:50%;display:inline-block;flex:none}
-.dot.g1{background:var(--g1)} .dot.g2{background:var(--g2)} .dot.g3{background:var(--g3)}
+.dot.g1{background:var(--g1)} .dot.g2{background:var(--g2)} .dot.g3{background:var(--g3)} .dot.g4{background:var(--g4)}
 .pill{display:inline-block;font-weight:600;font-size:.9rem;background:var(--navy);color:#fff;border-radius:99px;padding:.3rem .85rem}
 q{quotes:"“" "”"}
 
@@ -99,7 +103,7 @@ q{quotes:"“" "”"}
 .sticker{position:relative;width:8.25rem;height:8.25rem;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;text-align:center;transform:rotate(-12deg);z-index:3;padding:0 .7rem}
 .sticker b{display:block;font-family:var(--display);font-weight:700;font-size:1.9rem;line-height:1;margin:.1rem 0 .2rem}
 .sticker span{display:block;font-size:.6rem;font-weight:600;line-height:1.2}
-/* Hero: one label per group (size, name, one-line description) and the circle for what all three groups agree
+/* Hero: one label per group (size, name, one-line description) and the circle for what all four groups agree
    on. No quote cards, and no at-a-glance row (the results pages' common format). Each label links
    to its group card; the circle links to the agreement section. */
 .hero .sub{max-width:none}
@@ -114,11 +118,12 @@ q{quotes:"“" "”"}
 .hero .glabel .chev{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:1.15rem;color:#585d6b}
 .hero .glabel:hover b,.hero .glabel:focus-visible b{text-decoration:underline;text-underline-offset:3px}
 .hero .glabel:focus-visible,.hero .sticker:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
-/* The circle's ring is in bands, like the groups: Group 1's colour on top, Group 2's at the sides and Group 3's
-   underneath. "from 12deg" undoes the sticker's -12deg tilt so the bands stay level. */
+/* The circle's ring is in bands, like the groups: Group 1's colour on top, Group 2's and Group 3's down the sides
+   and Group 4's underneath, a quarter of the ring each. "from 12deg" undoes the sticker's -12deg tilt so the bands
+   stay level. */
 .hero .sticker{position:absolute;right:-6px;top:50%;margin:0;width:10.5rem;height:10.5rem;transform:translateY(-50%) rotate(-12deg);
   border:7px solid transparent;text-decoration:none;
-  background:linear-gradient(var(--navy),var(--navy)) padding-box,conic-gradient(from 12deg,var(--g1) 0 60deg,var(--g2) 0 120deg,var(--g3) 0 240deg,var(--g2) 0 300deg,var(--g1) 0) border-box}
+  background:linear-gradient(var(--navy),var(--navy)) padding-box,conic-gradient(from 12deg,var(--g1) 0 45deg,var(--g2) 0 90deg,var(--g3) 0 135deg,var(--g4) 0 225deg,var(--g3) 0 270deg,var(--g2) 0 315deg,var(--g1) 0) border-box}
 .hero .sticker:hover{transform:translateY(-50%) rotate(-12deg) scale(1.03)}
 @media (min-width:901px) and (max-height:53em){
   .hero .glabels{gap:12px}
@@ -150,10 +155,10 @@ section.block{padding:104px 0}
 /* ---------- group cards ---------- */
 .groups-row{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:28px}
 .gcard{border-radius:28px;padding:26px 30px 30px;background:var(--gsoft);border-top:12px solid var(--gc)}
-.gcard.one{--gc:var(--g1);--gsoft:var(--g1-soft)} .gcard.two{--gc:var(--g2);--gsoft:var(--g2-soft)} .gcard.three{--gc:var(--g3);--gsoft:var(--g3-soft)}
-/* each card: its size and name, a label, then its statements side by side (as on the other three-group results pages); Group 2's card
-   shows where it sides with each of the other groups, in two columns, and the statement it backed more than both,
-   across them */
+.gcard.one{--gc:var(--g1);--gsoft:var(--g1-soft)} .gcard.two{--gc:var(--g2);--gsoft:var(--g2-soft)} .gcard.three{--gc:var(--g3);--gsoft:var(--g3-soft)} .gcard.four{--gc:var(--g4);--gsoft:var(--g4-soft)}
+/* each card: its size and name, a label, then its statements side by side (as on the other results pages); the two
+   middle groups' cards show where each sides with the groups either side of it, in two columns, and the statement
+   it backed more than any other group, across them */
 .gcard .stand{font-weight:600;font-size:1.02rem;color:var(--heading);margin:0 0 12px}
 .gcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .gcols.two{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -161,7 +166,14 @@ section.block{padding:104px 0}
 .gcol{display:flex;flex-direction:column;gap:12px}
 .gcol.wide{grid-column:1/-1}
 .gcol.wide .side{margin-top:8px}
-.gcard .side{display:flex;align-items:center;gap:8px;margin:0;font-weight:600;font-size:.95rem;line-height:1.3;color:var(--heading)}
+.gcard .side{display:flex;align-items:flex-start;gap:8px;margin:0;font-weight:600;font-size:.95rem;line-height:1.3;color:var(--heading)}
+/* a heading that wraps keeps its dot on the first line */
+.gcard .side .dot{margin-top:calc((1.235rem - 12px) / 2)}
+/* side by side, the two columns share their rows, so a heading that wraps doesn't push its boxes below the other column's */
+@supports (grid-template-rows:subgrid){@media (min-width:901px){
+  .gcols.two>.gcol:not(.wide){display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:12px}
+  .gcols.two>.gcol:not(.wide)>.side{align-self:end}
+}}
 .qbox.wide{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:8px 28px;align-items:center}
 .qbox.wide q{margin-bottom:0}
 .qbox .tag{font-size:.82rem;font-weight:600;color:var(--muted);margin:0 0 6px}
@@ -387,6 +399,7 @@ footer{background:var(--navy);color:#fff;padding:48px 0 56px}
 .rxc-shell .crumbs span.here{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .rxc-shell .status{display:inline-flex;align-items:center;gap:.4rem;color:var(--quiet)}
 .rxc-shell .status i{width:.5rem;height:.5rem;border-radius:50%;background:var(--voice-b);display:inline-block}
+.rxc-shell .status.done i{background:var(--ink)}
 .rxc-shell .btn{border:2px solid var(--ink);padding:.45rem .8rem;font-weight:600;font-size:14px;line-height:1;color:var(--ink)}
 .rxc-shell .btn:hover{background:var(--ink);color:var(--paper);text-decoration:none}
 .rxc-shell .right{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
@@ -434,7 +447,7 @@ footer{background:var(--navy);color:#fff;padding:48px 0 56px}
       <span class="here">Wentworth on migration</span>
     </nav>
     <div class="right">
-      <span class="status"><i></i><span data-k="status">Preliminary results, data to 4:45am AEDT, 20 November 2026</span></span>
+      <span class="status done"><i></i><span data-k="status">Completed, December 2026</span></span>
       <a class="btn" href="mailto:info@radicalxchange.org?subject=Wentworth%20migration%20results">Contact the team</a>
     </div>
   </div>
@@ -446,17 +459,18 @@ footer{background:var(--navy);color:#fff;padding:48px 0 56px}
       <div class="hero-text">
         <h1><span class="ln">Wentworth wants</span><span class="ln"><span class="box">joined-up planning</span></span><span class="ln">for migration</span></h1>
         <p class="sub intro" data-k="intro">Multiculturalism is central to Australia’s story, identity and future. As debate over migration levels and settings continues, this process offers a more nuanced, participatory way for communities to give feedback on immigration policy.</p>
-        <p class="sub" data-k="herosub">People here disagree about how many should come and who should be chosen. But all three groups want state and federal planning aligned, and a much more transparent system. When people voted on priorities, planning migration with housing and infrastructure came first.</p>
+        <p class="sub" data-k="herosub">People here disagree about how many should come and who should be chosen. But all four groups want state and federal plans to line up, and a much more transparent migration system. When asked which changes they want most, people put planning migration with housing and infrastructure first.</p>
         <div class="actions"><a class="btn solid" href="#groups">See what Wentworth said</a><a class="btn line" href="#priorities">The changes people want most</a></div>
-        <p class="turnout" data-k="turnout">Since 2 November 2026 · 154 people have taken part · 131 in a group</p>
+        <p class="turnout" data-k="turnout">2 November to 3 December 2026 · 258 people took part · 219 in the four groups</p>
       </div>
       <div class="cards">
-        <div class="glabels" role="list" aria-label="The three groups">
-          <div role="listitem"><a class="glabel" href="#group-1" style="--gc:var(--g1)"><small data-k="hl1n">Group 1 · 84 people</small><b><span data-gname="1">Migration works</span></b><em><span data-gdesc="1">Migration is good for us; do more for refugees.</span></em><span class="chev" aria-hidden="true">↓</span></a></div>
-          <div role="listitem"><a class="glabel" href="#group-2" style="--gc:var(--g2)"><small data-k="hl2n">Group 2 · 32 people</small><b><span data-gname="2">Fewer, but flexible</span></b><em><span data-gdesc="2">Housing and English first, but open to care workers.</span></em><span class="chev" aria-hidden="true">↓</span></a></div>
-          <div role="listitem"><a class="glabel" href="#group-3" style="--gc:var(--g3)"><small data-k="hl3n">Group 3 · 15 people</small><b><span data-gname="3">Fewer, chosen more carefully</span></b><em><span data-gdesc="3">Tie migration to local housing and jobs.</span></em><span class="chev" aria-hidden="true">↓</span></a></div>
+        <div class="glabels" role="list" aria-label="The four groups">
+          <div role="listitem"><a class="glabel" href="#group-1" style="--gc:var(--g1)"><small data-k="hl1n">Group 1 · 97 people</small><b><span data-gname="1">Migration works</span></b><em><span data-gdesc="1">Migration is good for us, and we should do more for refugees.</span></em><span class="chev" aria-hidden="true">↓</span></a></div>
+          <div role="listitem"><a class="glabel" href="#group-2" style="--gc:var(--g2)"><small data-k="hl2n">Group 2 · 68 people</small><b><span data-gname="2">Works, with firmer rules</span></b><em><span data-gdesc="2">Migration is good for us, but newcomers should speak English.</span></em><span class="chev" aria-hidden="true">↓</span></a></div>
+          <div role="listitem"><a class="glabel" href="#group-3" style="--gc:var(--g3)"><small data-k="hl3n">Group 3 · 25 people</small><b><span data-gname="3">Fewer, but flexible</span></b><em><span data-gdesc="3">We need more homes before more people, but we’ll make room for care workers.</span></em><span class="chev" aria-hidden="true">↓</span></a></div>
+          <div role="listitem"><a class="glabel" href="#group-4" style="--gc:var(--g4)"><small data-k="hl4n">Group 4 · 29 people</small><b><span data-gname="4">Fewer, chosen more carefully</span></b><em><span data-gdesc="4">Too many people have come too quickly, and we should train Australians first.</span></em><span class="chev" aria-hidden="true">↓</span></a></div>
         </div>
-        <a class="sticker" href="#agree" aria-label="More than 9 in 10 in all three groups want state and federal planning aligned. See what they agree on."><div aria-hidden="true" data-k="sticker"><span>More than</span><b>9 in 10</b><span>in all three groups want state and federal planning aligned</span></div></a>
+        <a class="sticker" href="#agree" aria-label="More than 4 in 5 in all four groups want state and federal plans to line up. See what they agree on."><div aria-hidden="true" data-k="sticker"><span>More than</span><b>4 in 5</b><span>in all four groups want state and federal plans to line up</span></div></a>
       </div>
     </div>
   </div>
@@ -466,13 +480,13 @@ footer{background:var(--navy);color:#fff;padding:48px 0 56px}
 <section class="block" id="groups" aria-labelledby="groups-h">
   <div class="wrap">
     <div class="head">
-      <h2 id="groups-h">Most people fit into one of three groups</h2>
+      <h2 id="groups-h">Most people fit into one of four groups</h2>
     </div>
 
     <div class="sub-head"><h3>Where everyone sits</h3></div>
     <div class="map-card" id="map-card">
       <p class="map-lead">Each dot is one person, placed by how they voted. People who voted alike sit close together, so the higher the pile, the more people voted that way.</p>
-      <svg id="map" viewBox="0 0 1000 300" role="img" aria-labelledby="map-desc"><desc id="map-desc">131 people placed along the main divide in the votes. Group 1, Migration works, 84 people, sits to the left in a high pile. Group 2, Fewer, but flexible, 32 people, sits to the right of it, in a lower pile. Group 3, Fewer, chosen more carefully, 15 people, is spread thinly at the far right.</desc></svg>
+      <svg id="map" viewBox="0 0 1000 300" role="img" aria-labelledby="map-desc"><desc id="map-desc">219 people placed along the main divide in the votes. Group 1, Migration works, 97 people, sits to the left in a high pile. Group 2, Works, with firmer rules, 68 people, sits to the right of it in a lower pile. Group 3, Fewer, but flexible, 25 people, sits in the middle in a low pile, where it meets Group 2. Group 4, Fewer, chosen more carefully, 29 people, is spread out to the right.</desc></svg>
       <div class="map-foot">
         <button class="someone" type="button" id="someone">Show me someone</button>
       </div>
@@ -482,53 +496,75 @@ footer{background:var(--navy);color:#fff;padding:48px 0 56px}
 
     <div class="groups-row">
       <div class="gcard one" id="group-1">
-        <div class="gtop"><span class="big" data-k="g1f">2<small> in </small>3</span><span class="who"><b><i class="dot g1"></i><span>Group 1: <span data-gname="1">Migration works</span></span></b><span data-k="g1n">84 people</span></span></div>
+        <div class="gtop"><span class="big" data-k="g1f">4<small> in </small>9</span><span class="who"><b><i class="dot g1"></i><span>Group 1: <span data-gname="1">Migration works</span></span></b><span data-k="g1n">97 people</span></span></div>
         <p class="stand">What sets them apart</p>
         <div class="gcols" data-k="card1">
-          <div class="qbox"><q>As a lucky country, we have a duty to keep helping people who aren't so lucky, even when it costs us.</q>
-            <div class="pcts"><span><i class="dot g1"></i><b>89%</b> of Group 1 agree</span><span><i class="dot g2"></i><b>23%</b> of Group 2</span><span><i class="dot g3"></i><b>7%</b> of Group 3 <span class="nn">(15 voted)</span></span></div></div>
           <div class="qbox"><q>As a wealthy country we have a responsibility to support genuine refugees far more than we currently do.</q>
-            <div class="pcts"><span><i class="dot g1"></i><b>77%</b> of Group 1 agree</span><span><i class="dot g2"></i><b>27%</b> of Group 2</span><span><i class="dot g3"></i><b>7%</b> of Group 3 <span class="nn">(14 voted)</span></span></div></div>
-          <div class="qbox"><q>Migration keeps my workplace and my community going. Cutting it back would cost us more than it would save.</q>
-            <div class="pcts"><span><i class="dot g1"></i><b>83%</b> of Group 1 agree</span><span><i class="dot g2"></i><b>34%</b> of Group 2</span><span><i class="dot g3"></i><b>0%</b> of Group 3 <span class="nn">(15 voted)</span></span></div></div>
+            <div class="pcts"><span><i class="dot g1"></i><b>90%</b> of Group 1 agree</span><span><i class="dot g2"></i><b>28%</b> of Group 2</span><span><i class="dot g3"></i><b>21%</b> of Group 3 <span class="nn">(19 voted)</span></span><span><i class="dot g4"></i><b>4%</b> of Group 4</span></div></div>
+          <div class="qbox"><q>Migration is about people, not just workers. Families being able to live together should count as much as economic contribution.</q>
+            <div class="pcts"><span><i class="dot g1"></i><b>74%</b> of Group 1 agree</span><span><i class="dot g2"></i><b>38%</b> of Group 2</span><span><i class="dot g3"></i><b>38%</b> of Group 3 <span class="nn">(16 voted)</span></span><span><i class="dot g4"></i><b>14%</b> of Group 4</span></div></div>
+          <div class="qbox"><q>As a lucky country, we have a duty to keep helping people who aren't so lucky, even when it costs us.</q>
+            <div class="pcts"><span><i class="dot g1"></i><b>94%</b> of Group 1 agree</span><span><i class="dot g2"></i><b>59%</b> of Group 2</span><span><i class="dot g3"></i><b>10%</b> of Group 3</span><span><i class="dot g4"></i><b>8%</b> of Group 4</span></div></div>
         </div>
       </div>
       <div class="gcard two" id="group-2">
-        <div class="gtop"><span class="big" data-k="g2f">1<small> in </small>4</span><span class="who"><b><i class="dot g2"></i><span>Group 2: <span data-gname="2">Fewer, but flexible</span></span></b><span data-k="g2n">32 people</span></span></div>
+        <div class="gtop"><span class="big" data-k="g2f">1<small> in </small>3</span><span class="who"><b><i class="dot g2"></i><span>Group 2: <span data-gname="2">Works, with firmer rules</span></span></b><span data-k="g2n">68 people</span></span></div>
         <p class="stand">Where they stand</p>
         <div class="gcols two" data-k="card2">
-          <div class="gcol"><p class="side"><i class="dot g1"></i><span>Like Group 1 · <span data-gname="1">Migration works</span></span></p>
-            <div class="qbox"><q>Australia needs more than top professionals. We rely on aged care and disability workers from overseas, so there should be a real visa pathway for them even though the pay is low.</q>
-            <div class="pcts"><span><i class="dot g2"></i><b>85%</b> of Group 2 agree</span><span><i class="dot g1"></i><b>89%</b> of Group 1</span><span><i class="dot g3"></i><b>33%</b> of Group 3 <span class="nn">(15 voted)</span></span></div></div>
-            <div class="qbox"><q>Migration is essential to ensure the sustainability of the healthcare workforce in Australia</q>
-            <div class="pcts"><span><i class="dot g2"></i><b>76%</b> of Group 2 agree</span><span><i class="dot g1"></i><b>92%</b> of Group 1</span><span><i class="dot g3"></i><b>13%</b> of Group 3 <span class="nn">(15 voted)</span></span></div></div>
+          <div class="gcol"><p class="side"><i class="dot g1"></i><span>Where they side with Group 1 · <span data-gname="1">Migration works</span></span></p>
+            <div class="qbox"><q>Migration keeps my workplace and my community going. Cutting it back would cost us more than it would save.</q>
+            <div class="pcts"><span><i class="dot g2"></i><b>69%</b> of Group 2 agree</span><span><i class="dot g1"></i><b>88%</b> of Group 1</span><span><i class="dot g3"></i><b>14%</b> of Group 3</span><span><i class="dot g4"></i><b>0%</b> of Group 4</span></div></div>
+            <div class="qbox"><q>International students bring talent, diversity, grit. Universities, employers and community could do more to help them thrive in Australia.</q>
+            <div class="pcts"><span><i class="dot g2"></i><b>60%</b> of Group 2 agree</span><span><i class="dot g1"></i><b>84%</b> of Group 1</span><span><i class="dot g3"></i><b>19%</b> of Group 3 <span class="nn">(16 voted)</span></span><span><i class="dot g4"></i><b>12%</b> of Group 4</span></div></div>
           </div>
-          <div class="gcol"><p class="side"><i class="dot g3"></i><span>Like Group 3 · <span data-gname="3">Fewer, chosen more carefully</span></span></p>
-            <div class="qbox"><q>Speaking English should be a prerequisite for coming to Australia, not a skill you acquire here (unless talking about humanitarian visa)</q>
-            <div class="pcts"><span><i class="dot g2"></i><b>97%</b> of Group 2 agree</span><span><i class="dot g1"></i><b>22%</b> of Group 1</span><span><i class="dot g3"></i><b>93%</b> of Group 3 <span class="nn">(15 voted)</span></span></div></div>
-            <div class="qbox"><q>Housing supply needs to be addressed for those that are already here before continuing to bring in large numbers of immigrants.</q>
-            <div class="pcts"><span><i class="dot g2"></i><b>86%</b> of Group 2 agree</span><span><i class="dot g1"></i><b>27%</b> of Group 1</span><span><i class="dot g3"></i><b>93%</b> of Group 3 <span class="nn">(14 voted)</span></span></div></div>
+          <div class="gcol"><p class="side"><i class="dot g3"></i><span>Where they side with Group 3 · <span data-gname="3">Fewer, but flexible</span></span></p>
+            <div class="qbox"><q>Migrants shouldn't be allowed to become citizens if they don't have an functional level of english</q>
+            <div class="pcts"><span><i class="dot g2"></i><b>72%</b> of Group 2 agree <span class="nn">(18 voted)</span></span><span><i class="dot g1"></i><b>23%</b> of Group 1</span><span><i class="dot g3"></i><b>91%</b> of Group 3 <span class="nn">(11 voted)</span></span><span><i class="dot g4"></i><b>75%</b> of Group 4</span></div></div>
+            <div class="qbox"><q>People who choose to come here should be expected to cover more of the cost of settling in, including learning English.</q>
+            <div class="pcts"><span><i class="dot g2"></i><b>58%</b> of Group 2 agree</span><span><i class="dot g1"></i><b>21%</b> of Group 1</span><span><i class="dot g3"></i><b>96%</b> of Group 3</span><span><i class="dot g4"></i><b>81%</b> of Group 4</span></div></div>
           </div>
-          <div class="gcol wide"><p class="side">More than both other groups</p>
-            <div class="qbox wide"><q>When places are limited, people who can work and contribute economically should take priority over family reunion.</q>
-            <div class="pcts"><span><i class="dot g2"></i><b>83%</b> of Group 2 agree</span><span><i class="dot g1"></i><b>40%</b> of Group 1</span><span><i class="dot g3"></i><b>67%</b> of Group 3 <span class="nn">(15 voted)</span></span></div></div>
+          <div class="gcol wide"><p class="side">What they back more than any other group</p>
+            <div class="qbox wide"><q>If a business invests in sponsoring someone, it should be able to count on them staying a few years, not moving on straightaway.</q>
+            <div class="pcts"><span><i class="dot g2"></i><b>86%</b> of Group 2 agree</span><span><i class="dot g1"></i><b>69%</b> of Group 1</span><span><i class="dot g3"></i><b>74%</b> of Group 3 <span class="nn">(19 voted)</span></span><span><i class="dot g4"></i><b>71%</b> of Group 4</span></div></div>
           </div>
         </div>
       </div>
       <div class="gcard three" id="group-3">
-        <div class="gtop"><span class="big" data-k="g3f">1<small> in </small>9</span><span class="who"><b><i class="dot g3"></i><span>Group 3: <span data-gname="3">Fewer, chosen more carefully</span></span></b><span data-k="g3n">15 people</span></span></div>
+        <div class="gtop"><span class="big" data-k="g3f">1<small> in </small>9</span><span class="who"><b><i class="dot g3"></i><span>Group 3: <span data-gname="3">Fewer, but flexible</span></span></b><span data-k="g3n">25 people</span></span></div>
+        <p class="stand">Where they stand</p>
+        <div class="gcols two" data-k="card3">
+          <div class="gcol"><p class="side"><i class="dot g2"></i><span>Where they side with Group 2 · <span data-gname="2">Works, with firmer rules</span></span></p>
+            <div class="qbox"><q>Australia needs more than top professionals. We rely on aged care and disability workers from overseas, so there should be a real visa pathway for them even though the pay is low.</q>
+            <div class="pcts"><span><i class="dot g3"></i><b>89%</b> of Group 3 agree <span class="nn">(19 voted)</span></span><span><i class="dot g1"></i><b>93%</b> of Group 1</span><span><i class="dot g2"></i><b>79%</b> of Group 2</span><span><i class="dot g4"></i><b>29%</b> of Group 4</span></div></div>
+            <div class="qbox"><q>Migration is essential to ensure the sustainability of the healthcare workforce in Australia</q>
+            <div class="pcts"><span><i class="dot g3"></i><b>68%</b> of Group 3 agree <span class="nn">(19 voted)</span></span><span><i class="dot g1"></i><b>93%</b> of Group 1</span><span><i class="dot g2"></i><b>81%</b> of Group 2</span><span><i class="dot g4"></i><b>13%</b> of Group 4</span></div></div>
+          </div>
+          <div class="gcol"><p class="side"><i class="dot g4"></i><span>Where they side with Group 4 · <span data-gname="4">Fewer, chosen more carefully</span></span></p>
+            <div class="qbox"><q>Prioritise domestic talent pipelines for essential sectors and targeted training and retention initiatives</q>
+            <div class="pcts"><span><i class="dot g3"></i><b>100%</b> of Group 3 agree <span class="nn">(12 voted)</span></span><span><i class="dot g1"></i><b>52%</b> of Group 1</span><span><i class="dot g2"></i><b>46%</b> of Group 2</span><span><i class="dot g4"></i><b>95%</b> of Group 4</span></div></div>
+            <div class="qbox"><q>Temporary visas should stay temporary. People who come on them know the deal, and staying on shouldn't be expected.</q>
+            <div class="pcts"><span><i class="dot g3"></i><b>82%</b> of Group 3 agree</span><span><i class="dot g1"></i><b>18%</b> of Group 1</span><span><i class="dot g2"></i><b>41%</b> of Group 2</span><span><i class="dot g4"></i><b>91%</b> of Group 4</span></div></div>
+          </div>
+          <div class="gcol wide"><p class="side">What they back more than any other group</p>
+            <div class="qbox wide"><q>When places are limited, people who can work and contribute economically should take priority over family reunion.</q>
+            <div class="pcts"><span><i class="dot g3"></i><b>90%</b> of Group 3 agree</span><span><i class="dot g1"></i><b>30%</b> of Group 1</span><span><i class="dot g2"></i><b>60%</b> of Group 2</span><span><i class="dot g4"></i><b>70%</b> of Group 4</span></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="gcard four" id="group-4">
+        <div class="gtop"><span class="big" data-k="g4f">1<small> in </small>8</span><span class="who"><b><i class="dot g4"></i><span>Group 4: <span data-gname="4">Fewer, chosen more carefully</span></span></b><span data-k="g4n">29 people</span></span></div>
         <p class="stand">What sets them apart</p>
-        <div class="gcols" data-k="card3">
-          <div class="qbox"><q>Tie all migration and degrees to local housing and jobs, while rapid AI training upskills domestic workers across both cities and regions</q>
-            <div class="pcts"><span><i class="dot g3"></i><b>69%</b> of Group 3 agree <span class="nn">(13 voted)</span></span><span><i class="dot g1"></i><b>23%</b> of Group 1</span><span><i class="dot g2"></i><b>25%</b> of Group 2</span></div></div>
-          <div class="qbox"><q>The culture of my community is changing faster than people can adjust, and it's fair to worry about that.</q>
-            <div class="pcts"><span><i class="dot g3"></i><b>87%</b> of Group 3 agree <span class="nn">(15 voted)</span></span><span><i class="dot g1"></i><b>13%</b> of Group 1</span><span><i class="dot g2"></i><b>45%</b> of Group 2</span></div></div>
-          <div class="qbox"><q>When discussing migration, I care much more really about infrastructure, housing, and cost-of-living than any other aspect of the problem.</q>
-            <div class="pcts"><span><i class="dot g3"></i><b>82%</b> of Group 3 agree <span class="nn">(11 voted)</span></span><span><i class="dot g1"></i><b>28%</b> of Group 1</span><span><i class="dot g2"></i><b>40%</b> of Group 2</span></div></div>
+        <div class="gcols" data-k="card4">
+          <div class="qbox"><q>Certain nations need to be on banned lists because the radicalisation risks of their people coming here are too high</q>
+            <div class="pcts"><span><i class="dot g4"></i><b>87%</b> of Group 4 agree</span><span><i class="dot g1"></i><b>5%</b> of Group 1</span><span><i class="dot g2"></i><b>33%</b> of Group 2</span><span><i class="dot g3"></i><b>50%</b> of Group 3 <span class="nn">(10 voted)</span></span></div></div>
+          <div class="qbox"><q>For me, trust comes down to the numbers: too many people have arrived too quickly for our communities to keep up.</q>
+            <div class="pcts"><span><i class="dot g4"></i><b>92%</b> of Group 4 agree</span><span><i class="dot g1"></i><b>7%</b> of Group 1</span><span><i class="dot g2"></i><b>33%</b> of Group 2</span><span><i class="dot g3"></i><b>63%</b> of Group 3 <span class="nn">(19 voted)</span></span></div></div>
+          <div class="qbox"><q>People bring their culture with them. The good and the bad. We need to bring people from stable places, with cultures that matches ours.</q>
+            <div class="pcts"><span><i class="dot g4"></i><b>91%</b> of Group 4 agree</span><span><i class="dot g1"></i><b>6%</b> of Group 1</span><span><i class="dot g2"></i><b>26%</b> of Group 2</span><span><i class="dot g3"></i><b>68%</b> of Group 3 <span class="nn">(19 voted)</span></span></div></div>
         </div>
       </div>
     </div>
-    <p class="small-note" data-k="caveat">The people who joined in aren’t a random sample, so these groups describe who took part, not all of Wentworth. 23 people voted on too few statements to be placed in a group.</p>
+    <p class="small-note" data-k="caveat">The people who joined in aren’t a random sample, so these groups describe who took part, not all of Wentworth. 39 people voted on too few statements to be placed in a group.</p>
   </div>
 </section>
 
@@ -536,11 +572,11 @@ footer{background:var(--navy);color:#fff;padding:48px 0 56px}
   <div class="wrap">
     <div class="head side">
       <h2 id="agree-h">Even where they disagree, they agree on something</h2>
-      <p class="head-line" data-k="agreelead">At least 7 in 10 people in every group agreed with 16 statements. Here are five of them, each beside a related statement the groups disagree on.</p>
+      <p class="head-line" data-k="agreelead">At least 7 in 10 people in every group agreed with 10 statements. Here are five of them, each beside a related statement the groups disagree on.</p>
     </div>
     <div id="pairs"></div>
     <details class="all">
-      <summary data-k="foldsum">See all 16 statements all three groups agreed with</summary>
+      <summary data-k="foldsum">See all 10 statements all four groups agreed with</summary>
       <ol class="all-list" id="all"></ol>
     </details>
   </div>
@@ -559,7 +595,7 @@ footer{background:var(--navy);color:#fff;padding:48px 0 56px}
       </div>
       <p class="cap" data-k="qvcap">At a community session on 2 November, 54 people used quadratic voting to spread a budget of credits across 13 possible changes, for or against. Each extra vote on the same idea costs more, so the totals show what people care about most.</p>
     </div>
-    <p class="finding" data-k="finding">In the conversation, most people in every group agreed with two of the top six.</p>
+    <p class="finding" data-k="finding">In the conversation, most people in every group agreed with three of the top six.</p>
     <div class="prio-grid" id="prio"></div>
     <div class="no-card">
       <div><h3>And one clear no</h3><p class="t" data-k="no-t">Prioritise migrants in high-paying jobs, using salary rather than shortage lists to decide who qualifies.</p><p class="s" data-k="no-s">26 people opposed it and 12 backed it. Most of the opposition was mild, with one or two votes each.</p></div>
@@ -577,21 +613,21 @@ footer{background:var(--navy);color:#fff;padding:48px 0 56px}
     <div class="head"><h2 id="about-h">How this worked</h2></div>
     <ol class="steps">
       <li class="step"><span class="fig" data-k="st-starters">36</span><h3>Starter statements</h3><p data-k="st-starters-p">The conversation opened with 36 statements for people to agree or disagree with.</p></li>
-      <li class="step"><span class="fig" data-k="st-people">154</span><h3>People took part</h3><p data-k="st-people-p">Since 2 November they have voted agree, disagree or pass, and added statements of their own.</p></li>
-      <li class="step"><span class="fig">3</span><h3>Groups emerged</h3><p>Polis, an open-source tool, found two groups of people who voted alike. One of them split clearly on several questions, so we show three. Nobody chose a group. We named them.</p></li>
+      <li class="step"><span class="fig" data-k="st-people">258</span><h3>People took part</h3><p data-k="st-people-p">From 2 November to 3 December they voted agree, disagree or pass, and added statements of their own.</p></li>
+      <li class="step"><span class="fig">4</span><h3>Groups emerged</h3><p>Polis, an open-source tool, found two groups of people who voted alike. Inside each one, people split clearly on several questions, so we show four groups. People didn’t choose their group; their votes placed them. We chose the names.</p></li>
       <li class="step"><span class="fig" data-k="st-voters">54</span><h3>Voters set priorities</h3><p data-k="st-voters-p">On 2 November they spread a budget of credits across 13 possible changes, using quadratic voting.</p></li>
     </ol>
     <details class="fine">
       <summary>Notes for checking the numbers</summary>
       <div class="arows">
-        <div class="arow"><h3>Reading the percentages</h3><p data-k="n-pct">Each figure is the share of a group who agreed, out of those in the group who voted on that statement. Later statements had fewer voters, so where fewer than 20 people in a group voted, we show how many. Group 3 has 15 people, so every figure for it shows how many voted. We apply the 7-in-10 bar before rounding, so a statement shown at 70% can still fall just short.</p></div>
-        <div class="arow"><h3>Reading the map</h3><p>We rebuilt the map from the published votes using the same method as Polis, so people sit close to where the Polis report places them, but not in exactly the same spots. Left to right is the main divide in the votes. Where many people sit close together, their dots pile up, so a dot can sit a little to one side of its exact place.</p><p>Each person’s card shows up to three of their votes as examples. For each group they sided with, it shows the statement most of that group agreed with (or rejected), judged cautiously when few people voted, preferring statements the person agreed with over ones they rejected. A statement that fits two groups is shown once.</p></div>
-        <div class="arow"><h3>How we found three groups</h3><p>Polis, the tool that grouped people, found two groups. Inside the smaller one, people split clearly on several questions, so we show them as two groups. That makes three.</p><p data-k="n-inside">The 15 people at the far end of that group (Group 3) differ from the other 32 (Group 2) on five statements. On each, at least 65% agreed on one side and at most 35% on the other, with at least 10 people voting on each side, and a gap that big would happen by chance less than once in a thousand times.</p><p data-k="n-flips">Migration strengthening multiculturalism, innovation and international relationships: 8% of Group 3 agreed, against 86% of Group 2. Migration being essential to the healthcare workforce: 13% against 76%. Workers being able to walk away from a bad job without losing their visa: 7% against 67%. Migration’s role in growth, productivity and social development: 33% against 92%. A visa pathway for aged care and disability workers: 33% against 85%.</p><p data-k="n-chance">Trying many split points and statements can turn up a few differences by luck. So we also put the group’s members in 1,000 random orders and ran the same search on each (a permutation test). It never found more than two such statements, and in 805 of the 1,000 orders it found none. The real order shows five. The split isn’t down to people who mostly passed: without the three people in these two groups who passed on at least half their votes, three of the five statements still split them. Groups 2 and 3 voted on a median of 92 and 93 statements. Inside Group 1 the same test found only two such statements. Random orders sometimes find that many too, so we don’t split it.</p><p data-k="n-allies">We also looked for unlikely allies, people in different groups who back the same statements, and found none that held up.</p></div>
-        <div class="arow"><h3>The group cards</h3><p>Group 1’s and Group 3’s cards each show three statements most of the group agreed with and far fewer of both other groups did. Group 2 has no view that sets it apart from both neighbours, so its card shows where it sides with each, and one it backed more than both. RadicalxChange chose which statements to show. We chose statements about what each group wants, including what it values. Lines that mainly judge other people count in every figure, but aren’t on the cards.</p></div>
-        <div class="arow"><h3>Who and what we counted</h3><p data-k="n-stmts">195 statements were open for voting: the 36 starter statements and 159 written by people taking part. The moderators held back 98 others, and 2 more were still waiting for review, so no one else voted on them.</p><p data-k="n-people">We count the 154 people who voted on at least one of those 195 statements, the same as Polis’s own count. Between them they cast 11,409 votes.</p><p data-k="n-own">Three people’s only votes were the agreements Polis records when someone adds a statement. They count as taking part, but voted on too few statements to be placed in a group.</p></div>
+        <div class="arow"><h3>Reading the percentages</h3><p data-k="n-pct">Each figure is the share of a group who agreed, out of those in the group who voted on that statement. Later statements had fewer voters, so where fewer than 20 people in a group voted, we show how many. A statement counts as shared by every group only if at least 7 in 10 people in each group agreed. We check this before rounding, so one shown at 70% can still fall just short.</p></div>
+        <div class="arow"><h3>Reading the map</h3><p>We rebuilt the map from the published votes using the same method as Polis, so people sit close to where the Polis report places them, but not in exactly the same spots. Left to right follows the biggest difference in how people voted. Where many people sit close together, their dots pile up, so a dot can sit a little to one side of its exact place.</p><p>Each person’s card shows up to four of their votes as examples, one for each group they sided with. Each is a statement most of that group agreed with (or rejected), and the person voted the same way. We prefer statements the person agreed with, and give less weight to statements few people voted on. A statement that fits two groups is shown once.</p></div>
+        <div class="arow"><h3>How we found four groups</h3><p>Polis, the tool that grouped people, found two groups. Inside each of them, people split clearly on several questions, so we show each as two groups. That makes four.</p><p data-k="n-inside">The 97 people at the far end of the larger group (Group 1) differ from the other 68 (Group 2) on six statements, and the 29 people at the far end of the smaller group (Group 4) differ from the other 25 (Group 3) on nine. On each, at least 65% agreed on one side and at most 35% on the other, with at least 10 people voting on each side, and a gap that big would happen by chance less than once in a thousand times.</p><p data-k="n-flips-a">Groups 1 and 2. Supporting genuine refugees far more than we do now: 90% of Group 1 agreed, against 28% of Group 2. A bigger humanitarian intake, focused on greatest need: 84% against 25%. A way to remove people whose asylum claims and appeals failed: 16% against 75%. Going back to the settlement services of the 1990s: 67% against 14%. A refugee intake that falls short of Australia’s obligations: 69% against 17%. Functional English as a condition of citizenship: 23% against 72%.</p><p data-k="n-flips-b">Groups 3 and 4. Migration’s role in growth, productivity and social development: 82% of Group 3 agreed, against 20% of Group 4. A visa pathway for aged care and disability workers: 89% against 29%. Permanent residency after 10 years of living and working here lawfully: 67% against 9%. Trust resting on whether anyone is clearly in charge of the plan, more than on numbers: 75% against 17%. Migration strengthening multiculturalism, innovation and international relationships: 67% against 9%. Visa processing that is flexible and sufficient: 88% against 30%. Migration being essential to the healthcare workforce: 68% against 13%. The food, festivals and friendships migration has brought: 68% against 16%. Employers with a genuine shortage sponsoring a worker quickly: 84% against 33%.</p><p data-k="n-chance">Trying many split points and statements can turn up a few differences by luck. So we also put each Polis group’s members in 1,000 random orders and ran the same search on each (a permutation test). In the larger group it never found more than two such statements, and in 710 of the 1,000 orders it found none; the real order shows six. In the smaller group it never found more than four, and in 793 orders none; the real order shows nine. Neither split comes from people who mostly passed: without the six people in Groups 1 and 2 who passed on at least half their votes, five of the six statements still split them, and without the four such people in Groups 3 and 4, eight of the nine still split them. But many people passed on these questions rather than disagreeing, Group 2 most of all (37% of its votes on them). Counting only people who agreed or disagreed, one of the six statements still splits Groups 1 and 2, and five of the nine still split Groups 3 and 4. The four groups voted on a median of 91, 61, 91 and 110 statements.</p><p data-k="n-allies">We also looked for unlikely allies, people in different groups who back the same statements, and found none that held up.</p></div>
+        <div class="arow"><h3>The group cards</h3><p data-k="n-cards">Group 1’s card shows three statements most of the group agreed with, where every other group’s share was at least 30 points lower. Only one statement set Group 4 that far apart, so its card shows the three with the biggest gaps, each at least 20 points. No statement set Group 2 or Group 3 that far apart, so their cards show where each sides with the group on either side of it, and one it backed more than any other group. RadicalxChange chose which statements to show. We chose statements about what each group wants, including what it values. We left off statements that mainly pass judgment on other people, though they still count in every figure.</p></div>
+        <div class="arow"><h3>Who and what we counted</h3><p data-k="n-stmts">242 statements were open for voting: the 36 starter statements and 206 written by people taking part. The moderators held back 162 others, and 37 more were still waiting for review, so no one else voted on them.</p><p data-k="n-people">We count the 258 people who voted on at least one of those 242 statements. Between them they cast 19,775 votes. Polis’s own count, 259, also includes one person whose only vote was on a statement the moderators held back.</p><p data-k="n-own">When someone adds a statement, Polis records them as agreeing with it. For seven people, those were their only votes. They count as taking part, but voted on too few statements to be placed in a group.</p></div>
         <div class="arow"><h3>Pairing the statements</h3><p>RadicalxChange chose which statements to pair. Every number comes straight from the results.</p></div>
         <div class="arow"><h3>The priority vote</h3><p data-k="n-qv">A separate vote with its own voters. We set aside ballots that used fewer than 10 credits (there were two, both empty). Where someone voted more than once, we counted the last ballot they submitted. That leaves 54 voters. Net votes are votes for minus votes against. The matching statements from the conversation are close in meaning, not identical in wording.</p><p data-k="n-chart">The chart shared after the session also shows 54 voters, but where someone voted more than once it kept the ballot that used the most credits, not the last one. So some totals differ by up to 9 votes, and the ten-year plan ties with the employer ban at +143. The same six changes come top either way.</p></div>
-        <div class="arow"><h3>The data</h3><p data-k="n-data">From the Polis export of 20 November 2026, 4:45am AEDT. The conversation is still open, so these results are preliminary. Statements appear exactly as people wrote them.</p></div>
+        <div class="arow"><h3>The data</h3><p data-k="n-data">From the final Polis export of 7 December 2026, 1:49am AEDT. The last vote was cast on 3 December. Statements appear exactly as people wrote them.</p></div>
       </div>
     </details>
   </div>
@@ -600,7 +636,7 @@ footer{background:var(--navy);color:#fff;padding:48px 0 56px}
   <div class="wrap next-grid">
     <div>
       <h2 id="next-h">What happens next</h2>
-      <p>These results are preliminary. Allegra Spender and her team will talk them through with residents on 7 December.</p>
+      <p data-k="next">Allegra Spender and her team will talk these results through with residents on 7 December.</p>
       <div class="actions"><a class="btn solid" href="#top">Back to the top</a></div>
     </div>
     <div class="sticker2" aria-hidden="true"><div><b>Thank you, Wentworth</b></div></div>
@@ -615,7 +651,7 @@ footer{background:var(--navy);color:#fff;padding:48px 0 56px}
   </div>
 </footer>
 
-<script type="application/json" id="page-data">{"cut":0.6691,"people":[[0.0,0,143,65,0,29,29,10,0,97,"a",24,"a",-1,""],[0.0463,0,91,73,0,24,24,10,0,97,"a",24,"a",-1,""],[0.0464,0,110,73,1,27,26,10,1,97,"a",24,"a",75,"a"],[0.0606,0,92,74,0,24,24,10,0,97,"a",24,"a",-1,""],[0.0803,0,189,56,1,27,27,9,0,97,"a",24,"a",-1,""],[0.1201,0,91,63,2,22,22,9,0,97,"a",24,"a",-1,""],[0.1306,0,66,61,2,16,16,8,0,94,"a",24,"a",-1,""],[0.1345,0,64,73,0,17,17,8,0,94,"a",24,"a",-1,""],[0.1366,0,91,81,0,21,21,9,0,97,"a",24,"a",-1,""],[0.1408,0,29,69,0,13,13,5,0,94,"a",94,"a",-1,""],[0.1514,0,67,72,1,17,16,6,1,24,"a",24,"a",135,"d"],[0.1587,0,113,65,1,27,25,8,2,97,"a",24,"a",8,"d"],[0.1608,0,103,55,0,18,17,4,1,97,"a",97,"a",64,"d"],[0.1646,0,33,64,0,10,10,3,0,97,"a",97,"a",-1,""],[0.1649,0,57,67,1,14,14,6,0,94,"a",24,"a",-1,""],[0.1737,0,150,67,7,22,21,11,1,97,"a",24,"a",163,"a"],[0.1748,0,139,71,2,21,20,10,1,97,"a",24,"a",75,"a"],[0.1789,0,87,70,1,19,18,9,1,97,"a",88,"a",88,"a"],[0.1818,0,138,53,1,28,24,8,4,97,"a",24,"a",163,"a"],[0.1892,0,91,59,3,18,17,5,1,97,"a",97,"a",75,"a"],[0.1928,0,92,60,3,18,18,8,0,97,"a",24,"a",-1,""],[0.2015,0,84,74,0,22,19,11,3,97,"a",88,"a",88,"a"],[0.213,0,144,76,1,28,24,13,3,97,"a",62,"a",62,"a"],[0.2164,0,115,77,2,26,22,14,2,97,"a",62,"a",62,"a"],[0.2177,0,137,55,0,26,19,5,7,97,"a",24,"a",75,"a"],[0.2211,0,143,59,0,28,25,10,3,97,"a",24,"a",3,"a"],[0.2221,0,146,71,3,19,16,10,3,97,"a",24,"a",87,"a"],[0.2226,0,20,55,0,3,3,1,0,8,"a",135,"a",-1,""],[0.2234,0,143,57,0,29,23,6,5,97,"a",153,"a",123,"d"],[0.2324,0,193,63,0,20,18,9,2,97,"a",62,"a",62,"a"],[0.2325,0,113,45,0,17,16,7,1,97,"a",24,"a",135,"d"],[0.2337,0,75,49,0,15,14,6,1,97,"a",24,"a",64,"d"],[0.2431,0,145,71,2,28,23,9,4,97,"a",88,"a",88,"a"],[0.2464,0,22,59,0,4,4,2,0,94,"a",94,"a",-1,""],[0.2488,0,95,53,1,14,13,3,1,94,"a",94,"a",123,"d"],[0.2492,0,82,78,3,21,20,6,1,94,"a",24,"a",135,"d"],[0.2506,0,64,47,0,11,11,4,0,24,"a",24,"a",-1,""],[0.2518,0,58,74,0,14,13,5,1,94,"a",94,"a",87,"a"],[0.2532,0,58,59,0,10,10,3,0,134,"a",18,"a",-1,""],[0.256,0,93,77,3,24,18,9,6,97,"a",88,"a",88,"a"],[0.2593,0,143,44,1,14,14,6,0,97,"a",97,"a",-1,""],[0.2608,0,51,57,0,9,9,5,0,94,"a",24,"a",-1,""],[0.2627,0,92,66,1,22,17,11,5,97,"a",62,"a",62,"a"],[0.2631,0,24,58,0,5,4,2,1,18,"a",18,"a",2,"d"],[0.2686,0,87,83,2,23,17,9,6,94,"a",88,"a",88,"a"],[0.2711,0,79,78,2,20,18,8,2,94,"a",62,"a",62,"a"],[0.2743,0,30,60,0,6,5,3,1,18,"a",87,"a",87,"a"],[0.2857,0,92,67,2,22,16,9,6,97,"a",62,"a",62,"a"],[0.2859,0,89,70,1,15,13,9,2,94,"a",62,"a",62,"a"],[0.2878,0,114,90,1,29,23,14,4,97,"a",62,"a",62,"a"],[0.2882,0,63,71,0,13,11,7,2,94,"a",24,"a",31,"a"],[0.2906,0,91,73,0,17,15,9,2,97,"a",62,"a",62,"a"],[0.2923,0,8,75,0,3,3,1,0,8,"a",60,"a",-1,""],[0.2929,0,83,76,0,19,15,11,4,94,"a",62,"a",62,"a"],[0.3004,0,72,68,1,15,12,7,3,97,"a",24,"a",163,"a"],[0.3022,0,9,56,0,1,1,1,0,24,"a",24,"a",-1,""],[0.3025,0,27,81,1,3,3,2,0,24,"a",24,"a",-1,""],[0.3099,0,66,62,2,14,12,5,2,94,"a",94,"a",19,"d"],[0.3117,0,53,75,0,13,11,6,1,24,"a",153,"a",31,"a"],[0.3179,0,37,59,0,2,2,0,0,74,"a",-1,"",-1,""],[0.3239,0,41,68,0,5,4,3,1,94,"a",94,"a",87,"a"],[0.3278,0,181,71,1,22,13,13,8,97,"a",62,"a",62,"a"],[0.3284,0,32,44,0,7,5,1,2,8,"a",19,"a",27,"d"],[0.3323,0,92,60,2,19,15,7,4,97,"a",24,"a",31,"a"],[0.3329,0,91,58,1,18,14,6,4,97,"a",88,"a",88,"a"],[0.3496,0,18,78,1,1,1,1,0,18,"a",18,"a",-1,""],[0.3549,0,93,68,4,22,15,11,7,97,"a",62,"a",62,"a"],[0.3695,0,44,52,0,9,7,5,1,94,"a",153,"a",34,"d"],[0.371,0,138,72,1,25,17,12,7,97,"a",88,"a",88,"a"],[0.3712,0,91,80,0,23,15,11,8,97,"a",88,"a",88,"a"],[0.3713,0,11,82,0,2,2,0,0,8,"a",-1,"",-1,""],[0.3749,0,20,40,0,6,3,1,3,97,"a",97,"a",8,"d"],[0.3813,0,38,55,0,1,1,1,0,94,"a",94,"a",-1,""],[0.3823,0,79,78,2,20,15,12,5,97,"a",62,"a",62,"a"],[0.394,0,81,78,0,21,14,10,7,94,"a",62,"a",62,"a"],[0.3947,0,5,100,0,1,1,1,0,24,"a",24,"a",-1,""],[0.3989,0,93,62,2,14,11,8,3,97,"a",62,"a",62,"a"],[0.3989,0,7,57,2,1,1,0,0,34,"a",-1,"",-1,""],[0.4012,0,81,59,2,15,11,5,4,94,"a",88,"a",88,"a"],[0.4089,0,153,33,10,11,11,4,0,97,"a",24,"a",-1,""],[0.4231,0,34,82,0,8,3,4,5,8,"a",87,"a",87,"a"],[0.4249,0,97,48,0,21,15,7,5,97,"a",24,"a",74,"d"],[0.4698,0,11,55,0,2,1,0,1,34,"a",-1,"",119,"d"],[0.4737,0,12,50,1,2,1,1,1,24,"a",24,"a",119,"d"],[0.414,1,143,71,0,29,16,15,10,97,"a",62,"a",62,"a"],[0.4279,1,93,75,1,16,8,11,6,97,"a",62,"a",62,"a"],[0.454,1,91,84,0,23,14,13,9,97,"a",62,"a",62,"a"],[0.4582,1,89,47,1,19,12,12,6,97,"a",153,"a",31,"a"],[0.4611,1,113,61,0,26,14,17,10,97,"a",62,"a",62,"a"],[0.4643,1,92,57,0,20,11,7,9,97,"a",62,"a",62,"a"],[0.465,1,79,71,1,16,9,7,7,94,"a",62,"a",62,"a"],[0.4725,1,195,52,20,12,7,10,4,97,"a",62,"a",62,"a"],[0.4783,1,140,24,0,2,1,2,1,97,"a",62,"a",62,"a"],[0.4826,1,113,78,11,22,10,15,10,97,"a",62,"a",62,"a"],[0.4873,1,82,72,3,15,8,8,7,34,"a",62,"a",62,"a"],[0.4887,1,85,65,0,18,12,8,6,94,"a",62,"a",62,"a"],[0.5152,1,90,66,1,22,13,13,9,94,"a",62,"a",62,"a"],[0.5196,1,113,63,0,22,9,16,10,97,"a",62,"a",62,"a"],[0.5299,1,65,74,1,10,5,9,5,24,"a",62,"a",62,"a"],[0.5319,1,39,85,0,8,2,5,5,18,"a",153,"a",88,"a"],[0.5381,1,92,58,0,22,9,9,13,94,"a",62,"a",62,"a"],[0.5382,1,15,60,0,3,0,2,2,-1,"",87,"a",87,"a"],[0.5389,1,58,67,0,10,4,5,5,19,"a",62,"a",62,"a"],[0.5405,1,115,67,2,22,11,12,9,94,"a",62,"a",62,"a"],[0.5479,1,92,66,0,19,9,12,10,97,"a",62,"a",62,"a"],[0.5551,1,92,66,1,21,9,9,12,97,"a",62,"a",62,"a"],[0.5645,1,113,81,0,25,10,19,12,97,"a",62,"a",62,"a"],[0.5706,1,44,52,0,14,6,8,8,97,"a",62,"a",62,"a"],[0.5729,1,91,73,0,24,10,12,14,97,"a",62,"a",62,"a"],[0.5844,1,113,70,0,25,11,13,12,97,"a",62,"a",62,"a"],[0.6005,1,14,79,0,2,0,1,2,-1,"",85,"a",31,"a"],[0.6215,1,94,70,4,22,8,13,13,94,"a",62,"a",62,"a"],[0.6263,1,98,41,0,17,7,6,9,97,"a",62,"a",62,"a"],[0.6306,1,78,69,2,17,7,11,10,97,"a",62,"a",62,"a"],[0.6582,1,90,40,0,14,3,10,10,24,"a",62,"a",62,"a"],[0.6683,1,92,52,1,20,6,12,13,97,"a",62,"a",62,"a"],[0.6698,2,92,68,1,18,5,10,13,94,"a",62,"a",62,"a"],[0.6725,2,64,67,0,14,4,7,10,60,"a",62,"a",62,"a"],[0.6813,2,114,56,1,24,7,12,14,24,"a",62,"a",62,"a"],[0.685,2,66,79,0,19,5,7,14,24,"a",62,"a",62,"a"],[0.6906,2,75,23,1,11,1,3,10,85,"d",62,"a",62,"a"],[0.6931,2,137,71,0,26,7,12,17,94,"a",62,"a",62,"a"],[0.7067,2,116,20,0,13,0,4,13,-1,"",88,"a",88,"a"],[0.739,2,81,54,1,16,2,7,13,2,"a",62,"a",62,"a"],[0.7549,2,113,58,0,24,3,13,18,24,"a",62,"a",62,"a"],[0.7626,2,91,56,0,21,1,6,20,97,"a",62,"a",62,"a"],[0.827,2,184,54,4,26,1,11,22,19,"a",62,"a",62,"a"],[0.842,2,91,45,1,23,2,4,21,64,"a",62,"a",62,"a"],[0.8892,2,110,55,0,28,1,9,25,153,"d",62,"a",62,"a"],[0.9682,2,93,45,1,25,1,6,24,119,"a",62,"a",62,"a"],[1.0,2,194,42,7,29,1,9,25,163,"d",62,"a",62,"a"]],"texts":{"2":"For me, trust is less about how many people come here and more about whether anyone is clearly in charge of the plan.","3":"For me, trust comes down to the numbers: too many people have arrived too quickly for our communities to keep up.","8":"Migration keeps my workplace and my community going. Cutting it back would cost us more than it would save.","18":"No one should have to choose between staying in a bad job and losing their visa. Workers need to be able to walk away.","19":"I'd trust the system more if visa decisions were fast, because people's lives, jobs and families are on hold while they wait.","24":"Australia needs more than top professionals. We rely on aged care and disability workers from overseas, so there should be a real visa pathway for them even though the pay is low.","27":"If we expect newcomers to learn English, classes and settlement support should be funded for everyone, not just permanent arrivals.","31":"The culture of my community is changing faster than people can adjust, and it's fair to worry about that.","34":"As a lucky country, we have a duty to keep helping people who aren't so lucky, even when it costs us.","60":"Immigration can help address our declining fertility rate.","62":"Speaking English should be a prerequisite for coming to Australia, not a skill you acquire here (unless talking about humanitarian visa)","64":"The so-called \"lucky country\" has a woeful record on supporting migration on humanitarian grounds.","74":"As a wealthy country we have a responsibility to support genuine refugees far more than we currently do.","75":"When discussing migration, I care much more really about infrastructure, housing, and cost-of-living than any other aspect of the problem.","85":"Certain nations need to be on banned lists because the radicalisation risks of their people coming here are too high","87":"It's important to check that migrants share Western values BEFORE being granted a visa","88":"Housing supply needs to be addressed for those that are already here before continuing to bring in large numbers of immigrants.","94":"Migration is essential to ensure the sustainability of the healthcare workforce in Australia","97":"Migration also strengthens multiculturalism,innovation and international relationships.","119":"All migrants, regardless of their level of spoken English, can still make a contribution to Australia's economy.","123":"Migrants who have been lawfully living, working in Australia for over 10 years should be offered permanent residency","134":"Racism, particularly systemic racism in Australia’s migration policies needs to be called out and addressed","135":"People that can prove they are highly skilled, should be able to come without a sponsor. They will elevate the economy naturally.","153":"Migrants shouldn't be allowed to become citizens if they don't have an functional level of english","163":"We need to do more to remove migrants who cause trouble here."},"nsplit":29,"names":["Migration works","Fewer, but flexible","Fewer, chosen more carefully"]}</script>
+<script type="application/json" id="page-data">{"cuts":[0.2664,0.5778],"people":[[0.0,0,143,65,0,44,44,22,5,0,30,"a",97,"a",30,"a",-1,""],[0.0307,0,166,67,0,54,54,33,5,0,30,"a",97,"a",30,"a",-1,""],[0.0337,0,189,56,1,55,55,30,5,0,30,"a",97,"a",30,"a",-1,""],[0.0423,0,110,73,1,35,33,16,5,2,30,"a",97,"a",30,"a",75,"a"],[0.0526,0,104,77,0,44,43,24,4,1,30,"a",97,"a",30,"a",60,"d"],[0.0657,0,77,74,1,33,30,16,5,3,30,"a",30,"a",11,"a",11,"a"],[0.0686,0,91,73,0,28,28,13,5,0,30,"a",97,"a",30,"a",-1,""],[0.0694,0,92,74,0,28,28,13,5,0,30,"a",97,"a",30,"a",-1,""],[0.0734,0,55,73,1,28,28,16,2,0,188,"a",188,"a",123,"a",-1,""],[0.0907,0,97,61,1,39,37,19,3,1,30,"a",30,"a",30,"a",157,"d"],[0.0933,0,92,76,0,37,36,26,4,1,97,"a",97,"a",94,"a",61,"a"],[0.1159,0,178,51,3,48,46,29,4,2,30,"a",97,"a",30,"a",248,"d"],[0.1193,0,103,55,0,38,36,20,4,1,97,"a",97,"a",94,"a",64,"d"],[0.1199,0,91,63,2,25,25,12,5,0,30,"a",97,"a",30,"a",-1,""],[0.1209,0,202,57,3,52,50,27,5,2,30,"a",97,"a",30,"a",75,"a"],[0.1253,0,29,69,0,13,13,7,2,0,94,"a",94,"a",94,"a",-1,""],[0.1289,0,64,73,0,21,21,10,4,0,30,"a",30,"a",30,"a",-1,""],[0.1303,0,29,62,0,13,13,5,1,0,97,"a",97,"a",97,"a",-1,""],[0.1304,0,91,81,0,26,25,13,6,1,30,"a",97,"a",11,"a",11,"a"],[0.1328,0,139,71,2,33,32,21,5,1,30,"a",97,"a",30,"a",75,"a"],[0.1334,0,66,61,2,18,18,8,4,0,30,"a",30,"a",30,"a",-1,""],[0.1337,0,113,65,1,35,32,14,8,3,30,"a",97,"a",23,"a",23,"a"],[0.1384,0,72,57,1,31,30,20,3,1,97,"a",97,"a",123,"a",60,"d"],[0.1399,0,136,81,0,53,45,34,10,7,30,"a",97,"a",28,"a",87,"a"],[0.1419,0,97,63,0,35,31,16,6,3,97,"a",97,"a",94,"a",64,"d"],[0.1448,0,67,72,1,20,20,10,3,0,30,"a",30,"a",30,"a",-1,""],[0.1495,0,150,67,7,35,34,21,5,1,30,"a",97,"a",30,"a",22,"d"],[0.15,0,193,71,1,55,49,33,7,6,30,"a",97,"a",11,"a",87,"a"],[0.1547,0,199,67,0,55,52,33,8,3,30,"a",97,"a",28,"a",62,"a"],[0.1558,0,33,64,0,14,13,6,3,1,97,"a",97,"a",23,"a",23,"a"],[0.1611,0,87,70,1,24,22,13,7,2,30,"a",97,"a",28,"a",88,"a"],[0.1637,0,200,68,1,53,46,31,9,7,30,"a",97,"a",88,"a",87,"a"],[0.1655,0,36,61,0,17,16,9,2,1,30,"a",30,"a",153,"a",153,"a"],[0.1681,0,193,63,0,48,43,33,6,4,30,"a",97,"a",62,"a",62,"a"],[0.1706,0,57,67,1,18,17,8,4,1,30,"a",30,"a",30,"a",103,"d"],[0.1713,0,99,59,0,28,27,17,5,1,30,"a",97,"a",28,"a",28,"a"],[0.1728,0,144,76,1,44,35,25,12,9,30,"a",97,"a",28,"a",87,"a"],[0.1758,0,115,77,2,33,27,19,9,6,30,"a",97,"a",62,"a",87,"a"],[0.1762,0,54,57,3,17,17,7,2,0,97,"a",97,"a",123,"a",-1,""],[0.1781,0,146,71,3,32,29,21,6,3,30,"a",97,"a",28,"a",87,"a"],[0.1783,0,199,53,0,49,45,26,4,3,30,"a",97,"a",30,"a",123,"d"],[0.1793,0,138,53,1,39,36,19,5,3,30,"a",97,"a",30,"a",61,"a"],[0.1793,0,91,59,3,20,19,10,3,1,30,"a",97,"a",30,"a",75,"a"],[0.1864,0,84,74,0,25,22,12,7,3,30,"a",97,"a",88,"a",88,"a"],[0.1875,0,92,60,3,20,20,10,4,0,30,"a",97,"a",30,"a",-1,""],[0.1894,0,137,55,0,38,33,14,5,5,30,"a",97,"a",30,"a",75,"a"],[0.1919,0,98,65,0,28,27,20,4,1,30,"a",97,"a",30,"a",31,"a"],[0.1945,0,145,71,2,41,36,19,8,5,30,"a",97,"a",88,"a",88,"a"],[0.1957,0,95,53,1,33,30,19,2,3,30,"a",30,"a",30,"a",123,"d"],[0.1962,0,107,67,1,31,30,27,5,1,30,"a",97,"a",28,"a",28,"a"],[0.1985,0,20,55,0,6,6,3,0,0,8,"a",172,"a",-1,"",-1,""],[0.201,0,54,54,0,18,18,9,2,0,30,"a",30,"a",30,"a",-1,""],[0.2021,0,33,64,0,11,11,4,1,0,94,"a",94,"a",94,"a",-1,""],[0.2031,0,143,57,0,42,35,18,6,7,30,"a",97,"a",153,"a",153,"a"],[0.2035,0,20,70,0,6,6,3,0,0,188,"a",188,"a",-1,"",-1,""],[0.2038,0,113,45,0,23,23,14,5,0,30,"a",97,"a",30,"a",-1,""],[0.2106,0,64,47,0,20,19,12,2,1,274,"a",274,"a",28,"a",28,"a"],[0.2121,0,58,74,0,22,19,12,4,3,188,"a",189,"a",28,"a",87,"a"],[0.2126,0,229,60,0,54,45,31,10,9,30,"a",97,"a",28,"a",88,"a"],[0.2149,0,41,49,0,15,14,8,3,1,30,"a",30,"a",30,"a",74,"d"],[0.2163,0,143,44,1,29,29,19,5,0,30,"a",97,"a",30,"a",-1,""],[0.2183,0,143,59,0,43,33,17,8,10,30,"a",97,"a",11,"a",3,"a"],[0.2209,0,51,57,0,19,18,11,3,1,30,"a",30,"a",23,"a",23,"a"],[0.2225,0,58,59,0,19,17,9,3,2,30,"a",30,"a",23,"a",23,"a"],[0.2275,0,75,49,0,18,17,9,4,1,30,"a",97,"a",30,"a",64,"d"],[0.2277,0,53,79,1,17,15,11,5,2,188,"a",189,"a",87,"a",87,"a"],[0.2286,0,22,59,0,6,6,3,2,0,94,"a",94,"a",94,"a",-1,""],[0.2295,0,114,90,1,36,25,19,14,11,30,"a",97,"a",28,"a",88,"a"],[0.2301,0,82,78,3,25,21,11,7,4,30,"a",30,"a",28,"a",11,"a"],[0.2332,0,92,66,1,24,21,13,8,3,30,"a",97,"a",62,"a",88,"a"],[0.2333,0,93,77,3,28,22,11,8,6,30,"a",97,"a",88,"a",88,"a"],[0.235,0,87,83,2,27,19,10,9,8,30,"a",30,"a",88,"a",88,"a"],[0.2362,0,24,58,0,7,7,3,1,0,18,"a",19,"a",18,"a",-1,""],[0.2378,0,124,72,2,40,33,24,6,6,30,"a",97,"a",87,"a",87,"a"],[0.2417,0,23,70,0,8,8,4,0,0,189,"a",189,"a",-1,"",-1,""],[0.2419,0,30,60,0,10,8,3,3,2,74,"a",18,"a",11,"a",87,"a"],[0.2462,0,102,67,0,31,26,21,6,5,97,"a",97,"a",62,"a",87,"a"],[0.247,0,31,74,0,12,11,8,3,1,97,"a",97,"a",11,"a",11,"a"],[0.2476,0,8,75,0,4,4,3,0,0,8,"a",8,"a",-1,"",-1,""],[0.2482,0,72,68,1,17,16,11,3,1,30,"a",97,"a",30,"a",27,"d"],[0.2491,0,40,75,0,16,13,10,4,3,97,"a",97,"a",88,"a",88,"a"],[0.2506,0,89,70,1,17,14,11,6,3,30,"a",30,"a",28,"a",62,"a"],[0.2519,0,83,76,0,21,16,12,8,5,30,"a",30,"a",28,"a",88,"a"],[0.252,0,37,59,0,11,10,7,0,0,207,"a",235,"a",-1,"",-1,""],[0.252,0,181,71,1,47,35,29,11,11,30,"a",97,"a",62,"a",87,"a"],[0.2521,0,92,67,2,26,20,12,8,6,30,"a",97,"a",62,"a",88,"a"],[0.2521,0,79,78,2,23,17,12,8,6,30,"a",30,"a",28,"a",11,"a"],[0.2521,0,27,81,1,7,7,6,1,0,30,"a",30,"a",30,"a",-1,""],[0.2536,0,16,63,0,4,4,1,0,0,164,"a",164,"a",-1,"",-1,""],[0.2545,0,23,65,0,6,6,3,0,0,235,"a",235,"a",-1,"",-1,""],[0.256,0,63,71,0,16,12,9,7,4,30,"a",30,"a",28,"a",11,"a"],[0.2564,0,33,58,0,11,11,8,0,0,134,"a",8,"a",-1,"",-1,""],[0.2569,0,29,41,0,8,8,4,2,0,30,"a",97,"a",30,"a",-1,""],[0.2572,0,63,70,2,28,22,17,5,6,97,"a",97,"a",62,"a",88,"a"],[0.2609,0,91,73,0,21,18,12,7,3,30,"a",97,"a",28,"a",62,"a"],[0.2635,0,107,70,1,34,25,19,8,9,30,"a",97,"a",28,"a",62,"a"],[0.2645,0,199,63,0,48,36,26,8,11,30,"a",97,"a",87,"a",87,"a"],[0.2683,1,53,75,0,17,13,11,5,4,188,"a",189,"a",28,"a",31,"a"],[0.2728,1,66,62,2,18,15,9,6,3,30,"a",30,"a",28,"a",11,"a"],[0.274,1,41,68,0,10,9,8,4,1,30,"a",30,"a",87,"a",87,"a"],[0.2779,1,18,44,0,7,6,3,1,1,134,"a",18,"a",18,"a",75,"a"],[0.279,1,232,72,0,49,36,32,12,12,30,"a",97,"a",28,"a",229,"a"],[0.2791,1,9,56,0,2,2,1,0,0,188,"a",188,"a",-1,"",-1,""],[0.2807,1,71,75,0,27,19,17,9,8,30,"a",97,"a",28,"a",87,"a"],[0.2856,1,128,73,0,33,25,28,10,8,30,"a",97,"a",28,"a",11,"a"],[0.2869,1,41,66,0,9,9,7,2,0,30,"a",30,"a",30,"a",-1,""],[0.2885,1,121,31,0,21,21,16,3,0,30,"a",97,"a",30,"a",-1,""],[0.2906,1,18,78,1,4,4,4,2,0,30,"a",30,"a",30,"a",-1,""],[0.2982,1,7,100,0,2,2,2,0,0,188,"a",188,"a",-1,"",-1,""],[0.3029,1,91,58,1,20,16,10,7,4,30,"a",97,"a",28,"a",88,"a"],[0.3034,1,32,44,0,11,8,3,2,3,30,"a",30,"a",23,"a",23,"a"],[0.304,1,92,60,2,22,16,9,7,6,30,"a",97,"a",28,"a",11,"a"],[0.3088,1,63,59,0,12,11,10,3,1,30,"a",30,"a",153,"a",153,"a"],[0.3106,1,199,57,0,50,40,30,11,9,30,"a",97,"a",62,"a",88,"a"],[0.3108,1,12,83,0,6,5,4,1,1,74,"a",19,"a",31,"a",31,"a"],[0.3138,1,138,72,1,37,27,18,10,10,30,"a",97,"a",88,"a",87,"a"],[0.3163,1,93,68,4,26,15,11,11,11,30,"a",97,"a",62,"a",11,"a"],[0.3228,1,58,64,1,23,15,14,5,8,97,"a",97,"a",28,"a",87,"a"],[0.3241,1,233,63,1,46,29,25,11,16,30,"a",97,"a",153,"a",229,"a"],[0.3242,1,91,80,0,27,16,11,13,11,30,"a",97,"a",28,"a",87,"a"],[0.3255,1,79,78,2,23,15,12,13,8,30,"a",97,"a",28,"a",87,"a"],[0.3265,1,44,52,0,10,7,5,5,3,94,"a",94,"a",28,"a",28,"a"],[0.3269,1,8,63,0,5,4,3,2,1,207,"a",19,"a",88,"a",88,"a"],[0.3293,1,11,82,0,5,3,3,2,2,8,"a",8,"a",28,"a",28,"a"],[0.3336,1,58,67,0,8,5,7,4,2,30,"a",30,"a",62,"a",87,"a"],[0.335,1,21,38,0,9,6,3,1,3,189,"a",189,"a",23,"a",23,"a"],[0.3357,1,18,33,0,3,3,3,0,0,186,"a",235,"a",-1,"",-1,""],[0.3399,1,81,78,0,23,14,9,9,9,30,"a",30,"a",62,"a",87,"a"],[0.3401,1,25,68,1,7,5,4,1,2,8,"a",8,"a",74,"d",74,"d"],[0.3402,1,38,55,0,8,6,6,1,2,189,"a",189,"a",94,"a",193,"a"],[0.3403,1,55,78,2,16,11,8,4,5,30,"a",30,"a",62,"a",87,"a"],[0.3422,1,7,57,0,1,1,1,0,0,134,"a",134,"a",-1,"",-1,""],[0.3424,1,53,42,0,16,11,6,5,5,97,"a",97,"a",62,"a",88,"a"],[0.3436,1,5,100,0,0,0,0,0,0,-1,"",-1,"",-1,"",-1,""],[0.3447,1,93,75,1,35,22,20,10,13,97,"a",97,"a",28,"a",88,"a"],[0.3456,1,143,71,0,44,28,22,18,16,30,"a",97,"a",28,"a",87,"a"],[0.347,1,21,67,0,8,4,3,3,4,164,"a",250,"a",62,"a",62,"a"],[0.3478,1,20,40,0,8,5,2,4,3,97,"a",97,"a",97,"a",8,"d"],[0.3493,1,93,62,2,17,12,11,9,5,30,"a",97,"a",28,"a",88,"a"],[0.3591,1,153,33,10,19,16,9,1,2,97,"a",97,"a",97,"a",215,"a"],[0.3651,1,7,57,2,1,1,1,0,0,34,"a",34,"a",-1,"",-1,""],[0.3655,1,81,59,2,20,12,8,9,8,30,"a",30,"a",28,"a",88,"a"],[0.3659,1,36,67,1,11,5,3,3,6,162,"a",60,"a",62,"a",3,"a"],[0.3724,1,34,82,0,10,5,3,6,5,30,"a",30,"a",87,"a",87,"a"],[0.3744,1,234,53,20,31,22,23,9,9,97,"a",97,"a",28,"a",88,"a"],[0.3789,1,153,52,0,35,25,22,11,10,30,"a",97,"a",62,"a",88,"a"],[0.3884,1,91,84,0,27,14,11,14,13,30,"a",97,"a",28,"a",87,"a"],[0.3936,1,97,48,0,22,14,9,8,8,30,"a",97,"a",28,"a",28,"a"],[0.3953,1,113,61,0,33,18,14,15,15,30,"a",97,"a",28,"a",87,"a"],[0.3984,1,28,54,0,5,3,3,2,2,172,"a",172,"a",87,"a",87,"a"],[0.3998,1,7,100,0,4,2,2,2,2,188,"a",188,"a",87,"a",87,"a"],[0.4008,1,113,78,11,31,14,15,13,17,30,"a",97,"a",28,"a",87,"a"],[0.4022,1,230,55,1,61,37,22,12,24,30,"a",97,"a",30,"a",3,"a"],[0.405,1,82,72,3,17,9,8,9,8,30,"a",30,"a",28,"a",87,"a"],[0.4056,1,10,80,0,4,2,2,2,2,97,"a",97,"a",97,"a",3,"a"],[0.4064,1,19,63,0,5,2,3,2,3,178,"a",178,"a",28,"a",62,"a"],[0.4069,1,89,47,1,21,11,10,11,10,30,"a",97,"a",153,"a",87,"a"],[0.4091,1,64,66,1,26,14,14,7,12,100,"a",178,"a",28,"a",87,"a"],[0.4096,1,79,71,1,18,9,9,9,9,30,"a",30,"a",28,"a",3,"a"],[0.4138,1,92,57,0,24,14,8,8,10,97,"a",97,"a",62,"a",87,"a"],[0.4219,1,85,65,0,22,12,10,9,10,30,"a",30,"a",28,"a",88,"a"],[0.4231,1,11,55,0,5,3,3,1,2,188,"a",189,"a",119,"d",119,"d"],[0.4259,1,140,24,0,10,7,8,3,3,30,"a",97,"a",62,"a",62,"a"],[0.4262,1,12,50,1,3,1,1,2,2,189,"a",189,"a",23,"a",23,"a"],[0.4854,1,15,60,0,3,0,0,2,3,-1,"",-1,"",87,"a",87,"a"],[0.4394,2,113,63,0,25,11,10,16,14,30,"a",97,"a",28,"a",87,"a"],[0.4425,2,90,66,1,26,13,10,14,13,30,"a",30,"a",28,"a",87,"a"],[0.4445,2,65,74,1,12,4,6,11,8,30,"a",30,"a",28,"a",87,"a"],[0.4555,2,115,67,2,28,13,10,15,15,30,"a",30,"a",28,"a",87,"a"],[0.4683,2,39,85,0,20,8,10,7,11,188,"a",188,"a",28,"a",88,"a"],[0.4686,2,92,66,1,24,9,8,15,15,30,"a",97,"a",28,"a",88,"a"],[0.4696,2,92,66,0,24,9,8,16,15,97,"a",97,"a",28,"a",87,"a"],[0.4715,2,64,56,0,25,11,11,11,14,30,"a",30,"a",28,"a",87,"a"],[0.4736,2,92,58,0,26,11,7,11,15,94,"a",94,"a",28,"a",87,"a"],[0.4782,2,113,81,0,32,11,12,18,21,97,"a",97,"a",28,"a",87,"a"],[0.4809,2,58,67,0,16,6,7,8,10,30,"a",30,"a",28,"a",3,"a"],[0.4863,2,61,72,0,16,4,6,7,12,207,"a",178,"a",28,"a",88,"a"],[0.4901,2,91,73,0,28,10,10,18,18,30,"a",97,"a",28,"a",88,"a"],[0.4967,2,113,70,0,31,12,9,16,19,97,"a",97,"a",28,"a",87,"a"],[0.5114,2,44,52,0,14,6,5,7,8,97,"a",97,"a",62,"a",87,"a"],[0.5205,2,94,70,4,26,8,9,15,18,94,"a",94,"a",28,"a",87,"a"],[0.5263,2,140,34,1,20,7,6,10,13,34,"a",153,"a",28,"a",88,"a"],[0.5272,2,14,79,0,6,1,2,4,5,186,"a",186,"a",28,"a",11,"a"],[0.5404,2,78,69,2,20,5,6,14,15,97,"a",97,"a",28,"a",87,"a"],[0.5554,2,35,57,0,10,0,2,7,10,-1,"",28,"a",28,"a",88,"a"],[0.5636,2,92,68,1,21,4,6,19,17,30,"a",30,"a",28,"a",87,"a"],[0.5698,2,64,67,0,18,3,5,11,15,30,"a",30,"a",28,"a",87,"a"],[0.5713,2,199,62,0,65,26,20,19,39,30,"a",97,"a",28,"a",87,"a"],[0.5751,2,98,41,0,29,10,6,11,19,30,"a",97,"a",62,"a",11,"a"],[0.5759,2,66,79,0,22,5,6,14,17,30,"a",30,"a",28,"a",87,"a"],[0.5797,3,92,52,1,30,11,11,14,19,30,"a",97,"a",62,"a",87,"a"],[0.5891,3,90,40,0,17,2,3,8,15,19,"a",19,"a",62,"a",87,"a"],[0.5914,3,114,56,1,32,8,7,13,24,119,"a",60,"a",28,"a",87,"a"],[0.5935,3,45,64,0,20,4,5,8,16,296,"a",241,"a",88,"a",87,"a"],[0.5995,3,60,58,0,28,8,7,10,20,188,"a",189,"a",62,"a",87,"a"],[0.6108,3,137,71,0,37,10,8,14,27,34,"a",94,"a",28,"a",87,"a"],[0.6177,3,77,58,0,26,3,2,11,23,292,"a",28,"a",28,"a",87,"a"],[0.6301,3,75,23,1,16,1,2,7,15,85,"d",28,"a",28,"a",88,"a"],[0.6313,3,113,54,1,27,4,6,13,23,30,"a",30,"a",28,"a",87,"a"],[0.6336,3,81,54,1,17,1,2,12,16,75,"d",28,"a",28,"a",87,"a"],[0.6412,3,113,58,0,26,1,4,16,25,123,"a",153,"a",28,"a",87,"a"],[0.648,3,91,56,0,24,4,4,15,20,30,"a",97,"a",28,"a",87,"a"],[0.6567,3,23,35,0,11,0,0,6,11,-1,"",-1,"",88,"a",87,"a"],[0.6905,3,116,20,0,28,1,1,7,27,248,"a",259,"a",88,"a",88,"a"],[0.7079,3,200,50,1,47,6,7,17,40,119,"a",250,"a",28,"a",87,"a"],[0.7117,3,84,39,1,27,2,2,12,25,153,"d",28,"a",28,"a",87,"a"],[0.7213,3,199,57,0,59,7,9,18,52,18,"a",178,"a",28,"a",87,"a"],[0.7292,3,91,45,1,27,6,1,11,21,22,"a",62,"a",62,"a",87,"a"],[0.7508,3,201,32,2,44,2,6,18,42,30,"a",30,"a",28,"a",87,"a"],[0.7591,3,199,58,0,57,9,13,21,48,94,"a",94,"a",28,"a",87,"a"],[0.7636,3,184,54,4,50,3,7,17,47,178,"a",178,"a",28,"a",87,"a"],[0.7643,3,107,21,0,31,0,4,13,31,-1,"",153,"a",28,"a",87,"a"],[0.7677,3,110,55,0,34,2,2,18,32,160,"d",28,"a",28,"a",87,"a"],[0.7895,3,90,51,0,33,2,3,10,31,60,"a",60,"a",62,"a",87,"a"],[0.8161,3,229,42,0,56,2,4,19,54,94,"a",94,"a",28,"a",87,"a"],[0.8302,3,93,45,1,29,1,2,15,28,119,"a",28,"a",28,"a",87,"a"],[0.9259,3,199,39,0,62,3,4,19,59,61,"d",153,"a",28,"a",87,"a"],[0.9667,3,232,42,9,65,2,4,18,62,103,"a",153,"a",28,"a",87,"a"],[1.0,3,232,42,0,65,3,4,18,61,103,"a",153,"a",28,"a",87,"a"]],"texts":{"3":"For me, trust comes down to the numbers: too many people have arrived too quickly for our communities to keep up.","8":"Migration keeps my workplace and my community going. Cutting it back would cost us more than it would save.","11":"Temporary visas should stay temporary. People who come on them know the deal, and staying on shouldn't be expected.","18":"No one should have to choose between staying in a bad job and losing their visa. Workers need to be able to walk away.","19":"I'd trust the system more if visa decisions were fast, because people's lives, jobs and families are on hold while they wait.","22":"Migration is about people, not just workers. Families being able to live together should count as much as economic contribution.","23":"Raising the bar for skilled visas would bring in people who contribute more, even if it means fewer of them overall.","27":"If we expect newcomers to learn English, classes and settlement support should be funded for everyone, not just permanent arrivals.","28":"People who choose to come here should be expected to cover more of the cost of settling in, including learning English.","30":"The food, festivals and friendships migration has brought are a big part of what makes life here good. We'd be a duller place without them.","31":"The culture of my community is changing faster than people can adjust, and it's fair to worry about that.","34":"As a lucky country, we have a duty to keep helping people who aren't so lucky, even when it costs us.","60":"Immigration can help address our declining fertility rate.","61":"Migration should be discussed as an economic issue, not a people issue.","62":"Speaking English should be a prerequisite for coming to Australia, not a skill you acquire here (unless talking about humanitarian visa)","64":"The so-called \"lucky country\" has a woeful record on supporting migration on humanitarian grounds.","74":"As a wealthy country we have a responsibility to support genuine refugees far more than we currently do.","75":"When discussing migration, I care much more really about infrastructure, housing, and cost-of-living than any other aspect of the problem.","85":"Certain nations need to be on banned lists because the radicalisation risks of their people coming here are too high","87":"It's important to check that migrants share Western values BEFORE being granted a visa","88":"Housing supply needs to be addressed for those that are already here before continuing to bring in large numbers of immigrants.","94":"Migration is essential to ensure the sustainability of the healthcare workforce in Australia","97":"Migration also strengthens multiculturalism,innovation and international relationships.","100":"Our social cohesion is affected much more by inequality and cost-of-living than other factors like as English-speaking ability.","103":"Partners have the right to come to Australia and should not have to wait many years","119":"All migrants, regardless of their level of spoken English, can still make a contribution to Australia's economy.","123":"Migrants who have been lawfully living, working in Australia for over 10 years should be offered permanent residency","134":"Racism, particularly systemic racism in Australia’s migration policies needs to be called out and addressed","153":"Migrants shouldn't be allowed to become citizens if they don't have an functional level of english","157":"Australia's refugee intake is not reflective of our international obligations and the ever increasing global displacement crisis","160":"Temporary work visas suffice for jobs, as in the Middle East. Permanent pathways are not needed.","162":"Migrant voices should be included in decisions.","164":"We need more migrants to deal with the aging population.","172":"Long term temporary residents that have and still continue to contribute to Australia should be offered stability via permanent residency","178":"Australia should consider skilled temporary visas holders, offer permanent residency to secure their skills, & give them security in return.","186":"Having a visa renewal refused after 20 years of contributing to Australia is morally wrong and socially damaging","188":"On the whole I think migration adds to the diversity, quality of life and economic success of our country.","189":"On the whole I believe migration adds to the diversity, quality of life and economic success of Australia.","193":"Some migrants contribute and some don't or don't fit in. Need to segregate by education, culture and support needed.","207":"For humanitarian arrivals, we must cover the cost of settling in - they need & deserve our support, they've endured a lot.","215":"Migration is not the solution to population aging. Keeping older people healthier & working longer is key.","229":"Most Australians want to slow the pace of immigration and ensure integration is working successfully. Our MPs should say so unambiguously.","235":"The lack of respect, tolerance and compassion in the current immigration debate is abhorrent","241":"Free English lessons to boost language proficiency are a cheap way to boost social cohesion","248":"diverting funding from private schools to the public system would be a good start.","250":"Reasons for coming here are complex and sometimes we need to support new Australians","259":"We need policies to support family growth & higher birth rates,not depend on migration to address population.Make it easier for Aus Families","274":"We live in a multicultural society and we benefit from it in many ways. Our migration policy should continue to nurture this and be kind.","292":"Long visas holders should, if they have contributed, and still contributing well, out of recognition, be offered permanent residency.","296":"We should be welcoming the stranger and those who need help along with educating those who choose our country and respect our laws."},"nsplit":65,"names":["Migration works","Works, with firmer rules","Fewer, but flexible","Fewer, chosen more carefully"]}</script>
 <script>
 const NS = 'http://www.w3.org/2000/svg';
 const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -623,19 +659,22 @@ function el(n, a, p) { const e = document.createElementNS(NS, n); for (const k i
 function esc(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
 const DATA = JSON.parse(document.getElementById('page-data').textContent);
 // the groups' names come from the generator (gen_wentworth.py), in one place
-const NAME = ['Group 1', 'Group 2', 'Group 3'], FULL = DATA.names.map((n, g) => `Group ${g + 1}: ${n}`);
+const NG = 4, GS = [0, 1, 2, 3];
+const NAME = GS.map(g => `Group ${g + 1}`), FULL = DATA.names.map((n, g) => `Group ${g + 1}: ${n}`);
 
 /* ================= map: one row along the main divide ================= */
 const MW = 1000, PL = 24, PR = 24, TOP = 12, AXIS = 66;
 let MH = 300, R = 6;
 const svg = document.getElementById('map');
-// Groups 2 and 3 split at the stance test's cut (see the notes); no dot rolls across it, and no line is drawn
-const CUT = DATA.cut;
-// each row: position, group, votes, agree %, statements written, candidates voted on, votes like each
-// group, then each group's example statement and the person's vote on it
-const people = DATA.people.map(([x, g, nv, ar, nc, n, l1, l2, l3, e1, v1, e2, v2, e3, v3], i) =>
-  ({ i, g, nv, ar, nc, n, like: [l1, l2, l3], ex: [[e1, v1], [e2, v2], [e3, v3]], dv: x, x: 0, y: 0 }));
-const COUNT = [0, 1, 2].map(g => people.filter(p => p.g === g).length);
+// Groups 1 and 2, and Groups 3 and 4, split at the stance test's cuts (see the notes). No line is drawn there, and
+// a dot near a cut can settle just past it. Groups 2 and 3 meet at Polis's own border, where their dots can mix.
+// each row: position, group, votes, agree %, statements written, candidates voted on, votes like each of the four
+// groups, then each group's example statement and the person's vote on it
+const people = DATA.people.map((r, i) => {
+  const [x, g, nv, ar, nc, n] = r;
+  return { i, g, nv, ar, nc, n, like: r.slice(6, 10), ex: GS.map(h => [r[10 + 2 * h], r[11 + 2 * h]]), dv: x, x: 0, y: 0 };
+});
+const COUNT = GS.map(g => people.filter(p => p.g === g).length);
 const finalFill = p => `var(--g${p.g + 1})`;
 const defs = el('defs', {}, svg);
 const mk = el('marker', { id: 'arr', viewBox: '0 0 10 10', refX: 8, refY: 5, markerWidth: 7, markerHeight: 7, orient: 'auto-start-reverse' }, defs);
@@ -648,28 +687,26 @@ const ring = el('circle', { r: R + 5, fill: 'none', stroke: 'var(--ink)', 'strok
 let settled = false;
 function layout() {
   const w = svg.clientWidth || MW, k = MW / w, narrow = w < 640;
-  // the dot's radius in screen pixels, converted to map units: 7px (3.6px on phones), as on the other pages with
-  // about a hundred people (the larger seats use 5.2px), so the heaps still show with 131 dots
-  R = (narrow ? 3.6 : 7) * k;
+  // the dot's radius in screen pixels, converted to map units: 5.2px (2.9px on phones), as on the other pages with
+  // a few hundred people
+  R = (narrow ? 2.9 : 5.2) * k;
   const D = 2 * R + Math.max(1, .7 * k);
   const lo = PL + R, hi = MW - PR - R;
   // rounded heaps: each dot drops near its true place on the line and rolls a little to the lowest free
   // spot, paying for every step it moves sideways, so crowded stretches pile up like sand, not in columns
   // dots are dropped from left to right, so a dot may roll well to the left, into gaps among the dots
-  // already placed, but only a little to the right; otherwise early dots run into empty space and later
-  // ones wall up (against the cut between Groups 2 and 3 most of all). Narrow maps have fewer dot widths
-  // across, so dots may roll further and pile less steeply there.
-  const reach = narrow ? 6 : 3, ahead = 1.25, slope = narrow ? .6 : .9;
-  const sx = lo + CUT * (hi - lo), keep = R + 2.5 * k;  // no dot rolls across the cut
+  // already placed, but less far to the right; otherwise early dots run into empty space and later ones
+  // pile up behind them. Nothing stops a dot at a cut, so the heaps run on smoothly from one group to the
+  // next. Narrow maps have fewer dot widths across, so dots may roll further and pile less steeply there.
+  const reach = narrow ? 8 : 5, ahead = 2.5, slope = narrow ? .45 : .6;
   const placed = [];
   let top = 0;
   people.slice().sort((a, b) => a.dv - b.dv || a.i - b.i).forEach(p => {
-    const from = p.dv < CUT ? lo : sx + keep, to = p.dv < CUT ? sx - keep : hi;
-    const tx = Math.min(to, Math.max(from, lo + p.dv * (hi - lo)));
+    const tx = Math.min(hi, Math.max(lo, lo + p.dv * (hi - lo)));
     const local = placed.filter(q => Math.abs(q.x - tx) < (reach + 1.2) * D);
     let best = null;
     for (let s = -reach; s <= ahead + .001; s += .25) {
-      const x = Math.min(to, Math.max(from, tx + s * D));
+      const x = Math.min(hi, Math.max(lo, tx + s * D));
       const near = local.filter(q => Math.abs(q.x - x) < D);
       const cands = [0].concat(near.map(q => q.h + Math.sqrt(Math.max(0, D * D - (q.x - x) ** 2)))).sort((a, b) => a - b);
       const h = cands.find(c => near.every(q => (q.x - x) ** 2 + (q.h - c) ** 2 >= D * D - .5)) || 0;
@@ -682,7 +719,7 @@ function layout() {
   const fs = Math.max(17, 12.5 * k);
   const axisH = Math.max(AXIS, fs * 2.6);
   // each group's name (and count, on wide screens) over its own heap, all on one line above the tallest heap, as
-  // on the other three-group results pages; where two names would touch, they are nudged apart
+  // on the other results pages; where two names would touch, they are nudged apart
   const fsG = (narrow ? 12.5 : 17) * k, fsC = (narrow ? 11 : 14) * k;
   const grpH = narrow ? fsG * 1.25 : fsG * 1.25 + fsC * 1.15 + 4 * k;      // a group's name (and count)
   const bandH = top + 2 * R + 8 * k;                                       // the names share a line
@@ -696,7 +733,7 @@ function layout() {
   el('line', { x1: PL, x2: MW - PR, y1: y0, y2: y0, class: 'axis', 'marker-start': 'url(#arr)', 'marker-end': 'url(#arr)' }, axisLayer);
   const lab = (txt, attrs) => { const t = el('text', Object.assign({ class: 'axis-label' }, attrs), axisLayer); t.style.fontSize = fs + 'px'; t.textContent = txt; return t; };
   const lt = lab(DATA.names[0], { x: PL, y: y0 + fs * 1.6 });
-  const rt = lab(DATA.names[2], { x: MW - PR, y: y0 + fs * 1.6, 'text-anchor': 'end' });
+  const rt = lab(DATA.names[NG - 1], { x: MW - PR, y: y0 + fs * 1.6, 'text-anchor': 'end' });
   const room = MW - PL - PR - 30, used = lt.getBBox().width + rt.getBBox().width;  // never let the two labels touch
   if (used > room) [lt, rt].forEach(t => t.style.fontSize = (fs * room / used).toFixed(1) + 'px');
   // the labels: centred on each heap (the 10th to 90th percentile of its dots), nudged apart left to right and
@@ -709,7 +746,7 @@ function layout() {
   // "Group k" only
   const place = mode => {
     while (labelLayer.firstChild) labelLayer.removeChild(labelLayer.firstChild);
-    const labels = [0, 1, 2].map(gi => {
+    const labels = GS.map(gi => {
       const xs = placed.filter(q => q.p.g === gi).map(q => q.x).sort((a, b) => a - b);
       const g = el('g', { class: 'grp' }, labelLayer);
       el('title', {}, g).textContent = `${FULL[gi]}: ${xs.length} people`;
@@ -719,9 +756,9 @@ function layout() {
       const nb = 2 * dr + gap + wd, total = Math.max(nb, wc), cx = (xs[Math.floor(xs.length * .1)] + xs[Math.floor(xs.length * .9)]) / 2;
       return { gi, g, t, c, dr, gap, wd, wc, nb, total, left: cx - total / 2 };
     });
-    for (let j = 1; j < 3; j++) labels[j].left = Math.max(labels[j].left, labels[j - 1].left + labels[j - 1].total + sep);
-    labels[2].left = Math.min(labels[2].left, MW - PR - labels[2].total);
-    for (let j = 1; j >= 0; j--) labels[j].left = Math.min(labels[j].left, labels[j + 1].left - sep - labels[j].total);
+    for (let j = 1; j < NG; j++) labels[j].left = Math.max(labels[j].left, labels[j - 1].left + labels[j - 1].total + sep);
+    labels[NG - 1].left = Math.min(labels[NG - 1].left, MW - PR - labels[NG - 1].total);
+    for (let j = NG - 2; j >= 0; j--) labels[j].left = Math.min(labels[j].left, labels[j + 1].left - sep - labels[j].total);
     labels[0].left = Math.max(labels[0].left, PL);
     labels.forEach(L => {
       const x0 = L.left + (L.total - L.nb) / 2, tx = x0 + 2 * L.dr + L.gap;
@@ -729,7 +766,7 @@ function layout() {
       el('circle', { cx: (x0 + L.dr).toFixed(1), cy: (yName - fsG * .34).toFixed(1), r: L.dr.toFixed(1), fill: `var(--g${L.gi + 1})` }, L.g);
       if (L.c) L.c.setAttribute('x', (L.left + (L.total - L.wc) / 2).toFixed(1));
     });
-    return labels.every((L, j) => (j === 0 ? L.left >= PL - .5 : L.left >= labels[j - 1].left + labels[j - 1].total + sep - .5)) && labels[2].left + labels[2].total <= MW - PR + .5;
+    return labels.every((L, j) => (j === 0 ? L.left >= PL - .5 : L.left >= labels[j - 1].left + labels[j - 1].total + sep - .5)) && labels[NG - 1].left + labels[NG - 1].total <= MW - PR + .5;
   };
   if (narrow) place('narrow'); else if (!place('full')) place('short');
   dots.forEach(d => d.setAttribute('r', R.toFixed(2)));
@@ -782,8 +819,8 @@ function showPerson(i) {
   } else {
     // how often they voted like each group: a vote can match two groups, so each row is out of all their votes on these
     html += `<p class="lean-h">On the ${DATA.nsplit} statements that split the groups, they agreed or disagreed with ${p.n}:</p>
-      <div class="lean3">` + [0, 1, 2].map(g => `<span class="ln">${dotFor(g)}Like ${NAME[g]}</span><span class="lb" aria-hidden="true"><i style="width:${(p.like[g] / p.n * 100).toFixed(1)}%;background:var(--g${g + 1})"></i></span><b>${p.like[g]}</b>`).join('') + `</div>`;
-    const near = [0, 1, 2].filter(g => g !== me).sort((a, b) => p.like[b] - p.like[a] || a - b)[0];
+      <div class="lean3">` + GS.map(g => `<span class="ln">${dotFor(g)}Like ${NAME[g]}</span><span class="lb" aria-hidden="true"><i style="width:${(p.like[g] / p.n * 100).toFixed(1)}%;background:var(--g${g + 1})"></i></span><b>${p.like[g]}</b>`).join('') + `</div>`;
+    const near = GS.filter(g => g !== me).sort((a, b) => p.like[b] - p.like[a] || a - b)[0];
     let note;
     if (p.like[me] / p.n >= .65) note = `Mostly in line with the rest of ${NAME[me]}.`;
     else if (p.like[near] > p.like[me]) note = `On these they voted more like ${NAME[near]}, but all of their votes place them in ${NAME[me]}.`;
@@ -791,11 +828,11 @@ function showPerson(i) {
     html += `<p class="note">${note}</p>`;
     // one example for each group they voted like, their own group's first; a statement that fits two groups is shown once
     const ex = [];
-    [me].concat([0, 1, 2].filter(g => g !== me)).forEach(g => {
+    [me].concat(GS.filter(g => g !== me)).forEach(g => {
       const [id, v] = p.ex[g]; if (id < 0) return;
       const hit = ex.find(e => e.id === id); if (hit) hit.gs.push(g); else ex.push({ id, v, gs: [g] });
     });
-    html += ex.map(e => { const gs = e.gs.slice().sort(); return `<div class="ex"><p class="exl">${gs.map(dotFor).join('')}Like ${gs.map(g => NAME[g]).join(' and ')}, they ${VERB[e.v]}:</p><q>${esc(DATA.texts[String(e.id)])}</q></div>`; }).join('');
+    html += ex.map(e => { const gs = e.gs.slice().sort(); return `<div class="ex"><p class="exl">${gs.map(dotFor).join('')}Like most of ${gs.length > 1 ? 'Groups ' + gs.map(g => g + 1).join(' and ') : NAME[gs[0]]}, they ${VERB[e.v]}:</p><q>${esc(DATA.texts[String(e.id)])}</q></div>`; }).join('');
   }
   card.innerHTML = html;
   ring.setAttribute('cx', p.x); ring.setAttribute('cy', p.y); ring.setAttribute('opacity', 1);
@@ -830,7 +867,7 @@ document.getElementById('someone').addEventListener('click', () => {
   showPerson(i);
 });
 
-/* ================= dumbbells: the three groups' shares on one line ================= */
+/* ================= dumbbells: the four groups' shares on one line ================= */
 function dumbbell(v, n) {
   const small = k => k && k < 20 ? `<span class="nn">(${k} voted)</span>` : '';
   const wrap = document.createElement('div');
@@ -841,7 +878,7 @@ function dumbbell(v, n) {
   el('line', { x1: x(Math.min(...v)), x2: x(Math.max(...v)), y1: Y, y2: Y, class: 'rng', 'stroke-width': 6 }, s);
   // one marker per distinct value, lowest first; groups with the same value share a marker, in equal slices
   [...new Set(v)].sort((a, b) => a - b).forEach(q => {
-    const gs = [0, 1, 2].filter(g => v[g] === q), cx = x(q), r = 14;
+    const gs = GS.filter(g => v[g] === q), cx = x(q), r = 14;
     if (gs.length === 1) { el('circle', { cx, cy: Y, r, fill: `var(--g${gs[0] + 1})`, class: 'ring', 'stroke-width': 3 }, s); return; }
     gs.forEach((g, j) => {
       const a0 = -Math.PI / 2 + 2 * Math.PI * j / gs.length, a1 = -Math.PI / 2 + 2 * Math.PI * (j + 1) / gs.length;
@@ -856,35 +893,35 @@ function dumbbell(v, n) {
   return wrap;
 }
 
-/* each statement: [id, text, Group 1 %, Group 2 %, Group 3 %, Group 1 voters, Group 2 voters, Group 3 voters]
+/* each statement: [id, text, Group 1-4 %, Group 1-4 voters]
    (inject_wentworth.py writes PAIRS, SHARED and QV from the frozen export and the priority vote) */
-const PAIRS = [{"topic":"Services that keep pace with growth","split":[3,"For me, trust comes down to the numbers: too many people have arrived too quickly for our communities to keep up.",11,59,80,66,27,15],"agree":[9,"I'd trust the system more if housing, roads, schools and hospitals kept pace with how many people move into our area.",77,85,85,60,27,13]},{"topic":"Short-term visas for seasonal work","split":[11,"Temporary visas should stay temporary. People who come on them know the deal, and staying on shouldn't be expected.",26,78,93,68,27,14],"agree":[12,"For seasonal work like seeding and harvest, short-term visas work well: people come, do the hard work, get paid and move on.",77,80,77,57,25,13]},{"topic":"Fund universities properly","split":[66,"International students are good, but they shouldn’t be more than 20% of any of our unis",40,83,87,58,23,15],"agree":[35,"The government should fund universities properly so they don't have to rely on international students to stay afloat.",74,78,73,62,27,15]},{"topic":"Rethink pay in care work","split":[24,"Australia needs more than top professionals. We rely on aged care and disability workers from overseas, so there should be a real visa pathway for them even though the pay is low.",89,85,33,63,27,15],"agree":[146,"We need to think harder about wage settings for caring professions incl aged care, not assume immigration is the only way to close the gap.",85,75,83,46,20,12]},{"topic":"A much more transparent system","split":[15,"I'd trust the system more if two people who apply on the same day weren't left waiting very different times, for reasons no one explains.",79,63,21,62,27,14],"agree":[53,"There needs to be a much more transparent migration system to rebuild the trust in it.  This is an urgent priority.",84,85,80,57,27,15]}];
+const PAIRS = [{"topic":"Services that keep pace with growth","split":[3,"For me, trust comes down to the numbers: too many people have arrived too quickly for our communities to keep up.",7,33,63,92,72,42,19,24],"agree":[9,"I'd trust the system more if housing, roads, schools and hospitals kept pace with how many people move into our area.",73,72,80,76,59,36,20,21]},{"topic":"Short-term visas for seasonal work","split":[11,"Temporary visas should stay temporary. People who come on them know the deal, and staying on shouldn't be expected.",18,41,82,91,83,44,22,23],"agree":[12,"For seasonal work like seeding and harvest, short-term visas work well: people come, do the hard work, get paid and move on.",77,76,88,77,60,29,16,22]},{"topic":"Fund universities properly","split":[66,"International students are good, but they shouldn’t be more than 20% of any of our unis",42,56,88,91,64,32,16,22],"agree":[72,"Higher education seems to be driven by high profits from overseas students. We should fund universities properly so this is not needed.",77,79,75,71,61,33,20,24]},{"topic":"Rethink pay in care work","split":[24,"Australia needs more than top professionals. We rely on aged care and disability workers from overseas, so there should be a real visa pathway for them even though the pay is low.",93,79,89,29,67,39,19,24],"agree":[146,"We need to think harder about wage settings for caring professions incl aged care, not assume immigration is the only way to close the gap.",88,77,87,75,52,22,15,20]},{"topic":"A much more transparent system","split":[15,"I'd trust the system more if two people who apply on the same day weren't left waiting very different times, for reasons no one explains.",89,59,57,14,72,37,21,22],"agree":[53,"There needs to be a much more transparent migration system to rebuild the trust in it.  This is an urgent priority.",89,79,89,82,61,34,18,22]}];
 const pairsRoot = document.getElementById('pairs');
 PAIRS.forEach(p => {
   const d = document.createElement('article'); d.className = 'pair';
   d.innerHTML = `<div class="topic"><h3></h3><span class="n">Statements ${p.split[0]} and ${p.agree[0]}</span></div>
     <div class="half split-half"><span class="pill">They disagree on</span><q></q></div>
-    <div class="half agree"><span class="pill">But all three back</span><q></q></div>`;
+    <div class="half agree"><span class="pill">But all four back</span><q></q></div>`;
   d.querySelector('h3').textContent = p.topic;
   const [qs, qa] = d.querySelectorAll('q'); qs.textContent = p.split[1]; qa.textContent = p.agree[1];
-  d.querySelector('.split-half').appendChild(dumbbell(p.split.slice(2, 5), p.split.slice(5, 8)));
-  d.querySelector('.agree').appendChild(dumbbell(p.agree.slice(2, 5), p.agree.slice(5, 8)));
+  d.querySelector('.split-half').appendChild(dumbbell(p.split.slice(2, 2 + NG), p.split.slice(2 + NG, 2 + 2 * NG)));
+  d.querySelector('.agree').appendChild(dumbbell(p.agree.slice(2, 2 + NG), p.agree.slice(2 + NG, 2 + 2 * NG)));
   pairsRoot.appendChild(d);
 });
 
 /* all statements at least 7 in 10 of every group agreed with, highest shared support first */
-const SHARED = [[57,"Alignment between the States and Federal planning is important.",92,96,92,61,25,13],[139,"Student visa migration agents need to be registered and continuously audited to ensure a positive student migration program.",91,88,85,53,24,13],[69,"Temporary visas (like backpacker visas) should actively incentivize travel to regions and farms where they are needed",80,83,83,51,23,12],[53,"There needs to be a much more transparent migration system to rebuild the trust in it.  This is an urgent priority.",84,85,80,57,27,15],[12,"For seasonal work like seeding and harvest, short-term visas work well: people come, do the hard work, get paid and move on.",77,80,77,57,25,13],[49,"I would trust the system that is based on a sound demographic and economic strategy.",90,96,77,59,24,13],[9,"I'd trust the system more if housing, roads, schools and hospitals kept pace with how many people move into our area.",77,85,85,60,27,13],[133,"We should have a single national agency for skills recognition, rather than several agencies with different rules.",76,79,80,59,29,15],[146,"We need to think harder about wage settings for caring professions incl aged care, not assume immigration is the only way to close the gap.",85,75,83,46,20,12],[72,"Higher education seems to be driven by high profits from overseas students. We should fund universities properly so this is not needed.",74,89,75,53,27,12],[35,"The government should fund universities properly so they don't have to rely on international students to stay afloat.",74,78,73,62,27,15],[71,"If we are committing to a better Australia, Education conversations should be much bigger than intake and housing of international students",84,73,73,56,26,15],[90,"There needs to be more transparent economic modelling to show the impact of migration on The Australian economy",84,73,100,44,22,11],[17,"If a business invests in sponsoring someone, it should be able to count on them staying a few years, not moving on straightaway.",72,73,71,60,26,14],[81,"Skilled migration should be based on skills, not always age",91,79,71,55,24,14],[26,"I'd trust the system more if ordinary people got clear information about how it works and a real say in it.",75,71,85,59,24,13]];
+const SHARED = [[57,"Alignment between the States and Federal planning is important.",94,89,100,90,62,36,19,21],[69,"Temporary visas (like backpacker visas) should actively incentivize travel to regions and farms where they are needed",81,87,88,84,58,30,16,19],[139,"Student visa migration agents need to be registered and continuously audited to ensure a positive student migration program.",89,93,88,81,57,30,16,21],[53,"There needs to be a much more transparent migration system to rebuild the trust in it.  This is an urgent priority.",89,79,89,82,61,34,18,22],[12,"For seasonal work like seeding and harvest, short-term visas work well: people come, do the hard work, get paid and move on.",77,76,88,77,60,29,16,22],[90,"There needs to be more transparent economic modelling to show the impact of migration on The Australian economy",90,75,87,89,49,24,15,19],[146,"We need to think harder about wage settings for caring professions incl aged care, not assume immigration is the only way to close the gap.",88,77,87,75,52,22,15,20],[49,"I would trust the system that is based on a sound demographic and economic strategy.",89,89,94,74,55,35,17,19],[9,"I'd trust the system more if housing, roads, schools and hospitals kept pace with how many people move into our area.",73,72,80,76,59,36,20,21],[72,"Higher education seems to be driven by high profits from overseas students. We should fund universities properly so this is not needed.",77,79,75,71,61,33,20,24]];
 const allRoot = document.getElementById('all');
-SHARED.forEach(([id, t, a, b, c, na, nb, nc]) => {
-  const li = document.createElement('li');
+SHARED.forEach(r => {
+  const [id, t] = r, li = document.createElement('li');
   const sm = n => n < 20 ? ` <span class="nn">(${n} voted)</span>` : '';
-  li.innerHTML = `<q></q><div class="vals"><span><i class="dot g1"></i>Group 1 <b>${a}%</b>${sm(na)}</span><span><i class="dot g2"></i>Group 2 <b>${b}%</b>${sm(nb)}</span><span><i class="dot g3"></i>Group 3 <b>${c}%</b>${sm(nc)}</span><span>Statement ${id}</span></div>`;
+  li.innerHTML = `<q></q><div class="vals">` + GS.map(g => `<span><i class="dot g${g + 1}"></i>Group ${g + 1} <b>${r[2 + g]}%</b>${sm(r[2 + NG + g])}</span>`).join('') + `<span>Statement ${id}</span></div>`;
   li.querySelector('q').textContent = t;
   allRoot.appendChild(li);
 });
 
 /* ================= priorities ================= */
-const QV = [{"rank":1,"t":"Plan migration together with housing and infrastructure, so new arrivals are matched by homes and services.","y":50,"n":2,"net":166,"e":[9,"I'd trust the system more if housing, roads, schools and hospitals kept pace with how many people move into our area.",77,85,85,60,27,13]},{"rank":2,"t":"Create a dedicated visa pathway for aged care, disability and other care workers.","y":46,"n":3,"net":151,"e":[24,"Australia needs more than top professionals. We rely on aged care and disability workers from overseas, so there should be a real visa pathway for them even though the pay is low.",89,85,33,63,27,15],"en":"The groups split on this one in the conversation."},{"rank":3,"t":"Ban employers caught exploiting visa workers from sponsoring anyone again.","y":50,"n":2,"net":144},{"rank":4,"t":"Set a ten-year population and migration plan, with a published target range, reported to Parliament every year and independently reviewed.","y":49,"n":2,"net":136,"e":[0,"I'd trust migration more if it was planned 10 to 15 years ahead for what the country needs, not around the three-year election cycle.",76,75,38,62,28,13],"en":"Group 3 was divided on this one."},{"rank":5,"t":"Remove people with no right to stay more quickly.","y":42,"n":2,"net":119,"e":[200,"We need a method of removing people who have failed asylum claims and appeals that failed. There’s thousands of them.",32,100,100,19,3,2],"en":"Few people in Groups 2 and 3 voted on this one."},{"rank":6,"t":"Fund universities properly so they rely less on international student fees.","y":42,"n":8,"net":102,"e":[35,"The government should fund universities properly so they don't have to rely on international students to stay afloat.",74,78,73,62,27,15]},{"rank":7,"t":"Let sponsored workers change employers without losing their visa.","y":45,"n":6,"net":93,"e":[18,"No one should have to choose between staying in a bad job and losing their visa. Workers need to be able to walk away.",77,67,7,62,27,14],"en":"The groups split on this one in the conversation."},{"rank":8,"t":"Tell people the rules when they apply, and keep those rules for the life of their visa.","y":40,"n":4,"net":75,"e":[4,"People should be told the rules when they apply, and those rules should hold for the life of their visa. When rules change without warning, the people we need most choose another country.",62,59,29,68,27,14],"en":"The groups split on this one in the conversation."},{"rank":9,"t":"Publish a target to reduce the share of the population on temporary visas.","y":39,"n":5,"net":74},{"rank":10,"t":"Limit time on temporary visas to a maximum of about eight years.","y":35,"n":6,"net":71},{"rank":11,"t":"Replace the permanent parent visa with a long-stay family visitor visa, letting parents and grandparents spend extended periods with family here.","y":38,"n":8,"net":65},{"rank":12,"t":"Spend more on English classes and settlement support, to help newcomers settle in faster.","y":36,"n":9,"net":64,"e":[27,"If we expect newcomers to learn English, classes and settlement support should be funded for everyone, not just permanent arrivals.",75,36,7,64,25,15],"en":"The groups split on this one in the conversation."}];
+const QV = [{"rank":1,"t":"Plan migration together with housing and infrastructure, so new arrivals are matched by homes and services.","y":50,"n":2,"net":166,"e":[9,"I'd trust the system more if housing, roads, schools and hospitals kept pace with how many people move into our area.",73,72,80,76,59,36,20,21]},{"rank":2,"t":"Create a dedicated visa pathway for aged care, disability and other care workers.","y":46,"n":3,"net":151,"e":[24,"Australia needs more than top professionals. We rely on aged care and disability workers from overseas, so there should be a real visa pathway for them even though the pay is low.",93,79,89,29,67,39,19,24],"en":"The groups split on this one in the conversation."},{"rank":3,"t":"Ban employers caught exploiting visa workers from sponsoring anyone again.","y":50,"n":2,"net":144},{"rank":4,"t":"Set a ten-year population and migration plan, with a published target range, reported to Parliament every year and independently reviewed.","y":49,"n":2,"net":136,"e":[0,"I'd trust migration more if it was planned 10 to 15 years ahead for what the country needs, not around the three-year election cycle.",79,69,74,60,63,39,19,20]},{"rank":5,"t":"Remove people with no right to stay more quickly.","y":42,"n":2,"net":119,"e":[200,"We need a method of removing people who have failed asylum claims and appeals that failed. There’s thousands of them.",16,75,100,100,25,12,2,11],"en":"Few people in Group 3 voted on this one."},{"rank":6,"t":"Fund universities properly so they rely less on international student fees.","y":42,"n":8,"net":102,"e":[35,"The government should fund universities properly so they don't have to rely on international students to stay afloat.",77,77,68,67,71,39,22,24]},{"rank":7,"t":"Let sponsored workers change employers without losing their visa.","y":45,"n":6,"net":93,"e":[18,"No one should have to choose between staying in a bad job and losing their visa. Workers need to be able to walk away.",87,66,61,8,69,38,23,24],"en":"The groups split on this one in the conversation."},{"rank":8,"t":"Tell people the rules when they apply, and keep those rules for the life of their visa.","y":40,"n":4,"net":75,"e":[4,"People should be told the rules when they apply, and those rules should hold for the life of their visa. When rules change without warning, the people we need most choose another country.",63,60,55,26,76,42,20,23],"en":"The groups split on this one in the conversation."},{"rank":9,"t":"Publish a target to reduce the share of the population on temporary visas.","y":39,"n":5,"net":74},{"rank":10,"t":"Limit time on temporary visas to a maximum of about eight years.","y":35,"n":6,"net":71},{"rank":11,"t":"Replace the permanent parent visa with a long-stay family visitor visa, letting parents and grandparents spend extended periods with family here.","y":38,"n":8,"net":65},{"rank":12,"t":"Spend more on English classes and settlement support, to help newcomers settle in faster.","y":36,"n":9,"net":64,"e":[27,"If we expect newcomers to learn English, classes and settlement support should be funded for everyone, not just permanent arrivals.",78,51,25,9,72,39,20,23],"en":"The groups split on this one in the conversation."}];
 const VOTERS = 54;
 const TOPNET = QV[0].net;  // the top change's bar is full width; the others compare with it
 const pg = document.getElementById('prio'), rest = document.getElementById('rest');
@@ -895,10 +932,10 @@ QV.forEach((q, i) => {
     c.querySelector('.t').textContent = q.t;
     const ec = document.createElement('div'); ec.className = 'echo';
     if (q.e) {
-      // the statement written on the same idea, with all three groups' shares; (N voted) where under 20 voted
+      // the statement written on the same idea, with all four groups' shares; (N voted) where under 20 voted
       const sm = k => k < 20 ? ` <span class="nn">(${k} voted)</span>` : '';
-      ec.innerHTML = `<p class="el">In the conversation, statement ${q.e[0]}</p><q></q><div class="vals">` +
-        [0, 1, 2].map(g => `<span><i class="dot g${g + 1}"></i>Group ${g + 1} <b>${q.e[2 + g]}%</b>${sm(q.e[5 + g])}</span>`).join('') +
+      ec.innerHTML = `<p class="el">A similar statement from the conversation (statement&nbsp;${q.e[0]})</p><q></q><div class="vals">` +
+        GS.map(g => `<span><i class="dot g${g + 1}"></i>Group ${g + 1} <b>${q.e[2 + g]}%</b>${sm(q.e[2 + NG + g])}</span>`).join('') +
         `</div>${q.en ? '<p class="en"></p>' : ''}`;
       ec.querySelector('q').textContent = q.e[1];
       if (q.en) ec.querySelector('.en').textContent = q.en;
