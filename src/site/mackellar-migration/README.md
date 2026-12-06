@@ -167,7 +167,7 @@ page adds or merges none. The stance test inside Polis's welcoming side
 (Groups 1 and 2 together, along the main divide) finds no clear split: two
 statements, against up to three in random orders. Group 2 also agrees with
 more of the statements than either other group (a median of 74% of those its
-members vote on, against 58% in Group 1 and 63% in Group 3), and the second
+members vote on, against 57% in Group 1 and 63% in Group 3), and the second
 dimension tracks how often people agree.
 
 The test for unlikely allies, applied across the three groups (statements with

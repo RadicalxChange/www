@@ -159,7 +159,7 @@ for stances: going along Polis's larger group from the border, cuts are tried
 every 1% from 20% to 80% of the group, and the cut is placed where the most
 statements flip (at least 65% agreeing on one side and at most 35% on the
 other, at least 10 voters a side, and z of at least 3.3). That gives 66 people
-(Group 2) and 26 statements; Group 2 voted on a median of 36 statements and
+(Group 2) and 26 statements; Group 2 voted on a median of 35 statements and
 Group 1 on 79. A permutation test puts the members of Polis's larger group in
 1,000 random orders (fixed seed) and runs the same search on each: no order
 finds more than 2 such statements, and 668 of the 1,000 find none. Earlier
