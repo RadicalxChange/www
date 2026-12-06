@@ -41,8 +41,8 @@ groups or the circle change, regenerate it.
 - The page carries `<meta name="robots" content="noindex">` and
   `eleventyExcludeFromCollections: true`, which keeps it out of the sitemap.
 - It is not linked from /projects, the home page or anywhere else.
-- The credit line, the Acknowledgement of Country (a placeholder for now) and
-  the "What happens next" line wait for the office's confirmation.
+- The footer carries the Acknowledgement of Country. The credit line and the
+  "What happens next" line wait for the office's confirmation.
 
 ## What is counted
 
