@@ -162,7 +162,14 @@ section.block{padding:104px 0}
 .gcol{display:flex;flex-direction:column;gap:12px}
 .gcol.wide{grid-column:1/-1}
 .gcol.wide .side{margin-top:8px}
-.gcard .side{display:flex;align-items:center;gap:8px;margin:0;font-weight:600;font-size:.95rem;line-height:1.3;color:var(--heading)}
+.gcard .side{display:flex;align-items:flex-start;gap:8px;margin:0;font-weight:600;font-size:.95rem;line-height:1.3;color:var(--heading)}
+/* a heading that wraps keeps its dot on the first line */
+.gcard .side .dot{margin-top:calc((1.235rem - 12px) / 2)}
+/* side by side, the two columns share their rows, so a heading that wraps doesn't push its boxes below the other column's */
+@supports (grid-template-rows:subgrid){@media (min-width:901px){
+  .gcols.two>.gcol:not(.wide){display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:12px}
+  .gcols.two>.gcol:not(.wide)>.side{align-self:end}
+}}
 .qbox.wide{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:8px 28px;align-items:center}
 .qbox.wide q{margin-bottom:0}
 .qbox .tag{font-size:.82rem;font-weight:600;color:var(--muted);margin:0 0 6px}
@@ -452,7 +459,7 @@ footer{background:var(--navy);color:#fff;padding:48px 0 56px}
         <p class="sub intro">Multiculturalism is central to Australia’s story, identity and future. As debate over migration levels and settings continues, this process offers a more nuanced, participatory way for communities to give feedback on immigration policy.</p>
         <p class="sub">People disagree about how many should come, and how fast. But most want migration planned years ahead, with homes, transport, schools and hospitals ready in time.</p>
         <div class="actions"><a class="btn solid" href="#groups">See what Warringah said</a><a class="btn line" href="#priorities">The changes people want most</a></div>
-        <p class="turnout">30 October to 29 November 2026 · 462 people took part · 373 in a group</p>
+        <p class="turnout">30 October to 29 November 2026 · 462 people took&nbsp;part&nbsp;· 373&nbsp;in&nbsp;the&nbsp;three&nbsp;groups</p>
       </div>
       <div class="cards">
         <div class="glabels" role="list" aria-label="The three groups">
@@ -501,19 +508,19 @@ footer{background:var(--navy);color:#fff;padding:48px 0 56px}
         <div class="gtop"><span class="big">1<small> in </small>4</span><span class="who"><b><i class="dot g2"></i><span>Group 2: <span data-gname="2">Fewer, but flexible</span></span></b>98 people</span></div>
         <p class="stand">Where they stand</p>
         <div class="gcols two">
-          <div class="gcol"><p class="side"><i class="dot g1"></i><span>Like Group 1 · <span data-gname="1">Migration works</span></span></p>
+          <div class="gcol"><p class="side"><i class="dot g1"></i><span>Where they side with Group 1 · <span data-gname="1">Migration works</span></span></p>
             <div class="qbox"><q>Committing to a target population size would lock governments in. It's better to keep migration levels flexible and adjust as needs change.</q>
               <div class="pcts"><span><i class="dot g2"></i><b>83%</b> of Group 2 agree</span><span><i class="dot g1"></i><b>73%</b> of Group 1</span><span><i class="dot g3"></i><b>29%</b> of Group 3</span></div></div>
             <div class="qbox"><q>Australia needs more than top professionals. We rely on aged care and disability workers from overseas, so there should be a real visa pathway for them even though the pay is low.</q>
               <div class="pcts"><span><i class="dot g2"></i><b>69%</b> of Group 2 agree</span><span><i class="dot g1"></i><b>91%</b> of Group 1</span><span><i class="dot g3"></i><b>8%</b> of Group 3</span></div></div>
           </div>
-          <div class="gcol"><p class="side"><i class="dot g3"></i><span>Like Group 3 · <span data-gname="3">Fewer, chosen more carefully</span></span></p>
+          <div class="gcol"><p class="side"><i class="dot g3"></i><span>Where they side with Group 3 · <span data-gname="3">Fewer, chosen more carefully</span></span></p>
             <div class="qbox"><q>For me, trust comes down to the numbers: too many people have arrived too quickly for our communities to keep up.</q>
               <div class="pcts"><span><i class="dot g2"></i><b>77%</b> of Group 2 agree</span><span><i class="dot g1"></i><b>16%</b> of Group 1</span><span><i class="dot g3"></i><b>100%</b> of Group 3</span></div></div>
             <div class="qbox"><q>Temporary visas should stay temporary. People who come on them know the deal, and staying on shouldn't be expected.</q>
               <div class="pcts"><span><i class="dot g2"></i><b>78%</b> of Group 2 agree</span><span><i class="dot g1"></i><b>40%</b> of Group 1</span><span><i class="dot g3"></i><b>100%</b> of Group 3</span></div></div>
           </div>
-          <div class="gcol wide"><p class="side">More than both other groups</p>
+          <div class="gcol wide"><p class="side">What they back more than both other groups</p>
             <div class="qbox wide"><q>People who support themselves should be welcomed, but where taxpayers fund new arrivals there should be a clear limit.</q>
               <div class="pcts"><span><i class="dot g2"></i><b>86%</b> of Group 2 agree</span><span><i class="dot g1"></i><b>46%</b> of Group 1</span><span><i class="dot g3"></i><b>67%</b> of Group 3</span></div></div>
           </div>
@@ -582,14 +589,14 @@ footer{background:var(--navy);color:#fff;padding:48px 0 56px}
     <ol class="steps">
       <li class="step"><span class="fig">36</span><h3>Starter statements</h3><p>The conversation opened with 36 statements for people to agree or disagree with.</p></li>
       <li class="step"><span class="fig">462</span><h3>People took part</h3><p>From 30 October to 29 November they voted agree, disagree or pass, and added statements of their own.</p></li>
-      <li class="step"><span class="fig">3</span><h3>Groups emerged</h3><p>Polis, an open-source tool, found two groups of people who voted alike. One of them split clearly on several questions, so we show three. Nobody chose a group. We named them.</p></li>
+      <li class="step"><span class="fig">3</span><h3>Groups emerged</h3><p>Polis, an open-source tool, found two groups of people who voted alike. One of them split clearly on several questions, so we show three. People didn’t choose their group; their votes placed them. We chose the names.</p></li>
       <li class="step"><span class="fig">53</span><h3>Voters set priorities</h3><p>On 11 November they spread a budget of credits across 13 possible changes, using quadratic voting.</p></li>
     </ol>
     <details class="fine">
       <summary>Notes for checking the numbers</summary>
       <div class="arows">
-        <div class="arow"><h3>Reading the percentages</h3><p>Each figure is the share of a group who agreed, out of those in the group who voted on that statement. Later statements had fewer voters, so where fewer than 20 people in a group voted, we show how many. We apply the 7-in-10 bar before rounding, so a statement shown at 70% can still fall just short.</p></div>
-        <div class="arow"><h3>Reading the map</h3><p>We rebuilt the map from the published votes using the same method as Polis, so people sit close to where the Polis report places them, but not in exactly the same spots. Left to right is the main divide in the votes. Where many people sit close together, their dots pile up, so a dot can sit a little to one side of its exact place.</p><p>Each person’s card shows up to three of their votes as examples. For each group they sided with, it shows the statement most of that group agreed with (or rejected), judged cautiously when few people voted, preferring statements the person agreed with over ones they rejected. A statement that fits two groups is shown once.</p></div>
+        <div class="arow"><h3>Reading the percentages</h3><p>Each figure is the share of a group who agreed, out of those in the group who voted on that statement. Later statements had fewer voters, so where fewer than 20 people in a group voted, we show how many. A statement counts as shared by every group only if at least 7 in 10 people in each group agreed. We check this before rounding, so one shown at 70% can still fall just short.</p></div>
+        <div class="arow"><h3>Reading the map</h3><p>We rebuilt the map from the published votes using the same method as Polis, so people sit close to where the Polis report places them, but not in exactly the same spots. Left to right follows the biggest difference in how people voted. Where many people sit close together, their dots pile up, so a dot can sit a little to one side of its exact place.</p><p>Each person’s card shows up to three of their votes as examples, one for each group they sided with. Each is a statement most of that group agreed with (or rejected), and the person voted the same way. We prefer statements the person agreed with, and give less weight to statements few people voted on. A statement that fits two groups is shown once.</p></div>
         <div class="arow"><h3>How we found three groups</h3><p>Polis, the tool that grouped people, found two groups. Inside the smaller one, people split clearly on several questions, so we show them as two groups. That makes three.</p><p>Polis grouped people in two steps. First, principal component analysis placed everyone on a map, so people who voted alike sit close together. Then k-means clustering divided the map into groups.</p><p>This shows the main divide, but it doesn’t look for differences inside each group. So we ran a second test inside each of Polis’s groups. We lined up the group’s members along the map’s left-to-right line (the first principal component), then tried splitting the line-up at 13 points, from 20% to 80% of the way through. At each point we counted the statements the two parts clearly disagreed on. A statement counted when at least 65% of one part agreed and no more than 35% of the other did, with at least 10 people voting in each part. A two-proportion z-test also had to show that a gap that big would happen by chance less than once in a thousand times.</p><p>In the smaller group, the split with the most such statements separates the 24 people at the far end (Group 3) from the other 98 (Group 2). They clearly disagreed on seven statements, and at least 21 people in each group voted on each one.</p><p>A visa for care workers: 8% of Group 3 agreed, against 69% of Group 2. A real path to stay for long-term residents: 26% against 73%. Quick sponsorship for genuine shortages: 26% against 70%. Migration filling genuine worker shortages: 22% against 67%. Keeping migration levels flexible: 29% against 83%. “The food, festivals and friendships migration has brought…”: 0% against 75%. “A well-managed system means everyone feels safe…”: 17% against 73%.</p><p>Trying many split points and statements can turn up a few differences by luck. So we also put the group’s members in 1,000 random orders and ran the same search on each (a permutation test). It never found more than two such statements, and in 882 of the 1,000 orders it found none. The real order shows seven. The typical person in each of Groups 2 and 3 voted on 53 statements, so the split isn’t about how much people voted.</p><p>Inside Group 1, the same test found only two such statements, too few to show it as two groups. We also looked for unlikely allies, people in different groups who back the same statements, and found none that held up.</p></div>
         <div class="arow"><h3>The group cards</h3><p>Group 1’s card shows statements most of Group 1 agreed with and far fewer of both other groups did. Only one statement passes that test for Group 3, so its card shows it beside two that most of Group 3 disagreed with and most of both other groups agreed with. Group 2 has no view that sets it apart from both neighbours, so its card shows where it sides with each, and one it backed more than both. RadicalxChange chose the statements, from those about how the visa system should work.</p></div>
         <div class="arow"><h3>Who and what we counted</h3><p>156 statements were open for voting: the 36 starter statements, 46 added by the moderators during the conversation, and 74 written by residents. The moderators removed 333 others before anyone else voted on them.</p><p>We count the 462 people who voted on at least one of those 156 statements. Between them they cast 24,358 votes. Polis’s own count of 478 also includes the moderators’ account and 15 accounts whose only votes were on statements of their own that the moderators removed.</p><p>3 people voted on enough statements to be placed in a group, but didn’t agree or disagree with any of them: every vote they cast was a pass. They count as taking part, but we haven’t placed them in a group, because a pass doesn’t show where someone stands. Polis places them anyway, because it reads a pass as halfway between agree and disagree.</p></div>
@@ -916,7 +923,7 @@ QV.forEach((q, i) => {
     c.querySelector('.t').textContent = q.t;
     if (q.e) {
       const ec = document.createElement('div'); ec.className = 'echo';
-      ec.innerHTML = `<p class="el">In the conversation, statement ${q.e[0]}</p><q></q><div class="vals"><span><i class="dot g1"></i>Group 1 <b>${q.e[2]}%</b></span><span><i class="dot g2"></i>Group 2 <b>${q.e[3]}%</b></span><span><i class="dot g3"></i>Group 3 <b>${q.e[4]}%</b></span></div>${q.en ? '<p class="en"></p>' : ''}`;
+      ec.innerHTML = `<p class="el">A similar statement from the conversation (statement&nbsp;${q.e[0]})</p><q></q><div class="vals"><span><i class="dot g1"></i>Group 1 <b>${q.e[2]}%</b></span><span><i class="dot g2"></i>Group 2 <b>${q.e[3]}%</b></span><span><i class="dot g3"></i>Group 3 <b>${q.e[4]}%</b></span></div>${q.en ? '<p class="en"></p>' : ''}`;
       ec.querySelector('q').textContent = q.e[1];
       if (q.en) ec.querySelector('.en').textContent = q.en;
       c.appendChild(ec);
