@@ -1,7 +1,7 @@
 # /southern-highlands-data-centres — Southern Highlands data centre pilot
 
 Standalone single-page microsite presenting the results of the Southern
-Highlands data centre pilot ("A Better Model for Data Centre Development"),
+Highlands data centre pilot ("A Better Model for Data Centres"),
 a community-led initiative of Highlands Homegrown Economy (convened with
 WinZero), Regen Labs, RadicalxChange Foundation and BWD Strategic in the
 Southern Highlands of NSW (online sessions in the
@@ -676,6 +676,14 @@ line and `eleventyExcludeFromCollections`, and add this card at the top of
   asks, and "Thank you, Southern Highlands." closes the text. The data links
   sit once, at the end of "About this pilot"; the footer credits the photos,
   and the independence box names the partners and their roles.
+- The partners' own names. The page names the project once, as A Better
+  Model for Data Centres, where "About this pilot" lists the partners, and
+  says the project team is writing "a full report and a handbook" (not a
+  blueprint), both as the partners' project page gives them (read 7 December
+  2026). It gives no date for either, so the page doesn't go stale. The model
+  keeps the page's own words ("the community's model", "the draft model"),
+  and the notes name it as the partners publish it, the Southern Highlands
+  Model.
 
 The page supports light and dark mode. To update copy or figures, edit the
 HTML directly. Every figure on the page has been checked against the
