@@ -19,12 +19,12 @@ eleventyExcludeFromCollections: true
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="What Southern Highlands residents said about data centres. This pilot asked a different question: what would any proposal have to meet before residents would even consider it? Beside it, the full hall at the report-back forum in Mittagong, and a circle that reads: more than 3 in 4 in all three groups want a say in whether and how data centres proceed.">
+<meta property="og:image:alt" content="What Southern Highlands residents said about data centres. How can the community get on the front foot and set its own terms for future development? Beside it, the full hall at the report-back forum in Mittagong, and a circle that reads: more than 3 in 4 in all three groups want a say in whether and how data centres proceed.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="What Southern Highlands residents said about data centres">
 <meta name="twitter:description" content="Results from the Southern Highlands data centre pilot, September to October 2026: three groups, the terms they share, and what residents want most.">
 <meta name="twitter:image" content="https://www.radicalxchange.org/assets/southern-highlands-data-centres-og.png">
-<meta name="twitter:image:alt" content="What Southern Highlands residents said about data centres. This pilot asked a different question: what would any proposal have to meet before residents would even consider it? Beside it, the full hall at the report-back forum in Mittagong, and a circle that reads: more than 3 in 4 in all three groups want a say in whether and how data centres proceed.">
+<meta name="twitter:image:alt" content="What Southern Highlands residents said about data centres. How can the community get on the front foot and set its own terms for future development? Beside it, the full hall at the report-back forum in Mittagong, and a circle that reads: more than 3 in 4 in all three groups want a say in whether and how data centres proceed.">
 <link rel="canonical" href="https://www.radicalxchange.org/southern-highlands-data-centres/b/">
 <link rel="icon" type="image/png" href="/images/logos/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -956,6 +956,15 @@ details.terms{margin-top:36px}
 .next :focus-visible{outline-color:var(--ink)}
 footer{background:var(--navy);color:#fff}
 .foot .ack{color:#C9D3DC}
+
+/* What happens next's longer text: the section leads' size in a slightly wider column, so the asks beside it
+   don't leave that column half empty */
+@media (min-width:901px){
+  .next-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+  .next .np{max-width:40rem}
+  .next .np:not(.thanks),.next .asks-lead{font-size:1.18rem}
+  .next .asks-h{text-wrap:balance}
+}
 </style>
 </head>
 <body>
@@ -1045,7 +1054,7 @@ footer{background:var(--navy);color:#fff}
       <div class="head">
         <h2 id="voices-h">In their own words</h2>
       </div>
-      <p class="deal-lead">In ten small groups, nine online and one in person, residents talked about the challenges and joys of regional life, what matters here and what to ask for. Seven themes came up in at least half of the groups.</p>
+      <p class="deal-lead">Across four online sessions, invited delegates met in nine breakout groups. An additional in-person group brought the total to ten. The themes below show how many of those ten groups raised each issue. Seven themes came up in at least half of the groups.</p>
     </div>
     <div class="voices">
       <article class="voice feature" data-n="8"><p class="v-m"><span class="vm" aria-hidden="true"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i></span><span class="v-c"><b>8 of 10</b> small groups</span></p><h3>Protect air, water, quiet and nature<span class="thread">Protections</span></h3><div class="v-qs"><q>We have platypus in the Wingecarribee River that are already struggling and endangered.</q><q>We love the Southern Highlands because it’s so green, and it’s such a nice natural kind of space.</q><q>Remember that noise is cumulative, emissions are cumulative.</q></div></article>
@@ -1180,7 +1189,7 @@ footer{background:var(--navy);color:#fff}
       <div>
         <h2 id="next-h">What happens next</h2>
         <p class="np">The project team is writing a full report and a handbook so other communities can run the same&nbsp;process. At the forum, the community presented its seven principles to its local, state and federal representatives, pictured below. They gave in-principle support, and agreed to arrange meetings with the relevant state and federal ministers.</p>
-        <p class="np">Residents are calling for community to be the fourth pillar of the national data centre standards now being developed, alongside energy, water and land. Many residents also want a pause first: 70% backed an immediate moratorium on new data centre approvals until the rules catch up. Highlands Homegrown Economy, the community partner, supports a moratorium so communities have time to run a process like this one. Next, we will push for processes like this in national standards and state planning, and support local leaders elsewhere to run their own.</p>
+        <p class="np">Residents are calling for community to be the fourth pillar of the national data centre standards now being developed, alongside energy, water and land. Many residents also want a pause first: an immediate moratorium on new data centre approvals until the rules catch up won 70% support among those who voted on it in the open conversation. Highlands Homegrown Economy, the community partner, supports a moratorium so communities have time to run a process like this one. So far, two meetings with federal elected representatives, including the federal environment minister, have been secured to communicate the community’s recommendation for a moratorium. Next, we will push for processes like this in national standards and state planning, and support local leaders elsewhere to run their own.</p>
         <p class="np thanks">Thank you, Southern Highlands.</p>
       </div>
       <div class="next-side">
@@ -1228,6 +1237,7 @@ footer{background:var(--navy);color:#fff}
         <div class="arow"><h3>The quotes</h3><p>Quotes come from the nine online small groups on 23 and 24 September, transcribed automatically. We removed repeated words and fillers, used Australian spelling, corrected one place name and left out names.</p></div>
         <div class="arow"><h3>The themes</h3><p>The project team read the transcripts of all ten small groups, sorted what people said into themes, and counted how many groups raised each one. We show the seven themes raised in at least half of the groups.</p></div>
         <div class="arow"><h3>The shared statements</h3><p>To compare the groups on a statement, we needed votes from at least 5 people in Open, if it’s done well and 10 in each of the other two groups. 75 statements had that many, and 22 of them won at least 70% support in all three groups.</p></div>
+        <div class="arow"><h3>The moratorium</h3><p>46 people in the open conversation voted on statement 43, an immediate moratorium on new data centre approvals until the rules catch up. 32 agreed (70%), 4 disagreed and 10 passed.</p></div>
         <div class="arow"><h3>The data</h3><p>From the Polis export of 9 November 2026, after the conversation closed, and the priority vote results. Statements appear as people wrote them, apart from three typos we corrected (in statements 37, 69 and 75).</p></div>
         <div class="arow"><h3>The principles</h3><p>Residents presented the seven principles at the forum on 25 October. The wording here follows the Southern Highlands Model as the project now publishes it.</p></div>
       </div>

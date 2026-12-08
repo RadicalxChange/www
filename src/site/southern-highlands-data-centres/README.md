@@ -44,26 +44,29 @@ the vote came first, in the first online sessions, so the page says it
 "points the same way", never that it followed the discussion. Backgrounds
 alternate down the page (paper, tint, paper, ...).
 
-The headline is "What Southern Highlands residents said about data centres".
-An earlier headline spoke of setting the terms, which could be read as the
-language of a deal. The lede: "The Southern Highlands has spent years
-fighting proposals it never asked for, most recently a gas-powered data
-centre near Moss Vale. This pilot asked a different question: what would any
-proposal have to meet before residents would even consider it? Most who took
-part are sceptical of a data centre here, and many don't want one at all.
-But whatever their view, they agree on some starting conditions. Meeting
-them would not mean a yes." "Many don't want one at all" rests on the four
-outright-no statements: 35 of the 54 people who voted on at least one agreed
-with at least one. The first sentence sets the scene, not a finding. The
-second says what the pilot asked, outright, so no reader has to guess:
-earlier openings ("got on the front foot", "asked residents first")
-described a change of stance, from defence to attack or consultation before
-a build, and that invited the reading that the pilot was a step towards a
-yes. The last three say where residents stand and where they meet, and
-what meeting the starting conditions gets a proposal: residents'
-consideration, and no more. The first two sentences and the last three are
-two paragraphs, as on the migration pages: the setting and the pilot's
-question, then the answer.
+The headline is "What Southern Highlands residents said about data centres":
+it reports what residents said and leaves the framing to the lede. The lede:
+"The Southern Highlands has spent years fighting proposals it never asked
+for, most recently a gas-powered data centre near Moss Vale. How can the
+community get on the front foot and set its own terms for future
+development? What would a future proposal have to meet before residents
+would even consider it? Most who took part are sceptical of a data centre
+here, and many don't want one at all. But whatever their view, they agree
+on some starting conditions for future developments, with the aim of
+growing a regenerative economy that meets the needs and aspirations of the
+local community. Meeting them would not mean a yes." "Many don't want one at
+all" rests on the four outright-no statements: 35 of the 54 people who voted
+on at least one agreed with at least one. The first sentence sets the scene,
+not a finding. The two questions are the project's own framing, in its
+partners' words: the community setting its own terms for future
+development, and what a future proposal would have to meet first. Both are
+about development in general, not the proposal near Moss Vale. The last
+three sentences say where residents stand and where they meet, the aim the
+starting conditions serve and what meeting them gets a proposal:
+residents' consideration, and no more. Keep the framing lines in the
+partners' words; if they change them, change the page to match. The first
+three sentences and the last three are two paragraphs, as on the migration
+pages: the setting and the questions, then the answer.
 It says "some" because the groups share some
 conditions, not all: 22 of the 75 statements that could be compared won at
 least 70% support in all three groups. The conditions are necessary, not
@@ -165,13 +168,19 @@ line and `eleventyExcludeFromCollections`, and add this card at the top of
   would have to come first"), the vote's heading, the principles' heading
   and lead, the closing line and the share text. Residents' statements, the ballot wording, theme
   titles from the team's synthesis and the partner's independence lines keep
-  their own words ("terms", "conditions").
-- The question. The hero says it outright: "what would any proposal have to
-  meet before residents would even consider it?" It is the pilot's question,
+  their own words ("terms", "conditions"). So do the framing lines in the
+  partners' words (the hero's first question, the small groups' lead and
+  What happens next), which speak of the community setting its own terms
+  for future development: they describe the project's aim, not the ground
+  the groups share.
+- The questions. The hero asks two, as questions rather than claims: how
+  the community can get on the front foot and set its own terms for future
+  development, and what a future proposal would have to meet before
+  residents would even consider it. The second is the pilot's question,
   answered across its parts: the open conversation asked for reactions to a
   possible data centre, the vote ranked 13 possible conditions and the small
-  groups talked through what to ask for. So the page says "This pilot asked",
-  never that every participant was asked it.
+  groups talked through what to ask for. Don't write that every participant
+  was asked it.
 - Words the page avoids in its own sentences: "accept" (it read as the
   community giving in; residents' quotes keep their own words),
   "counter-offer" (it implies a negotiation the pilot was not part of),
@@ -191,8 +200,13 @@ line and `eleventyExcludeFromCollections`, and add this card at the top of
 - The pilot ran alongside community opposition to the proposed gas plant and
   was not part of any negotiation over it. The funding line names no funder
   and no number ("independently funded by philanthropic organisations").
-- The moratorium line is residents' call (statement 43, 70%) and the
-  community partner's position, not RadicalxChange's.
+- The moratorium line is residents' call and the community partner's
+  position, not RadicalxChange's. Its 70% is of those who voted on statement
+  43 in the open conversation (32 of 46; 4 disagreed and 10 passed), and the
+  line says so, with the counts in the notes: don't write it as 70% of
+  residents or of everyone who took part. The two meetings with federal
+  representatives are as the partners report them; the line says they have
+  been secured, so it stays true before and after they take place.
 - No special pleading. Every term and theme rests on the same rule as the
   others and sits where the data puts it. Don't pick out one item's best
   figure to lift a theme ("came eighth, but…"), and don't add an exception
@@ -237,16 +251,21 @@ line and `eleventyExcludeFromCollections`, and add this card at the top of
   measure the new longest line and set the
   cqi value to 96 divided by its width in em. There is no minimum size,
   because a floor would push the longest line out of a narrow phone column.
-- The lede is 1.3rem on wide screens. Screens under 47.5em tall get a
-  smaller headline and lede (1.16rem), and screens under 38em tall a smaller
-  lede still (1.02rem). The heights are in em, so they also catch a taller
+- The lede is 1.12rem on wide screens. Screens under 47.5em tall get a
+  smaller headline and lede (1.03rem), and screens under 38em tall a smaller
+  lede still (0.92rem). The heights are in em, so they also catch a taller
   window read at a larger text size. Two-column windows up to 68.75em wide
   give the lede a little more of the width (columns 1.2 to 1, a 36px gap),
-  and set it about 8% smaller at each of those heights (1.2rem, 1.07rem and
-  0.94rem), since it runs longest there. The lede's second paragraph costs
-  about a line, so the shorter hero now starts at 47.5em (it was 46.5em): a
-  sweep of 216 window sizes at a 16px text size and 204 at 20px found
-  nothing that fit with one paragraph and overflows with two. At 20px,
+  and set it smaller at each of those heights (1rem, 0.9rem and 0.84rem),
+  since it runs longest there; under 38em tall they also cap the headline
+  at 8vh. The lede's second paragraph cost about a line, so the shorter hero
+  starts at 47.5em (it was 46.5em). The two questions and the aim made the
+  lede longer again, so each lede size is 10 to 17% smaller than it was
+  (1.3rem, 1.16rem and 1.02rem; 1.2rem, 1.07rem and 0.94rem in narrow
+  two-column windows). Each time, a sweep of 216 window sizes at a 16px text
+  size and 204 at 20px found nothing that fit the first screen before and
+  overflows after, and the smaller lede now fits 1 size at 16px and 5 at
+  20px that overflowed before. At 20px,
   two-column windows under about 1100px wide were already too narrow for
   the hero to fit one screen at most heights; the stacked layout starts at
   900px whatever the text size.
@@ -266,9 +285,13 @@ line and `eleventyExcludeFromCollections`, and add this card at the top of
 - Every section opens with its heading and its text underneath, at a reading
   width of about 46rem. "How it worked" puts who took part and the list of who
   did what on the left, and the two presenters' photos on the right. "What
-  happens next" puts the asks beside the text, centred against it. Each stacks
-  to one column at 900px and under. After a wording change, check these at
-  1728×966 with 20px text and at 1024px, for a column left half empty.
+  happens next" puts the asks beside the text, centred against it. Its text
+  and the asks' opening line are 1.18rem, the section leads' size, and the
+  text column is 1.5 times the asks' width, with lines capped at 40rem, so
+  the asks fill about two thirds of the text's height at the test sizes.
+  Each stacks to one column at 900px and under. After a wording change,
+  check these at 1728×966 with 20px text and at 1024px, for a column left
+  half empty.
 - The principles section opens with the forum photo, then three cards, one
   per heading of the model, white on the tint. The cards share rows, so each
   kind of evidence lines up across them, and stack to one column under 62em
@@ -291,11 +314,12 @@ line and `eleventyExcludeFromCollections`, and add this card at the top of
   media folder).
 - Link-preview image: `src/site/assets/southern-highlands-data-centres-og.png`
   (1200×630), rendered from the page's own fonts and copy, in the partners'
-  colours. It shows the headline, the pilot's question under the words that
-  introduce it in the hero ("This pilot asked a different question:"), a
-  forum photo and the hero circle, each as the page has it, so it says
-  nothing the page doesn't. The question says what the pilot was for, where
-  a head count said only how many took part. Version B shares the image,
+  colours. It shows the headline, the hero's first question ("How can the
+  community get on the front foot and set its own terms for future
+  development?"), a forum photo and the hero circle, each as the page has
+  it, so it says nothing the page doesn't. The question says what the
+  project is for, where a head count said only how many took part. The
+  link-preview description names the same question. Version B shares the image,
   though its hero doesn't ask the question: if B is the version kept, drop
   the question from the image. Regenerate it if the headline, the question
   or the circle change.
@@ -658,8 +682,11 @@ line and `eleventyExcludeFromCollections`, and add this card at the top of
   deliberately left out. The principles come after the small groups, as what
   residents made of the evidence, under "The same starting conditions,
   wherever residents were asked"; their lead reads "Whether or not they want
-  a data centre here, all three groups back the same starting conditions.
-  Residents turned them into seven principles." The cards' evidence rows show
+  a data centre here, all three groups back the same starting conditions for
+  attracting positive future development that could meet the needs of their
+  community. Residents turned them into seven principles." The purpose is
+  the project's framing, in the partners' words; the finding is that all
+  three groups back the same conditions. The cards' evidence rows show
   where the conditions came up: the open conversation, the priority vote and
   the small groups.
   The tags on the small-group themes, the vote rows and the pairs use the
@@ -667,8 +694,11 @@ line and `eleventyExcludeFromCollections`, and add this card at the top of
   asks for (two themes fit none and have no tag).
 - What happens next opens with the early-say principle: "Communities are
   usually asked too late, after the key choices are made. This pilot asked
-  residents early on." (Not "first": the team drafted the vote's conditions
-  and the model before residents saw them.) It names
+  residents to help set the terms for future developments, to reduce the
+  likelihood of inappropriate development and increase the chance of
+  development that results in positive impacts for the community." (Not
+  "first": the team drafted the vote's conditions and the model before
+  residents saw them.) It names
   the representatives once, in the photo caption; its next paragraph says the
   community presented its principles to them, "pictured below", and that
   they gave the seven principles in-principle support, so the support can't
@@ -684,6 +714,20 @@ line and `eleventyExcludeFromCollections`, and add this card at the top of
   keeps the page's own words ("the community's model", "the draft model"),
   and the notes name it as the partners publish it, the Southern Highlands
   Model.
+- The small groups' lead gives their make-up as the partners describe it
+  (four online sessions, nine breakout groups and an in-person group that
+  brought the total to ten), what the groups deliberated on and what the
+  results can be used for, then how to read the counts. The use it names
+  (helping the community advocate for positive development and set terms
+  that make negative development less likely) is the project's aim, not a
+  finding. Version B takes the make-up and the line on the counts only.
+- The priority vote opens with why it was run: with scepticism the
+  overwhelming sentiment, the delegates deliberated on what conditions, if
+  any, a future development should have to meet. "If any" keeps a no open.
+  The open conversation shows the same lean: 91 of the 104 people placed in
+  a group are in the two more concerned groups. The notes say the project
+  team drafted the 13 conditions to reflect the different opinions people
+  have on data centres.
 
 The page supports light and dark mode. To update copy or figures, edit the
 HTML directly. Every figure on the page has been checked against the
