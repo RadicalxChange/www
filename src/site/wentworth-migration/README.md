@@ -206,23 +206,23 @@ storage or analytics events), and the result says so.
 - **How it works.** The button, solid, replaces the "Show me someone" button
   that sat under the map, which is gone with its code; the touch hint now
   reads "Tap a dot to see how that person voted." (hovering or tapping a dot
-  still shows that person's card). The button opens a strip between the
-  button row and the map that asks the statements one at a time: a count
-  ("3 of 12"), the statement in quotes, the three answers (Agree, Disagree
-  and Pass) and Back. The strip keeps the height of the longest statement, so
-  the map stays put, and on opening the page scrolls only as far as it takes
-  to show the strip and the map together (at 1728×966 with 20px text the card
-  grows by 159px and fits). After six agree-or-disagree answers the reader's
-  dot appears on the map with its band, and it moves with each answer after
-  that; a line beside the buttons says where it is. After the last statement
-  the strip shows one line naming the group ("You’d be closest to Group 2:
-  Works, with firmer rules.", or "You’re between …" near a border), the
-  common-ground line, "Start again" and the privacy line. A reader who
-  reaches the end with fewer than six agrees or disagrees is told so and can
-  go back. The dot shows only while the strip is open. On phones the strip
-  sits above the map too, with the three answer buttons sharing the full
-  width. The reader's dot and band are in the hero's cyan, and the strip is a
-  pale cyan (the page's own tint is close to white).
+  still shows that person's card). The button opens a strip between the button
+  row and the map that asks the statements one at a time: a count ("3 of 12"),
+  the statement in quotes, the three answers (Agree, Disagree and Pass) and
+  Back. The strip keeps the height of the longest statement and of the longest
+  line beside the buttons, so the map stays put, and on opening the page
+  scrolls only as far as it takes to show the strip and the map together (at
+  1728×966 with 20px text the card grows by 159px and fits). After six
+  agree-or-disagree answers the reader's dot appears on the map with its band,
+  and it moves with each answer after that; a line beside the buttons says
+  where it is. After the last statement the strip shows one line naming the
+  group ("You’d be closest to Group 2: Works, with firmer rules.", or "You’re
+  between …" near a border), the common-ground line, "Start again" and the
+  privacy line. A reader who reaches the end with fewer than six agrees or
+  disagrees is told so and can go back. The dot shows only while the strip is
+  open. On phones the strip sits above the map too, with the three answer
+  buttons sharing the full width. The reader's dot and band are in the hero's
+  cyan, and the strip is a pale cyan (the page's own tint is close to white).
 - **Statements.** Twelve, in this order: 57, 8, 25, 157, 88, 34, 30, 10, 24,
   22, 15, 12. Nine are starter statements, which every migration conversation
   shares; 57, 157 and 88 were written by people in Wentworth. 57 is the
