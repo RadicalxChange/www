@@ -179,10 +179,6 @@ section.block{padding:104px 0}
 /* ---------- map: one row along the main divide ---------- */
 .map-card{position:relative;border:2px solid var(--frame);border-radius:18px;padding:22px 26px 18px;background:var(--card)}
 .map-lead{font-weight:600;font-size:1.02rem;margin-bottom:8px;max-width:46rem}
-.map-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:8px}
-.someone{font:inherit;font-family:var(--display);font-weight:600;font-size:1rem;line-height:1.1;background:var(--indigo);color:#fff;border:0;border-radius:6px;padding:.62rem 1rem .64rem;cursor:pointer}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .someone{background:var(--ink);color:var(--paper)}}
-:root[data-theme="dark"] .someone{background:var(--ink);color:var(--paper)}
 #map{display:block;width:100%;height:auto;touch-action:manipulation;cursor:crosshair;overflow:visible}
 #map .pdot{transition:transform 1.2s cubic-bezier(.2,.75,.2,1),fill .6s ease,opacity .6s ease}
 #map .axis{stroke:var(--ink);stroke-width:2}
@@ -371,6 +367,44 @@ footer{background:var(--indigo);color:#fff;padding:48px 0 56px}
 }
 @media (prefers-reduced-motion:reduce){ #map .pdot,.person,.gl{transition:none} .btn:hover,.gl:hover{transform:none} }
 
+/* ---------- "Where would you sit?", inside the map card: the button above the map opens a strip between it and the
+   map that asks ten statements one at a time; after six agree-or-disagree answers the reader's dot appears on the map
+   and moves with each answer. It reads #wwys-data and draws through window.__mapHooks. Nothing is sent or stored. ---------- */
+.map-top{display:flex;justify-content:flex-end;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:6px}
+.map-top .wwys-open{font-size:1rem}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .map-top .wwys-open{background:var(--ink);color:var(--paper);border-color:var(--ink)}}
+:root[data-theme="dark"] .map-top .wwys-open{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.wwys-strip{margin:6px 0 12px;padding:14px 20px 12px;border-radius:18px;background:var(--tint)}
+.wwys-stmt{font-weight:600;font-size:1.05rem;line-height:1.4;margin-bottom:10px}
+.wwys-stmt:focus{outline:none}
+.wwys-stmt:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:4px}
+.wwys-count{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.02em;color:var(--muted);margin-right:.6rem;white-space:nowrap}
+.wwys-row{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap}
+.wwys-answers{display:flex;gap:8px}
+.wwys-ans{font:inherit;font-family:var(--display);font-size:.98rem;font-weight:600;line-height:1.2;color:var(--ink);background:var(--card);border:2px solid var(--ink);border-radius:6px;padding:.55rem 1.05rem;min-height:2.6rem;cursor:pointer}
+.wwys-ans[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.wwys-back{font:inherit;font-size:.9rem;font-weight:600;color:var(--ink);background:none;border:0;padding:.4rem .3rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.wwys-back[disabled]{opacity:.35;cursor:default;text-decoration:none}
+.wwys-ans:focus-visible,.wwys-back:focus-visible,.wwys-acts .btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.wwys-dotline{font-size:.9rem;color:var(--muted);margin-left:auto}
+.wwys-done:focus{outline:none}
+.wwys-you{font-size:1.1rem;line-height:1.4;font-weight:600;display:flex;gap:10px;align-items:baseline}
+.wwys-you .you-dot{flex:none;width:14px;height:14px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 2px var(--ink)}
+.wwys-done p + p{margin-top:4px}
+.wwys-acts{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;margin-top:10px}
+.wwys-acts .btn{font-size:.95rem;padding:.55rem 1.15rem;border-color:var(--ink);color:var(--ink);background:transparent}
+.wwys-privacy{font-size:.88rem;color:var(--muted)}
+.wwys-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (max-width:900px){
+  .wwys-strip{padding:12px 14px 10px}
+  .wwys-answers{flex:1 1 100%}
+  .wwys-ans{flex:1 1 0;padding-left:.4rem;padding-right:.4rem}
+  .wwys-dotline{margin-left:0;flex:1 1 10rem}
+}
+#map .wwys-band{fill:var(--teal);opacity:.32;pointer-events:none}
+#map .wwys-dot{fill:var(--teal);stroke:var(--ink)}
+#map .wwys-lab{fill:var(--ink);font-family:var(--text);font-weight:700;paint-order:stroke;stroke:var(--card);stroke-linejoin:round}
+
 /* ---------- RxC site shell (shared with the other project microsites) ---------- */
 .rxc-shell{--ink:#17203A;--paper:#fff;--common:#EDFF38;--quiet:#5F657E;--hair:#D9DBE3;--voice-b:#E23A6B;
   font-family:"Bricolage Grotesque",system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:15px;line-height:1.3;box-sizing:border-box}
@@ -473,12 +507,28 @@ footer{background:var(--indigo);color:#fff;padding:48px 0 56px}
     <div class="sub-head"><h3>Where everyone sits</h3></div>
     <div class="map-card" id="map-card">
       <p class="map-lead">Each dot is one person, placed by how they voted. People who voted alike sit close together, so the higher the pile, the more people voted that way.</p>
-      <svg id="map" role="img" aria-label="A map of everyone placed in a group, along the main divide: Group 1 on the left, Group 2 on the right."></svg>
-      <div class="map-foot">
-        <button class="someone" type="button" id="someone">Show me someone</button>
+      <div class="map-top">
+        <button class="btn solid wwys-open" type="button" id="wwys-open" aria-expanded="false" aria-controls="wwys-strip">Where would you sit?</button>
       </div>
+      <div class="wwys-strip" id="wwys-strip" hidden>
+        <div class="wwys-ask" id="wwys-ask">
+          <p class="wwys-stmt" id="wwys-stmt" tabindex="-1"><span class="wwys-count" id="wwys-count" aria-hidden="true">1 of 10</span><q id="wwys-text"></q></p>
+          <div class="wwys-row">
+            <div class="wwys-answers" role="group" aria-labelledby="wwys-text">
+              <button class="wwys-ans" type="button" data-v="1" aria-pressed="false">Agree</button>
+              <button class="wwys-ans" type="button" data-v="-1" aria-pressed="false">Disagree</button>
+              <button class="wwys-ans" type="button" data-v="0" aria-pressed="false">Pass</button>
+            </div>
+            <button class="wwys-back" type="button" id="wwys-back">Back</button>
+            <p class="wwys-dotline" id="wwys-dotline" aria-live="polite"></p>
+          </div>
+          <p class="wwys-sr" id="wwys-progress" aria-live="polite"></p>
+        </div>
+        <div class="wwys-done" id="wwys-done" tabindex="-1" hidden></div>
+      </div>
+      <svg id="map" role="img" aria-label="A map of everyone placed in a group, along the main divide: Group 1 on the left, Group 2 on the right."></svg>
       <div class="person" id="person" aria-live="polite"></div>
-      <p class="map-hint"><span class="h-fine">Hover over a dot to see how that person voted.</span><span class="h-touch">Tap the map or press “Show me someone” to see how one person voted.</span></p>
+      <p class="map-hint"><span class="h-fine">Hover over a dot to see how that person voted.</span><span class="h-touch">Tap a dot to see how that person voted.</span></p>
     </div>
 
     <div class="groups-row">
@@ -560,6 +610,7 @@ footer{background:var(--indigo);color:#fff;padding:48px 0 56px}
       <div class="arows">
         <div class="arow"><h3>Reading the percentages</h3><p>Each figure is the share of a group who agreed, out of those in the group who voted on that statement. Later statements had fewer voters, so where fewer than 20 people in a group voted, we show how many. A statement counts as shared by both groups only if at least 7 in 10 people in each group agreed. We check this before rounding, so one shown at 70% can still fall just short.</p></div>
         <div class="arow"><h3>Reading the map</h3><p>We rebuilt the map from the published votes using the same method as Polis, so people sit close to where the Polis report places them, but not in exactly the same spots. Left to right follows the biggest difference in how people voted. Where many people sit close together, their dots pile up, so a dot can sit a little to one side of its exact place.</p><p>Each person’s card shows up to two of their votes as examples, one for each group they sided with. Each is a statement most of that group agreed with (or rejected), and the person voted the same way. We prefer statements the person agreed with, and give less weight to statements few people voted on.</p></div>
+        <div class="arow"><h3>Where would you sit?</h3><p>The tool uses ten statements from the conversation: seven starter statements and three written by people in Kooyong. It works out where you’d sit from how the people who took part answered the same statements, and where they sit on the map. We tested it on them, placing each person using only everyone else’s answers. It put 91% of those who agreed or disagreed with at least six of the ten in their own group. Near the border between the two groups, it names both.</p></div>
         <div class="arow"><h3>Inside the groups</h3><p data-k="n-inside">We also looked for a clear split inside each group. In Group 1, the 22 people nearest Group 2 part ways with the rest on five statements. That is more than chance produces: we put the group in 1,000 random orders, and the same search never found more than three. But on none of the five did most of the rest disagree; many passed. So we don’t show them as a separate group. In Group 2, the clearest split rests on only one statement.</p></div>
         <div class="arow"><h3>Unlikely allies</h3><p data-k="n-allies">We also looked for unlikely allies, people in both groups who back the same statements, and found none that held up.</p></div>
         <div class="arow"><h3>The group cards</h3><p>Each card shows three statements most of the group agreed with and far fewer of the other group did. RadicalxChange chose which three to show. We chose statements about what each group wants, including what it values. We left off statements that mainly pass judgment on other people, though they still count in every figure.</p></div>
@@ -696,6 +747,8 @@ function layout() {
   ring.setAttribute('stroke-width', (2 * k).toFixed(1));
   if (settled) { dots.forEach((d, i) => { d.style.transition = 'none'; d.style.transform = `translate(${people[i].x}px, ${people[i].y}px)`; }); svg.getBoundingClientRect(); dots.forEach(d => d.style.transition = ''); }
   hidePerson && hidePerson();
+  window.__mapLayout = { lo, hi, axY, k, r, fs: sw.fs };                // for blocks that draw on the map (Where would you sit?)
+  (window.__mapHooks || []).forEach(f => f(window.__mapLayout));
 }
 function placeAll(final) {
   dots.forEach((d, i) => {
@@ -781,12 +834,6 @@ function nearest(evt) {
 svg.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const i = nearest(e); if (i < 0) hidePerson(); else showPerson(i); });
 svg.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') hidePerson(); });
 svg.addEventListener('click', e => { const i = nearest(e); if (i >= 0) showPerson(i); });
-const candidates = people.filter(p => p.n >= 3).map(p => p.i);
-document.getElementById('someone').addEventListener('click', () => {
-  let i; do { i = candidates[Math.floor(Math.random() * candidates.length)]; } while (i === current && candidates.length > 1);
-  placeAll(true); dots.forEach((d, j) => { d.style.opacity = 1; d.style.fill = finalFill(people[j]); });
-  showPerson(i);
-});
 
 /* ================= where they agree, and the priority vote (every figure comes from the frozen export and the
    priority-vote count, through the content-data block that inject_kooyong.py fills) ================= */
@@ -863,6 +910,137 @@ QV.forEach((q, i) => {
     li.querySelector('.t').textContent = q.t; rest.appendChild(li);
   }
 });
+</script>
+<script type="application/json" id="wwys-data">{"statements":[{"id":107,"text":"Migration policy should be planned properly, be bi-partisan and not a political football. I.e. a 10+ year plan.","shared":true},{"id":8,"text":"Migration keeps my workplace and my community going. Cutting it back would cost us more than it would save.","shared":false},{"id":3,"text":"For me, trust comes down to the numbers: too many people have arrived too quickly for our communities to keep up.","shared":false},{"id":59,"text":"Immigration should not be blamed for the housing shortage.","shared":false},{"id":106,"text":"High migration negatively effects people already here - pressure on housing, congestion.","shared":false},{"id":34,"text":"As a lucky country, we have a duty to keep helping people who aren't so lucky, even when it costs us.","shared":false},{"id":21,"text":"When places are limited, people who can work and contribute economically should take priority over family reunion.","shared":false},{"id":18,"text":"No one should have to choose between staying in a bad job and losing their visa. Workers need to be able to walk away.","shared":false},{"id":28,"text":"People who choose to come here should be expected to cover more of the cost of settling in, including learning English.","shared":false},{"id":12,"text":"For seasonal work like seeding and harvest, short-term visas work well: people come, do the hard work, get paid and move on.","shared":true}],"intercept":0.51203,"weights":[-0.01055,-0.02809,0.02962,-0.09474,0.03809,-0.07167,0.0455,-0.04142,0.03722,0.01517],"means":[0.80822,0.47312,-0.08421,0.62353,-0.28986,0.47826,-0.02105,0.57778,-0.08989,0.70238],"boundaries":[0.4279],"margin":0.06,"band":0.1037,"min_answers":6,"groups":[{"name":"Migration works","desc":"Migration keeps us going; tackle problems without blaming it."},{"name":"Fewer, but flexible","desc":"Too many, too quickly; put people who can work first."}],"common":{"id":107,"text":"Like more than 4 in 5 people in both groups, you want a bipartisan migration plan, 10 or more years ahead."}}</script>
+<script>
+/* ================= Where would you sit? (reads #wwys-data; no requests, no cookies, no storage) ================= */
+(function () {
+  const src = document.getElementById('wwys-data'), open = document.getElementById('wwys-open'), strip = document.getElementById('wwys-strip');
+  if (!src || !open || !strip) return;
+  const D = JSON.parse(src.textContent), N = D.statements.length;
+  const ask = document.getElementById('wwys-ask'), done = document.getElementById('wwys-done'), stmt = document.getElementById('wwys-stmt');
+  const count = document.getElementById('wwys-count'), text = document.getElementById('wwys-text'), back = document.getElementById('wwys-back');
+  const dotline = document.getElementById('wwys-dotline'), progress = document.getElementById('wwys-progress');
+  const ans = [...strip.querySelectorAll('.wwys-ans')], card = document.getElementById('map-card');
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const WORD = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+  const answers = new Array(N).fill(null);           // 1 agree, -1 disagree, 0 pass, null not answered yet
+  let at = 0, finished = false, placed = null;
+  const sides = () => answers.filter(v => v === 1 || v === -1).length;
+  // the placement: a straight-line fit to how the people who took part answered; statements not answered yet take the average
+  const place = () => Math.min(1, Math.max(0, answers.reduce((x, v, i) => x + D.weights[i] * (v === null ? D.means[i] : v), D.intercept)));
+  const name = g => `Group ${g + 1}: ${D.groups[g].name}`;
+  function verdict(x) {
+    // the group whose stretch x falls in; near a boundary, the two groups either side of the nearest one
+    const B = D.boundaries; let g = 0, n = 0;
+    while (g < B.length && x >= B[g]) g++;
+    B.forEach((b, i) => { if (Math.abs(x - b) < Math.abs(x - B[n])) n = i; });
+    return { g, between: Math.abs(x - B[n]) < D.margin ? [n, n + 1] : null };
+  }
+  const where = v => v.between ? `near the border between Groups ${v.between[0] + 1} and ${v.between[1] + 1}` : `in Group ${v.g + 1}’s stretch`;
+  // the dot: once six answers agree or disagree, and after every answer from then on
+  function update() {
+    const n = sides();
+    placed = n >= D.min_answers ? place() : null;
+    draw();
+    dotline.textContent = placed === null
+      ? `Your dot appears on the map after ${WORD[D.min_answers]} agree or disagree answers` + (n ? ` (${n} so far).` : '.')
+      : `Your dot is on the map below, ${where(verdict(placed))}.`;
+  }
+  // the statement area keeps the height of the longest statement, so the map doesn't jump between questions
+  function steady() {
+    if (ask.hidden || strip.hidden) return;
+    stmt.style.minHeight = ''; const keep = text.textContent; let hi = 0;
+    D.statements.forEach(st => { text.textContent = st.text; hi = Math.max(hi, stmt.offsetHeight); });
+    text.textContent = keep; stmt.style.minHeight = hi + 'px';
+  }
+  function show(i, focus) {
+    at = i; finished = false; ask.hidden = false; done.hidden = true;
+    count.textContent = `${i + 1} of ${N}`; text.textContent = D.statements[i].text;
+    ans.forEach(b => b.setAttribute('aria-pressed', String(answers[i] !== null && +b.dataset.v === answers[i])));
+    back.disabled = i === 0;
+    progress.textContent = `${i + 1} of ${N}`;
+    if (!stmt.style.minHeight) steady();
+    if (focus) stmt.focus();
+  }
+  function finish() {
+    finished = true; ask.hidden = true; done.hidden = false;
+    const n = sides(); let h;
+    if (n < D.min_answers) {
+      h = `<p class="wwys-you">You agreed or disagreed with ${WORD[n]} of the ${WORD[N]}. Agree or disagree with at least ${WORD[D.min_answers]} to see where you’d sit.</p>`
+        + `<div class="wwys-acts"><button class="btn line" type="button" data-act="back">Back</button><button class="btn line" type="button" data-act="again">Start again</button></div>`;
+    } else {
+      const v = verdict(placed);
+      h = `<p class="wwys-you"><i class="you-dot" aria-hidden="true"></i><span>` + (v.between
+        ? `You’re between <b>${name(v.between[0])}</b> and <b>${name(v.between[1])}</b>.`
+        : `You’d be closest to <b>${name(v.g)}</b>.`) + `</span></p>`;
+      // the page's main finding, named, and only for a reader who agreed with it (the circle at the top makes the same claim)
+      const ci = D.common ? D.statements.findIndex(st => st.id === D.common.id) : -1;
+      if (ci >= 0 && answers[ci] === 1) h += `<p>${D.common.text}</p>`;
+      h += `<p class="wwys-sr">Your dot is on the map below, ${where(v)}.</p>`;
+      h += `<div class="wwys-acts"><button class="btn line" type="button" data-act="again">Start again</button><p class="wwys-privacy">Your answers stay in your browser. Nothing is sent or saved.</p></div>`;
+    }
+    done.innerHTML = h; done.focus();
+  }
+  ans.forEach(b => b.addEventListener('click', () => {
+    answers[at] = +b.dataset.v; update();
+    if (at < N - 1) show(at + 1, true); else finish();
+  }));
+  back.addEventListener('click', () => { if (at > 0) show(at - 1, true); });
+  done.addEventListener('click', e => {
+    const b = e.target.closest('[data-act]'); if (!b) return;
+    if (b.dataset.act === 'back') show(N - 1, true);
+    else { answers.fill(null); update(); show(0, true); }
+  });
+  // keep the strip and the map on screen together when it opens
+  function inView() {
+    const r = card.getBoundingClientRect(), s = strip.getBoundingClientRect(), H = innerHeight;
+    if (r.top >= 0 && r.bottom <= H) return;
+    const y = r.height <= H ? r.bottom - H : s.top - 12;       // the whole card if it fits, otherwise from the strip down
+    window.scrollBy({ top: y, behavior: still ? 'auto' : 'smooth' });
+  }
+  open.addEventListener('click', () => {
+    const on = open.getAttribute('aria-expanded') !== 'true';
+    open.setAttribute('aria-expanded', String(on)); strip.hidden = !on;
+    if (on) {
+      update();
+      if (finished) { ask.hidden = true; done.hidden = false; } else { show(at, false); steady(); }
+      inView();
+      (finished ? done : stmt).focus({ preventScroll: true });
+    } else draw();
+  });
+  window.addEventListener('resize', () => { clearTimeout(steady.t); steady.t = setTimeout(steady, 150); });
+  // the reader's dot: on the map's line, with a soft band for the uncertainty; drawn only while the strip is open,
+  // and redrawn whenever the map is laid out
+  function draw(L) {
+    L = L || window.__mapLayout;
+    const svg = document.getElementById('map'); if (!L || !svg) return;
+    svg.querySelectorAll('.wwys-pin, .wwys-band').forEach(e => e.remove());
+    if (placed === null || strip.hidden) return;
+    const NS = 'http://www.w3.org/2000/svg';
+    const mk = (n, at, p) => { const e = document.createElementNS(NS, n); for (const k in at) e.setAttribute(k, at[k]); p.appendChild(e); return e; };
+    const g = mk('g', { class: 'wwys-pin', 'aria-hidden': 'true' }, svg); g.style.pointerEvents = 'none';
+    const X = v => L.lo + Math.min(1, Math.max(0, v)) * (L.hi - L.lo), cx = X(placed), k = L.k, h = 14 * k;
+    const b0 = X(placed - D.band), b1 = X(placed + D.band);
+    // the band goes behind the axis and the dots, so the dots keep their group colours
+    const band = mk('rect', { class: 'wwys-band', 'aria-hidden': 'true', x: b0.toFixed(1), y: (L.axY - h).toFixed(1), width: (b1 - b0).toFixed(1), height: (2 * h).toFixed(1), rx: h.toFixed(1) }, g);
+    const axisG = (svg.querySelector('line.axis') || {}).parentNode;
+    if (axisG && axisG.parentNode === svg) svg.insertBefore(band, axisG);
+    const r = Math.max(8 * k, 2 * L.r);
+    mk('circle', { class: 'wwys-dot', cx: cx.toFixed(1), cy: L.axY.toFixed(1), r: r.toFixed(1), 'stroke-width': (2.5 * k).toFixed(1) }, g);
+    const t = mk('text', { class: 'wwys-lab', x: cx.toFixed(1), y: (L.axY + r + L.fs * 1.05).toFixed(1), 'text-anchor': 'middle' }, g);
+    t.style.fontSize = L.fs + 'px'; t.style.strokeWidth = (5 * k).toFixed(1) + 'px'; t.textContent = 'You';
+    // keep "You" clear of the axis labels at either end: if they would touch, put it above the dot instead (its halo keeps it readable over the dots)
+    const tb = t.getBBox();
+    for (const lab of svg.querySelectorAll('.axis-label')) {
+      const lb = lab.getBBox();
+      if (tb.x < lb.x + lb.width && lb.x < tb.x + tb.width && tb.y < lb.y + lb.height && lb.y < tb.y + tb.height) {
+        t.setAttribute('y', (L.axY - r - L.fs * .45).toFixed(1)); break;
+      }
+    }
+  }
+  (window.__mapHooks = window.__mapHooks || []).push(draw);
+})();
 </script>
 <div class="rxc-shell bottom" role="contentinfo">
   <div class="wrap">
