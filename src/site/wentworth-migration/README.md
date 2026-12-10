@@ -195,6 +195,103 @@ labels' lines are set in one place in the generator. The scripts and the
 frozen export live outside the repository. Every figure, quote and hover-card
 value is checked against the export before each push.
 
+## Where would you sit? (December 2026)
+
+A "Where would you sit?" button in the map card's top row lets a reader
+answer twelve statements from the conversation and see where they would sit on
+the map. It works as on the Curtin page. It all runs in the reader's browser:
+the block makes no network requests and stores nothing (no cookies, local
+storage or analytics events), and the result says so.
+
+- **How it works.** The button, solid, replaces the "Show me someone" button
+  that sat under the map, which is gone with its code; the touch hint now
+  reads "Tap a dot to see how that person voted." (hovering or tapping a dot
+  still shows that person's card). The button opens a strip between the button
+  row and the map that asks the statements one at a time: a count ("3 of 12"),
+  the statement in quotes, the three answers (Agree, Disagree and Pass) and
+  Back. The strip keeps the height of the longest statement and of the longest
+  line beside the buttons, so the map stays put, and on opening the page
+  scrolls only as far as it takes to show the strip and the map together (at
+  1728×966 with 20px text the card grows by 159px and fits). After six
+  agree-or-disagree answers the reader's dot appears on the map with its band,
+  and it moves with each answer after that; a line beside the buttons says
+  where it is. After the last statement the strip shows one line naming the
+  group ("You’d be closest to Group 2: Works, with firmer rules.", or "You’re
+  between …" near a border), the common-ground line, "Start again" and the
+  privacy line. A reader who reaches the end with fewer than six agrees or
+  disagrees is told so and can go back. The dot shows only while the strip is
+  open. On phones the strip sits above the map too, with the three answer
+  buttons sharing the full width. The reader's dot and band are in the hero's
+  cyan, and the strip is a pale cyan (the page's own tint is close to white).
+- **Statements.** Twelve, in this order: 57, 8, 25, 157, 88, 34, 30, 10, 24,
+  22, 15, 12. Nine are starter statements, which every migration conversation
+  shares; 57, 157 and 88 were written by people in Wentworth. 57 is the
+  circle's statement; 157 and 88 sit on opposite sides of the main divide.
+  Most of every group agreed with 57 and 12 (70% or more in each, with 10 or
+  more voters in each), so they come first and last. The texts are word for
+  word from the export, as elsewhere on the page.
+- **Common ground in the result.** If the reader agreed with statement 57,
+  the result names the page's main finding in the words of the circle at the
+  top: "Like more than 4 in 5 people in every group, you want state and
+  federal plans to line up." More than 4 in 5 agreed with it in each group:
+  58 of 62 voters in Group 1, 32 of 36 in Group 2, 19 of 19 in Group 3 and 19
+  of 21 in Group 4. A reader who disagreed with it or passed gets no line.
+  The line is built from the circle, so it follows a change there.
+- **Placement.** A straight-line fit of each person's place on the map's
+  line (`DATA.people` x) on their answers to the twelve: agree +1, pass 0,
+  disagree −1, and a statement they didn't vote on takes its average. It is
+  fitted on all 219 people in a group, lightly ridged (λ = 1, intercept not
+  penalised). A reader's position is the intercept plus each weight times
+  their answer (the average for a statement not answered yet), kept between
+  0 and 1. Everything the block needs is in
+  `<script type="application/json" id="wwys-data">`: the statements, the
+  intercept, weights and averages, the borders, the margin, the band, the
+  minimum number of answers, the group names and descriptions (the same as
+  the hero labels) and the common-ground line with its statement (`common`).
+- **Groups.** The position is read against the borders between the groups on
+  the map: the two cuts, 0.2664 and 0.5778 (`DATA.cuts`), and 0.4328 between
+  Groups 2 and 3. Groups 2 and 3 overlap a little on the line, so that border
+  is the point that puts the fewest people on the wrong side: midway between
+  the last Group 2 dot but one and the first Group 3 dot, with one Group 2
+  person further right, among Group 3's dots. Within 0.05 of a border the
+  result names both groups.
+- **Minimum.** Six agree-or-disagree answers; passes don't count towards it.
+- **Accuracy.** Tested by leaving each person out in turn, refitting on
+  everyone else and placing them from their own answers. Of the 126 people
+  who agreed or disagreed with at least six of the twelve, 110 (87%) landed
+  in their own group: 56 of 61 in Group 1, 23 of 29 in Group 2, 13 of 17 in
+  Group 3 and 18 of 19 in Group 4. 53 of the 126 were within 0.05 of a
+  border, and for all 53 their own group was one of the two named; of the
+  other 73, 67 got their own group. The notes quote the 87%.
+- **Why twelve.** With four groups on one line, Groups 2 and 3 have narrow
+  stretches, and none of the sets of ten tried placed 75% or more of every
+  group. The twelve were picked by trying many sets in this test, so the
+  figures may flatter the tool a little. Nine of the twelve pull toward the
+  "Migration works" end when agreed with, so a reader who agrees with
+  everything lands in Group 1; sets with more statements pulling the other
+  way placed people less well.
+- **The band.** The shaded band around the reader's dot is ±0.090 on the
+  line, the 80th percentile of the leave-one-out error.
+- **Drawing.** Each time the map script lays out the map, it calls every
+  function in `window.__mapHooks` with the layout (`window.__mapLayout`: the
+  line's ends and vertical position, the scale, the dot radius and the font
+  size), so the reader's dot follows resizes. The band sits behind the axis
+  and the dots, so they keep their colours. "You" goes under the dot unless
+  it would touch an axis label, and then above it, with a halo in the card
+  colour.
+- **Keyboard and screen readers.** The opening button is a native button with
+  `aria-expanded`. Each answer moves focus to the next statement, which
+  screen readers read; the answers are native buttons (`aria-pressed` shows
+  an earlier answer after Back), labelled by the statement. Progress ("3 of
+  12") and the dot's place are announced with `aria-live`, and the result,
+  which also says in words where the dot is, takes focus when it appears.
+  "Start again" clears the answers and moves focus to the first statement.
+- **Updating.** If the groups, the map, the circle or the export change,
+  refit and rerun the leave-one-out test, then update the JSON and the notes'
+  figure together. If the circle moves to another statement, the tool's first
+  statement and the common-ground line move with it, and the set needs
+  testing again.
+
 ## Layout
 
 The page width is in rem (`.wrap{max-width:77.5rem}`), as on the other
