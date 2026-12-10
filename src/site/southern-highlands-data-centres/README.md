@@ -235,7 +235,8 @@ completed" on `/projects`:
   happens next" puts the asks beside the text, centred against it. Its text
   and the asks' opening line are 1.18rem, the section leads' size, and the
   text column is 1.5 times the asks' width, with lines capped at 40rem, so
-  the asks fill two thirds or more of the text's height at the test sizes.
+  the asks fill about two thirds to three quarters of the text's height at
+  the test sizes.
   Each stacks to one column at 900px and under. After a wording change,
   check these at 1728×966 with 20px text and at 1024px, for a column left
   half empty.
