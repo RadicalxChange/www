@@ -214,16 +214,21 @@ completed" on `/projects`:
   lede. A sweep of 216 window sizes at a 16px text size and 204 at 20px found
   nothing that fit the first screen on either version and overflows here.
   Only two-column windows 901 to 1024px wide still overflow (7 sizes at 16px
-  and 19 at 20px), each by less than on either version. The stacked layout
+  and 18 at 20px), each by less than on either version. The stacked layout
   starts at 900px whatever the text size.
 - The hero buttons have slightly less side padding than the Curtin sheet's,
   so the two sit side by side in a 1440px window at a 20px text size.
 - The hero's right column holds one label per group (its count, name and a
   one-line description, linking to its card) and the circle, which sits
-  against the labels and covers no text. On phones the circle follows the
-  labels. A caption under them gives the count: "104 people in three groups,
-  from the open conversation". The turnout line under the buttons keeps one
-  figure.
+  against the labels and covers no text. Two small headings say what each
+  part shows: "On a data centre here, they split" over the groups and
+  "Whatever their view, they agree" over the circle. Neither uses the word
+  "terms", which beside "a data centre here" could read as terms for one.
+  In two-column windows up to 68.75em wide the labels sit a little closer,
+  so the top heading adds no height there. On phones the circle and its
+  heading follow the labels. A caption under them gives the count: "104
+  people in three groups, from the open conversation". The turnout line
+  under the buttons keeps one figure.
 - Check any hero change at these sizes: 1728×966 with a 20px default text
   size, 1440×790 (at 16px and at 20px), 1536×730, 1366×650, 1024×700 and a
   375px phone. Headless Chrome takes `--blink-settings=defaultFontSize=20`,
