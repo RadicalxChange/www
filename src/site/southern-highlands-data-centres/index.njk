@@ -1042,6 +1042,23 @@ footer{background:var(--navy);color:#fff}
 @media (min-width:901px) and (max-width:68.75em) and (max-height:47.5em){ .hero .sub{font-size:1rem} }
 @media (min-width:901px) and (max-height:38em){ .hero .sub{font-size:1.02rem} }
 @media (min-width:901px) and (max-width:68.75em) and (max-height:38em){ .hero h1{font-size:min(13.7cqi,8vh,6.6rem)} .hero .sub{font-size:.94rem} }
+/* the hero's two labels: over the groups, where they split; over the circle, what they agree on whatever their
+   view. The circle keeps its place beside the groups, centred on them, with its label above it; on phones both follow
+   the groups. In narrow two-column windows the groups sit a little closer, so the top label adds no height there. */
+.pos-h{font-size:.85rem;font-weight:600;letter-spacing:.02em;line-height:1.3;margin:0 0 10px}
+.meet{position:absolute;right:-.6rem;top:50%;transform:translateY(-50%);width:9.6rem;display:flex;flex-direction:column;align-items:center}
+.meet .pos-h{margin:0 0 6px;text-align:center}
+.meet .sticker3{position:relative;right:auto;top:auto}
+@media (max-width:900px){
+  .meet{position:relative;right:auto;top:auto;transform:none;width:auto;margin:8px auto 0}
+  .meet .sticker3{margin:0 auto}
+}
+@media (min-width:901px) and (max-width:68.75em){
+  .pos-h{margin-bottom:8px}
+  .pos-list{gap:10px}
+  .plabel{padding-top:9px;padding-bottom:10px}
+  .plabel em{margin-top:3px}
+}
 </style>
 </head>
 <body>
@@ -1072,11 +1089,12 @@ footer{background:var(--navy);color:#fff}
         <p class="turnout"><span>September and October 2026 ·</span> <span><b>157 people</b> took part</span></p>
       </div>
       <div class="cards-col pos-col">
+        <p class="pos-h">On a data centre here, they split</p>
         <div class="pos-list" role="list" aria-label="Three groups in the open conversation, and what all three share">
           <div role="listitem"><a class="plabel" href="#group-nh" style="--gc:var(--g2)"><small>44 people</small><b>Not here</b><em>No data centre here, and no large one in the Sydney water basin.</em><span class="chev" aria-hidden="true">↓</span></a></div>
           <div role="listitem"><a class="plabel" href="#group-wo" style="--gc:var(--g2b)"><small>47 people</small><b>Worried, not settled</b><em>Expect harm and want a pause, but split on saying no.</em><span class="chev" aria-hidden="true">↓</span></a></div>
           <div role="listitem"><a class="plabel" href="#group-op" style="--gc:var(--g1)"><small>13 people</small><b>Open, if it’s done well</b><em>Good design and the right conditions can avoid lasting harm.</em><span class="chev" aria-hidden="true">↓</span></a></div>
-          <a class="sticker3" href="#agree" aria-label="More than 3 in 4 in all three groups want a say in whether and how data centres proceed. See what they agree on."><span class="s-in"><small>More than</small><b>3 in 4</b><span>in all three want a say<br>in whether and how<br>data centres proceed</span></span></a>
+          <div class="meet" role="listitem"><p class="pos-h">Whatever their view,<br>they agree</p><a class="sticker3" href="#agree" aria-label="More than 3 in 4 in all three groups want a say in whether and how data centres proceed. See what they agree on."><span class="s-in"><small>More than</small><b>3 in 4</b><span>in all three want a say<br>in whether and how<br>data centres proceed</span></span></a></div>
         </div>
         <p class="cards-cap">104 people in three groups, from the open conversation</p>
       </div>
