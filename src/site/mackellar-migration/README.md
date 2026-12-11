@@ -21,20 +21,22 @@ for the hero, the "they agree" halves and the closing section, its navy
 the clear-no card and the section listing where the groups agree, and its pale
 blue (`#E7F0FA`) for the tinted section. Its yellow (`#FFDD69`) appears only
 on the closing "Thank you, Mackellar" sticker, away from the groups' golds.
-The three groups use gold, a lighter gold and violet, the same values as the
-Bradfield page, whose middle group is also on the welcoming side of the main
-divide. They pass the dataviz palette checks in both modes; the one contrast
-warning in each mode is covered by labels, since every group is named wherever
-its colour appears. No red marks a group or the change most voters opposed.
-The page has light and dark modes; the hero and the closing section keep their
+The three groups use gold, a lighter violet and violet, the same values as
+the Warringah page, whose three groups have the same names. They pass the
+dataviz palette checks in both modes against this page's own backgrounds; the
+one contrast warning in each mode (the lighter violet on white, the violet on
+the dark background) is covered by labels, since every group is named wherever
+its colour appears. No red marks a group or the change most voters opposed. The
+page has light and dark modes; the hero and the closing section keep their
 light blue in both, and the hero's white group labels keep their light-mode
 text.
 
 Its link-preview image is `src/site/assets/mackellar-migration-og.png`
 (1200×630, referenced by the `og:image` and `twitter:image` tags). It was
-rendered from the page's own fonts and copy: the boxed headline, "77 people
-took part", the three groups with their sizes, and the circle's figure. If the
-headline, the turnout, the groups or the circle change, regenerate it.
+rendered from the page's own fonts and copy: the boxed headline, a line saying
+these are preliminary results from the conversation, the three groups with
+their sizes and the circle's figure. It has no turnout line. If the headline,
+the groups or the circle change, regenerate it.
 
 ## While the results are preliminary
 
@@ -42,67 +44,108 @@ headline, the turnout, the groups or the circle change, regenerate it.
   `eleventyExcludeFromCollections: true`, which keeps it out of the sitemap.
   Remove both when the results are final.
 - It is not linked from /projects, the home page or anywhere else.
-- The status line reads "Preliminary results, data to 12:35pm AEDT, 20
-  November 2026" (the Polis export of 2026-11-20T01:35:24Z). Update it with
-  each new export.
+- The status line reads "Preliminary results, data to 12:47am AEDT, 10
+  December 2026" (the Polis export of 2026-12-09T13:47:38Z). The conversation
+  is still open, so every figure can move: rerun the page on the final export
+  and update the status line, the dates and the preview image.
 - The credit line, the Acknowledgement of Country and the "What happens next"
   line (placeholders for now) wait for the office's wording.
 
 ## What is counted
 
-- **Statements:** only the 144 statements people could vote on: 36 starter
-  statements and 108 written by people taking part. The moderators held back
-  60 others; no one but their authors voted on them, and they are not counted
-  or shown.
-- **People:** the 77 people who voted on at least one of those statements,
-  casting 7,106 votes. Polis's own count is 79: it also counts two people whose
-  only votes were on their own statements, which the moderators held back. The
-  starter account never voted.
-- **Groups (20 / 31 / 19):** Polis found three groups itself, the only
-  migration conversation where it did (it found two in the other five). The
-  page shows them as Polis drew them, numbered left to right along the map:
-  Group 1 "Migration works" (Polis's group 2, 20 people), Group 2 "Works, if
-  housing keeps up" (group 1, 31) and Group 3 "Fewer, but flexible" (group 0,
-  19). "Migration works" and "Fewer, but flexible" are names used on every
-  migration results page, each meaning the same position. Group 2 fits none of
-  the four shared names (63% agree that migration keeps their community going,
-  under the three in four the first name needs, and 29% that too many have
-  arrived too quickly, where the second needs most), so it has a fifth name of
-  its own. Each group's one-line description in the
-  hero comes from its own defining statements. 7 people are not in a group:
-  they voted on one or two statements, too few for Polis to place them. One of
-  them only passed, and one person's only vote was the agreement Polis records
-  when someone adds a statement. Nobody Polis placed only passed, so the rule
-  that leaves such people out of the groups changes nothing here, and nobody in
-  a group passed on 9 in 10 or more of their votes.
+- **Statements:** only the 193 statements people could vote on: 36 starter
+  statements and 157 written by people taking part. The moderators held back
+  255 others and 135 more were still waiting for review; no one but their
+  authors voted on them, and they are not counted or shown.
+- **People:** the 544 people who voted on at least one of those statements,
+  casting 38,045 votes. Polis's own count is 572: it also counts 28 people whose
+  only votes were on their own statements, which the moderators held back or
+  hadn't yet reviewed. For three of the 544, the only vote was the agreement
+  Polis records when someone adds a statement. The starter account never voted.
+- **Groups (269 / 109 / 76):** Polis found two groups this time, 336 and
+  118 people (with 77 people on 20 November, it had found three). Inside each,
+  the stance test finds a clear split along the main divide, and the two parts
+  that meet at Polis's border can't be told apart, so the page shows three
+  groups, numbered left to right along the map (see "How the three groups were
+  found"). Group 1, "Migration works" (269), is the far end of Polis's larger
+  group (its group 1). Group 3, "Fewer, chosen more carefully" (76), is the far
+  end of its smaller group (its group 0). Group 2, "Fewer, but flexible" (109),
+  is the rest of both: 67 people from the larger group and 42 from the smaller.
+  The names come from the four-name ladder every migration results page uses,
+  where each name means the same position on the starter statements all five
+  conversations share. Group 2 fits its name cleanly; Groups 1 and 3 fit theirs
+  less than cleanly:
+  - "Migration works" asks that at least 3 in 4 agree that migration keeps
+    their workplace and community going (statement 8); 72% of Group 1 do (117
+    agree, 9 disagree and 36 pass, of 162). No other name fits better: the
+    next asks that most feel too many have come too quickly (statement 3), and
+    16% of Group 1 do.
+  - "Fewer, but flexible" asks that most feel too many have come too quickly
+    (statement 3), that at least 7 in 10 back tighter selection (statement 21
+    or 23) and that most back the care-worker visa pathway and quick
+    sponsorship for genuine shortages (statements 24 and 16). In Group 2 they
+    are 66%, 78% (statement 21), 88% and 80%. Each of its two parts fits the
+    name on its own (the 67: 56%, 73%, 90% and 79%; the 42: 76%, 84%, 87% and
+    80%). Neither part fits "Works, but slower", which asks that at least 85%
+    value what migration has brought (statement 30: 64% of the 67 and 65% of
+    the 42 do) and that under 70% back tighter selection.
+  - "Fewer, chosen more carefully" asks that the care-worker visa pathway and
+    quick sponsorship for genuine shortages (statements 24 and 16) not get most
+    of the group; 52% (27 of 52) and 59% (23 of 39) of Group 3 agree, so on
+    those two statements alone it would fit "Fewer, but flexible". Otherwise
+    they match the other seats' groups of that name: 12% agree with statement 8
+    and 37% with statement 30 (that the food, festivals and friendships
+    migration has brought make life here good), and they reject the workforce
+    case (statement 95: 30% agree and 59% disagree; 198: 26% and 67%; 54: 12%
+    and 76%). Five statements split Group 3 from the 42 in Group 2 (see "How
+    the three groups were found"), so the two aren't shown as one.
+
+  Each group's description in the hero is one plain sentence drawn from its
+  own defining statements. 90 people are not in a group: each voted on six
+  statements or fewer, too few for Polis to place them (it places people from
+  seven votes), and 10 of them only passed. Nobody Polis placed only passed, so
+  the rule that leaves such people out of the groups changes nothing here, and
+  nobody in a group passed on 9 in 10 or more of their votes.
 - **Percentages:** the share of a group who agreed, out of those in the group
   who voted on the statement (passes count as votes). Where fewer than 20 in a
-  group voted, the page shows how many; Group 3 has 19 people, so every Group 3
-  figure shows it, and Group 1 has 20, so most of its figures do too. Shown
-  percentages round halves up, and the 7-in-10 bar for shared statements is
-  applied before rounding.
+  group voted, the page shows how many: twice on this export, both on
+  statement 349 in the list of shared statements (14 people in Group 2 and 17
+  in Group 3 voted on it). Shown percentages round halves up, and the 7-in-10
+  bar for shared statements is applied before rounding.
 - **Statements all three groups agreed with:** at least 70% agreement in each
-  of the three groups, with at least 10 voters in each: 31 statements, all
-  listed in the fold under the pairs. (With two groups along the main divide it
-  would be 42.) Each of the five pairs is titled by what all three groups back,
-  and its halves are labelled "They disagree on" and "But all three back". The
-  circle's figure uses statement 159, the one with the highest lowest share
-  (14 of 14, 21 of 22 and 13 of 14 agreeing). The headline and the sentence
-  rest on it and on statements 101 and 145, also backed by at least 7 in 10 in
-  every group; written on the night, they have 11 to 14 voters in Groups 1 and 3.
+  of the three groups, with at least 10 voters in each: 22 statements, all
+  listed in the fold under the pairs. (With Polis's two groups it would be
+  31.) Each of the five pairs is titled by what all three groups back, and its
+  halves are labelled "They disagree on" and "But all three back". Every
+  statement in the pairs has at least 20 voters in each group. The headline,
+  the sentence under it and the circle rest on statement 89 (immigration
+  levels aligned with our capacity to provide housing, healthcare, transport
+  and other essential services: 118 of 152, 47 of 52 and 43 of 44 agreeing),
+  and on statements 9 and 41, also backed by at least 7 in 10 in every group
+  (72%, 89% and 94%; 73%, 95% and 98%). The circle's "More than 3 in 4" is the
+  largest simple fraction below statement 89's lowest share, 78%. The first
+  half of the sentence rests on statement 3 (too many people have arrived too
+  quickly: 16%, 66% and 93% agreeing) and on Group 1's card: three statements
+  on refugees and humanitarian migration that 73% to 85% of Group 1 back,
+  against at most 24% of any other group.
 - **Statements where the groups took opposite sides:** one group's majority
   agreed and another's majority disagreed, with at least 8 voters in each of
-  those groups: 22 statements. The hover cards count each person's votes on
+  those groups: 50 statements. The hover cards count each person's votes on
   these.
-- **Group cards:** Group 1's and Group 3's each show the three statements most
-  of the group agreed with, ranked by the gap to the nearer other group (with
-  at least 10 voters in each group). Groups 1 and 2 share a great deal, so only
-  the first statement on Group 1's card puts it 30 or more points ahead of both
-  others; the page's note says the other groups "lagged furthest behind"
-  rather than "far fewer". Group 2's card shows two statements where it sides
-  with Group 1, two where it sides with Group 3, and one it backed more than
-  both (on 20+ voters in Group 2). RadicalxChange chose the statements, and the
-  page's notes say so.
+- **Group cards:** Group 1's and Group 3's cards each show three statements
+  most of the group agreed with, where every other group's share was at least
+  30 points lower (with at least 10 voters in each group). No statement sets
+  Group 2 that far apart, so its card shows two statements where it sides with
+  Group 1 (most of Group 2 and of Group 1 agree, and under half of Group 3;
+  ranked by Group 2's gap to Group 3), two where it sides with Group 3 (the
+  same the other way round) and one it backed more than both (ranked by its
+  lead over the higher of the other two). Every statement on Group 2's card
+  has at least 20 voters in each group, and the notes say so; without that
+  floor, its rule would pick statements with as few as 13 voters in a group.
+  No statement is on two cards. Side by side, the two columns share their rows
+  (CSS subgrid), so the boxes line up even when only one column's heading
+  wraps. The cards leave off statements that mainly pass judgment on other
+  people. RadicalxChange chose the statements, and the page's notes say so.
 - **Priority vote:** 48 ballots using 4,407 credits; none used fewer than 10
   credits, so none is set aside. Names are matched ignoring capitals and
   spacing, and where someone voted more than once their last ballot counts:
@@ -116,80 +159,115 @@ headline, the turnout, the groups or the circle change, regenerate it.
   meaning but not identical in wording. A card says "The groups split on this
   one" only when two groups are 30+ points apart, on opposite sides of 50%
   agreeing, with 10+ voters in each; where the lower group had at least as
-  many agreeing as disagreeing, it says that group was divided. Here the
-  university and English-class cards say the groups split. Faster removals
-  has no close match in this conversation, but it is seventh, so its card
-  isn't shown.
+  many agreeing as disagreeing, it says that group was divided, and where any
+  group has under 10 voters it makes neither claim. Here only the
+  English-class card says the groups split (statement 27: 66%, 17% and 8%
+  agreeing). The line above the cards counts the top six whose matching
+  statement most of every group agreed with: five. Faster removals has no
+  close match in this conversation, but it is seventh, so its card isn't
+  shown.
 
 ## The map
 
 The map is one row along the main divide: the first principal component of
 the vote matrix, computed the way Polis does (centred on each statement's
 mean, missing votes left at the mean, and each person's projection scaled up
-by how few statements they voted on). It explains 13% of the variation in the
-votes, against 9% for the next dimension; the gap is smaller than in the other
-seats. Recomputed three-way groups agree with Polis's for all 70 people.
+by how few statements they voted on). It explains 17% of the variation in the
+votes, against 6% for the next dimension. Recomputed from the votes, the
+agreement in each of Polis's two groups matches Polis's own figures for every
+statement.
 
-Polis places people using more than this one line, and here the groups overlap
-on it: Groups 1 and 2 a lot, Groups 2 and 3 a little. What separates Groups 1
-and 2 is mainly a second question, whether to set migration numbers by
-housing and services, so their dots mix in the middle of the map, and the
-notes say why. There is no boundary line between any two groups.
+Each group has its own stretch of this line: the borders between the page's
+groups are two cuts along it (see "How the three groups were found"). Polis
+places people using more than this one line, so its own two groups overlap on
+it, and its border runs through Group 2: 30 of the 67 people Polis put in its
+larger group sit within the stretch of the 42 it put in its smaller group, and
+all 42 sit within the 67's stretch. The notes say so in plain words.
 
 The dots are drawn as rounded heaps: each dot drops near its true place on the
 line and settles in the lowest free spot within a few dot widths, paying for
 every step it moves sideways, so crowded stretches pile up like sand rather
-than standing in columns. With 70 people in the groups, the fewest of any
-seat, the dots are larger than on the other pages (9px, or 4.6px in the phone
-layout), so the heaps still show.
+than standing in columns. Nothing stops a dot at the two borders, so the
+heaps run on smoothly from one group to the next, and a dot near a border can
+settle just past it; its colour still shows its group. The dots have a
+5.2px radius (2.9px in the phone layout), as on the other pages with a few
+hundred people.
 
 ## How the three groups were found
 
 Polis tries two, three, four and five groups (k-means clustering on its map of
 people) and keeps the number that separates people most clearly (a silhouette
-score). Recomputed here, three groups score 0.43, two 0.42, four 0.43 and five
-0.40: three only just beat two, so as more people join, Polis could settle on
-two. If the final export gives two groups, the page becomes a two-group page:
-"Migration works" and "Fewer, but flexible" along the main divide. The
-headline and the circle hold either way (statement 159 is backed by 97% and
-93% of those two groups).
+score). With 454 people placed, it keeps two.
 
-The groups differ clearly by the thresholds of the stance test used on every
-page (a statement splits two groups when at least 65% of one agree and at most
-35% of the other, with at least 10 voters in each and a two-proportion z of at
-least 3.3): Groups 1 and 2 on four statements (110, 126, 156 and 171), Groups 2
-and 3 on six (27, 34, 45, 47, 59 and 103), and Groups 1 and 3 on ten. In 1,000
-random reshuffles of each pair's members into groups of the same sizes (a
-permutation test, seeded so it can be rerun), no reshuffle found more than
-two. Four statements is what the Bradfield and Kooyong pages call too few to
-show one of Polis's groups as two; here the groups are Polis's own, and the
-page adds or merges none. The stance test inside Polis's welcoming side
-(Groups 1 and 2 together, along the main divide) finds no clear split: two
-statements, against up to three in random orders. Group 2 also agrees with
-more of the statements than either other group (a median of 74% of those its
-members vote on, against 57% in Group 1 and 63% in Group 3), and the second
-dimension tracks how often people agree.
+That shows the main divide, but not differences inside each group, so the page
+runs the stance test used on every page inside each of Polis's groups. It lines
+the group up along the main divide, tries splitting it at every 1% from 20% to
+80% of the way through (at least 15 people a side), and counts the statements
+that clearly split the two parts: at least 65% of one part agree and at most
+35% of the other, with at least 10 voters on each side and a two-proportion z
+of at least 3.3. The first cut with the most such statements is kept. Both of
+Polis's groups split:
+
+- **The larger group (336):** the 269 people at the far end (Group 1) part ways
+  with the other 67 on 12 statements (22, 23, 27, 28, 34, 45, 47,
+  103, 117, 156, 202 and 305), with at least 12 voters on each side of every
+  one. In 1,000 random orders of the group's members (a permutation test,
+  seeded so it can be rerun), the same search never found more than two such
+  statements, and in 847 of the orders it found none. Without the 17 people in
+  the group who passed on at least half their votes, 10 of the 12 still split
+  it. The two parts passed about equally often on these statements (22% and
+  24% of their votes on them). Counting only people who agreed or disagreed,
+  four of the 12 (27, 28, 45 and 103) still meet the bar; on the other eight,
+  one of the two parts is divided rather than opposed (the 67 on 22, 34, 47
+  and 202; Group 1 on 23, 117, 156 and 305).
+- **The smaller group (118):** the 76 people at the far end (Group 3) part
+  ways with the other 42 on five statements (18, 95, 107, 198 and
+  225), with at least 27 voters on each side of every one. Random orders never
+  found more than three, and in 671 of 1,000 found none. Without the four
+  people in the group who passed on at least half their votes, all five still
+  split it; counting only people who agreed or disagreed, four of the five
+  still do (all but 107).
+
+The other 67 and the other 42 meet in the middle of the map, on either side
+of Polis's border. Run between them, the same test finds no statement that
+splits them. In 1,000 random splits of the same 109 people into 67 and 42
+(seeded so they can be rerun), it found up to two such statements, and none
+in 964. Both parts fit the same ladder name, "Fewer, but flexible" (see
+"Groups" above). So the page shows them as one group, Group 2, by this rule:
+when the two parts that meet at Polis's border fit the same ladder name and
+the test finds no statement that splits them, they are shown as one group.
+Run inside Group 2 along the same line, the stance test's best split (22
+people and 87) finds one statement (13), and 326 of 1,000 random orders find
+at least as many (up to three), so Group 2 has no split that chance can't
+match.
+
+The three groups voted on a median of 67, 53 and 75 statements (true medians,
+halves rounded up); inside Group 2, the 67 voted on a median of 27 and the 42
+on 139. The page's notes give each statement's figures and say all of this in
+plain words.
 
 The test for unlikely allies, applied across the three groups (statements with
 at least 10 voters and 30% to 70% agreeing in each group; only people who
 agreed or disagreed with both statements in each pair; a Mantel-Haenszel odds
-ratio across five strata of people's overall agreement, counting every vote)
-finds no pair that passes among 55, and none that comes close (the strongest
-link has an odds ratio of 6.0 and z of 2.0, against a bar of 4 and 3.3), so
-the page has no allies section, and the notes say so in one line.
+ratio across five strata of people's overall agreement, counting every vote),
+tries 171 pairs from 19 statements and finds none that passes, and none that
+comes close: the strongest link (statements 2 and 121) has an odds ratio of
+6.0 and z of 2.9, against a bar of 4 and 3.3. So the page has no allies
+section, and the notes say so in one line.
 
 ## Hover cards
 
 Hover-card examples follow the rule used on every results page, across the
-three groups. The candidates are the 22 statements where the groups took
+three groups. The candidates are the 50 statements where the groups took
 opposite sides. For each group a person voted like, the card can show one
 statement the person voted on the same way as that group, preferring, in
 order: a statement the person agreed with over one they disagreed with; the
 one that group most widely shared (the share of the group on its side, as a
 95% Wilson lower bound, so small samples count for less); the one more of that
 group voted on; then the lower statement number. A statement picked for two
-groups is shown once. Nothing is chosen or removed by hand. The page's notes
-say this in plain words.
+groups is shown once, under both groups ("Like most of Groups 2 and 3").
+Nothing is chosen or removed by hand. The page's notes say this in plain
+words.
 
 `DATA` (the map rows and hover texts, in the `page-data` script tag), the
 content below the map (the pairs, the shared list and the priority vote, in
@@ -208,12 +286,14 @@ migration results pages.
 - The hero carries the headline, the intro shared by every migration
   results page (in its own paragraph, styled like the sentence after it), one
   sentence on the divide and the shared ground, the two buttons and the
-  turnout ("… 77 people have taken part · 70 in a group"). On the right sits
-  one label per group: its size in people, its name and one plain line from
-  its own defining statements, each linking to its group card (`#group-1` to
-  `#group-3`). The circle with the headline figure, its ring in bands of the
-  groups' colours, sits against the labels and links to where the groups agree
-  (`#agree`). It never covers text.
+  turnout ("Since 30 October 2026 · 544 people have taken part · 454 in the
+  three groups"). On the right sits one label per group: its size in people,
+  its name and one plain sentence from its own defining statements, each
+  linking to its group card (`#group-1` to `#group-3`). The circle with the
+  headline figure, its ring in bands of the groups' colours, sits against the
+  labels and links to where the groups agree (`#agree`). It never covers text.
+  There is no line about the priority vote, because the sentence already says
+  what most people want.
 - The groups section opens with the map, then the three group cards, then the
   caveat. The page then runs: where the groups agree, the six changes people
   want most, how this worked (with the notes) and what happens next.
@@ -221,17 +301,24 @@ migration results pages.
   (pasted at the end of the page's CSS): text sizes and spacing follow the
   window height, the hero fills the first screen with its content centred,
   the buttons stay on one row on wide layouts and stack at full width on
-  phones. The page sets only its headline fit, `--h1-fit:10.6cqi`, at which
-  the boxed line fills 94% of the text column.
-- The headline is two set lines ("Mackellar wants" / "an end to visa limbo"),
-  the second boxed in navy, and never wraps.
-- The buttons, the labels and the circle are on the first screen at 1728×966,
-  1440×790, 1280×720, 1180×820 and 1024×700 with 20px text, and at 1728×966,
-  1536×730, 1440×790, 1366×650, 1280×720 and 1024×700 at the standard text
-  size, with the buttons on one row; so is the turnout line, except at
-  1024×700 with 20px text, where it falls just below (as on the other pages).
-  In narrow, short windows with 20px text (960×700 and 901×650) the buttons
-  can fall just below it too.
+  phones. The page sets its headline fit, `--h1-fit:8.8cqi`, at which the
+  longest line fills 95% of the text column (less where a short window caps
+  the headline's size), and one rule of its own:
+  its label descriptions are full sentences, so on desktop windows under 34em
+  high the labels tighten one step more.
+- The headline is three set lines ("Mackellar wants" / "migration to keep
+  pace" / "with homes and services"), the middle one boxed in navy, and never
+  wraps.
+- Allowing 56px for the browser's bars, the buttons (on one row), the
+  turnout line, the labels and the circle are on the first screen at
+  1728×966, 1440×790, 1280×720, 1180×820 and 1024×700 with 20px text, and at
+  1728×966, 1536×730, 1440×790, 1366×650, 1280×720 and 1024×700 at the
+  standard text size. With 20px text the buttons end at 739 of 910
+  (1728×966), 568 of 664 (1280×720), 612 of 764 (1180×820) and 585 of 644
+  (1024×700). With taller browser bars (143px), the buttons end below the
+  first screen at 1024×700 (570 of 557), 960×700 (559 of 557) and 901×650
+  (617 of 507) with 20px text, as they did before this refresh, and the last
+  label ends below it at the same three sizes.
 - The map's height follows the highest pile.
 - A notes row's paragraphs all sit in its right-hand column.
 
