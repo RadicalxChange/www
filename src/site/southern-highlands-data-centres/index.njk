@@ -1059,6 +1059,19 @@ footer{background:var(--navy);color:#fff}
   .plabel{padding-top:9px;padding-bottom:10px}
   .plabel em{margin-top:3px}
 }
+/* the community forum: how residents shaped the draft model. Its four questions sit two by two, split by thin rules;
+   the three updates are a plain numbered list. It shares What happens next's band, with a thin rule between them. */
+.mdl-asks{list-style:none;margin:0 0 40px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.mdl-asks li{border-top:1px solid var(--line);padding:16px 0 18px;font-size:1.1rem;line-height:1.5;text-wrap:pretty}
+.mdl-in{font-size:1.1rem;line-height:1.5;margin:0 0 10px}
+.mdl-ups{margin:0 0 32px;padding:0 0 0 1.3em;max-width:52rem;font-size:1.1rem;line-height:1.5}
+.mdl-ups li{padding-left:.3em;text-wrap:pretty}
+.mdl-ups li + li{margin-top:12px}
+.mdl-ups li::marker{color:var(--quiet);font-weight:600}
+.mdl-end{font-size:1.1rem;line-height:1.5;max-width:52rem;margin:0}
+.mdl-end a{text-decoration:underline;text-underline-offset:3px}
+#model + .next{border-top:1px solid var(--line)}
+@media (max-width:900px){.mdl-asks{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1109,7 +1122,7 @@ footer{background:var(--navy);color:#fff}
       <figure><img src="/assets/southern-highlands/forum-hall.jpg" width="1600" height="1066" alt="A full community hall in Mittagong, with residents facing a speaker at a lectern."><figcaption>The report-back forum in Mittagong, 25 October 2026.</figcaption></figure>
     </div>
     <div class="threads">
-      <div class="threads-head"><h2 class="threads-h">The same terms, wherever residents were asked</h2><div class="threads-leads"><p class="threads-lead">Residents split three ways on whether a data centre belongs here. But all three groups back the same terms for future development. Those terms came up in the small groups, the priority vote and the open conversation. Residents turned them into seven principles. Meeting them would not mean a&nbsp;yes.</p></div></div>
+      <div class="threads-head"><h2 class="threads-h">The same terms, wherever residents were asked</h2><div class="threads-leads"><p class="threads-lead">Residents split three ways on whether a data centre belongs here. But all three groups back the same terms for future development. Those terms came up in the small groups, the priority vote and the open conversation. The project team drafted seven principles from them. Meeting them would not mean a&nbsp;yes.</p></div></div>
       <div class="threads-grid">
         <article class="tcard"><h3>A real say</h3><div class="tc-prin"><p><b>Community leadership.</b> Support community decision-making about priorities and use of funds.</p><p><b>Transparent and accountable.</b> Share the full picture from the start, including what kind of computing is planned, with ongoing independent checks backed by enforceable rules.</p></div>
           <dl class="tc-ev"><div><dt><a href="#voices">Small groups</a></dt><dd>Clear information and a real voice: 7 of 10 groups.</dd></div><div><dt><a href="#priorities">Priority vote</a></dt><dd>Independent checks on pollution and noise came fourth.</dd></div><div><dt><a href="#groups">Open conversation</a></dt><dd>More than 3 in 4 in every group want a say in whether and how data centres proceed.</dd></div></dl></article>
@@ -1176,7 +1189,7 @@ footer{background:var(--navy);color:#fff}
         <div class="cost"><div class="sq s4"><i></i><i></i><i></i><i></i></div><p><b>2 votes</b><br>4 credits</p></div>
         <div class="cost"><div class="sq s9"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p><b>3 votes</b><br>9 credits</p></div>
       </div>
-      <p class="cap">Most people who took part are sceptical of a data centre here. The vote did not ask whether one should go ahead. It asked which conditions any future development should have to meet, so residents’ priorities are known before a proposal arrives. The project team drafted 13 possible conditions to reflect the range of views, drawing on research from around the world and local interviews. In the first online sessions, 37 of the 48 delegates each had 99 credits to spend for or against them. Each extra vote on the same condition cost more than the last, so people spent their credits on what mattered most to them.</p>
+      <p class="cap">Most people who took part are sceptical of a data centre here. The vote asked which conditions any future development should have to meet, so residents’ priorities are known before a proposal arrives. The project team drafted 13 possible conditions to reflect the range of views. They were based on needs and priorities the community had already shared at the Highlands Homegrown Economy opportunity mapping workshop in 2025, and drew on research from around the world and local interviews. In the first online sessions, 37 of the 48 delegates each had 99 credits to spend for or against them. Each extra vote on the same condition cost more than the last, so people spent their credits on what mattered most to them.</p>
     </div>
     <p class="finding" id="ranking">Clean power came first. Water recycling, an ongoing share and independent checks followed.</p>
     <p class="qv-cap">Bars show net votes: votes for minus votes against. Most voters backed each condition.</p>
@@ -1293,6 +1306,34 @@ footer{background:var(--navy);color:#fff}
   </div>
 </section>
 
+
+<section class="block tint" id="model" aria-labelledby="model-h">
+  <div class="wrap">
+    <div class="lead-row">
+      <p class="eyebrow">The community forum</p>
+      <div class="head">
+        <h2 id="model-h">How the community shaped the&nbsp;model</h2>
+      </div>
+      <div class="deal-lead">
+        <p>Drawing on the preliminary deliberation results, the project team drafted seven principles and an approach to help the community organise and respond to future development proposals: the Why, How, What and Who of the draft model.</p>
+        <p>At the forum on 25 October, residents gathered with their neighbours around posters of the draft model and gave feedback:</p>
+      </div>
+    </div>
+    <ul class="mdl-asks" aria-label="The four questions on the forum’s posters">
+      <li><b>On the Why:</b> do these principles feel right to you? If not, what’s one thing you’d change?</li>
+      <li><b>On the How:</b> who in the Highlands is already good at this kind of work and how could they work together? Think about groups, organisations, councils, committees or people.</li>
+      <li><b>On the What:</b> what could we start putting time, money or energy into now to help create the Highlands you want to see in 2035?</li>
+      <li><b>On the Who:</b> who needs to be heard, and who often gets missed?</li>
+    </ul>
+    <p class="mdl-in">That feedback led to a few notable updates:</p>
+    <ol class="mdl-ups">
+      <li><b>A broader scope.</b> The model was found to have value for any major infrastructure development, not just data centres. The community’s work is useful whether or not a data centre is ever built here, and gives the Highlands a foundation for responding to future proposals.</li>
+      <li><b>The Why as a stage-gate.</b> The principles must be met to the community’s satisfaction before it will move on to the practical stages of How, What and Who.</li>
+      <li><b>Supporting a moratorium</b> until processes for genuine community voice and community benefit are established. Social licence requires independent processes, which enhance trust and enable ongoing transparency and community stewardship.</li>
+    </ol>
+    <p class="mdl-end">Thank you to everyone who gave their time to this and the other stages of the process. <a href="https://highlandshomegrown.com/regen-data-centre">Read more about the draft model on the Highlands Homegrown Economy&nbsp;website</a>.</p>
+  </div>
+</section>
 
 <section class="next" id="next" aria-labelledby="next-h">
   <div class="wrap">
