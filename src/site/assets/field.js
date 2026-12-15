@@ -28,9 +28,35 @@
       })(t0);
     }
   }
-  // Project fields: static, seeded by slug, so each project always has the same shape.
+  // Project fields: each card draws its own project's opinion groups. data-groups gives each group's size in people,
+  // one dot per person, coloured blue, pink and teal in that order. Density's page draws its supporters blue and its
+  // sceptics red, so its card lists the supporters first. The largest group spreads about as far as the old
+  // two-cluster field did, and the others by the square root of their share of it, so every card fills its box and a
+  // dense project looks dense. Two groups sit side by side and three in a triangle, close enough to touch; a dot within
+  // another group's reach turns yellow, the shared ground. The groups and their sizes are real; the positions are
+  // drawn, not measured. Seeded by slug, so each project always has the same shape. A card without data-groups keeps
+  // the two-cluster field. A dot that would fall off the edge is drawn again.
+  const GROUP_COLOURS=[A,B,'#00A0B0'];
+  function renderGroups(svg,seed,sizes){
+    const r=rng(seed),k=sizes.length,top=Math.max(...sizes),sig=sizes.map(n=>Math.max(9,21*Math.sqrt(n/top)));
+    const cs=k===2?[{x:80-0.575*(sig[0]+sig[1]),y:80},{x:80+0.575*(sig[0]+sig[1]),y:80}]
+      :[-150,-30,90].map(a=>{const rho=1.15*2*(sig[0]+sig[1]+sig[2])/3/Math.sqrt(3);return{x:80+rho*Math.cos(a*Math.PI/180),y:80+rho*Math.sin(a*Math.PI/180)};});
+    const pts=[];
+    sizes.forEach((n,g)=>{for(let i=0;i<n;i++){
+      let x,y,tries=0;
+      do{x=cs[g].x+gauss(r)*sig[g];y=cs[g].y+gauss(r)*sig[g];}while((x<5||x>155||y<5||y>155)&&++tries<8);
+      const shared=cs.some((c,j)=>j!==g&&Math.hypot(x-c.x,y-c.y)<1.3*sig[j]);
+      pts.push({x,y,g,shared,size:1.6+r()*1.8});
+    }});
+    pts.sort((p,q)=>p.shared-q.shared);
+    let out='';
+    for(const p of pts)out+=`<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${p.size.toFixed(2)}" fill="${p.shared?C:GROUP_COLOURS[p.g]}" opacity="${p.shared?1:0.85}"/>`;
+    const t=svg.querySelector('title');svg.innerHTML=(t?t.outerHTML:'')+out;
+  }
   document.querySelectorAll('svg[data-field]').forEach(svg=>{
-    const seed=svg.dataset.field,pts=makePoints(seed,150,22),r=rng(seed+'-layout'),off=18+r()*10;
+    const seed=svg.dataset.field,sizes=(svg.dataset.groups||'').split(',').map(Number).filter(n=>n>0);
+    if(sizes.length===2||sizes.length===3){renderGroups(svg,seed,sizes);return;}
+    const pts=makePoints(seed,150,22),r=rng(seed+'-layout'),off=18+r()*10;
     render(svg,pts,{x:80-off,y:80},{x:80+off,y:80},40);
   });
 })();
