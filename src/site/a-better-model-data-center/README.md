@@ -66,16 +66,16 @@ first button goes to the small groups, the second to "What happens next".
 
 ## Listing
 
-The page is listed. Its card leads "Recently completed" on `/projects`. It
-describes the pilot by what came of it, not by counts of votes and
-statements: the seven principles any data centre proposal would have to
-meet before residents would consider it, drawn from terms all three groups
-back, and presented to residents' local, state and federal representatives.
-Its wording follows the page's. Its drawing comes from
+The page is listed. Its card leads "Recently completed" on `/projects` and
+the recent results on the home page. It describes the pilot by what came of
+it, not by counts of votes and statements: the seven principles any data
+centre proposal would have to meet before residents would consider it, drawn
+from terms all three groups back, and presented to residents' local, state
+and federal representatives. Its wording follows the page's. Its drawing
+shows the pilot's three opinion groups, one dot per person
+(`data-groups="44,47,13"`), in the order of the page's groups;
 `data-field="southern-highlands-data-centres"`, the page's first address,
-kept so the drawing stays the same. The page is open to search engines and
-in the sitemap. The home page and `/projects` still list the pilot under "In
-the field now", with a link to the partners' project page.
+seeds it. The page is open to search engines and in the sitemap.
 
 Before it was listed, two versions were compared: version A at the page's
 first address, `/southern-highlands-data-centres/`, and version B at
