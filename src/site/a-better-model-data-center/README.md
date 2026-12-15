@@ -17,9 +17,8 @@ Fonts) as the other project microsites, and carries the site's Fathom
 analytics snippet.
 
 `index.njk` is raw HTML wrapped in `{% raw %}` so Nunjucks passes it through
-untouched; the only Eleventy features used are the front matter (`permalink`,
-and `eleventyExcludeFromCollections` while the page is unlisted) and the
-site-wide posthtml transform. It reuses the Curtin page's stylesheet,
+untouched; the only Eleventy features used are the front matter (`permalink`)
+and the site-wide posthtml transform. It reuses the Curtin page's stylesheet,
 typefaces (Messer Condensed and Suisse Intl, subset to Latin), opinion-map and
 pairs scripts, with a short block of additions, and ends with the partners'
 colours in place of the Curtin page's (see Design rules).
@@ -65,39 +64,28 @@ priority-vote condition. One participation figure ("September and October
 2026 · 157 people took part") sits in a smaller line under the buttons. The
 first button goes to the small groups, the second to "What happens next".
 
-## Unlisted
+## Listing
 
-The page is unlisted for now. While it was, two versions were compared:
-version A at the page's first address, `/southern-highlands-data-centres/`,
-and version B at `/southern-highlands-data-centres/b/`. Version B, which
-opens on the principles, was kept. Version A, which opened on the open
-conversation, was retired; the repo's history has it. The page has since
-moved to `/a-better-model-data-center/`, and `src/site/_redirects` sends
-both old addresses here in one step. The rules are forced (`301!`): the
-host keeps files from earlier builds, and an ordinary rule doesn't apply
-where a file exists, so the old addresses would still serve old copies.
+The page is listed. Its card leads "Recently completed" on `/projects`. It
+describes the pilot by what came of it, not by counts of votes and
+statements: the seven principles any data centre proposal would have to
+meet before residents would consider it, drawn from terms all three groups
+back, and presented to residents' local, state and federal representatives.
+Its wording follows the page's. Its drawing comes from
+`data-field="southern-highlands-data-centres"`, the page's first address,
+kept so the drawing stays the same. The page is open to search engines and
+in the sitemap. The home page and `/projects` still list the pilot under "In
+the field now", with a link to the partners' project page.
 
-The page carries `<meta name="robots" content="noindex">`, and
-`eleventyExcludeFromCollections: true` keeps it out of the sitemap. Nothing
-on the site links to it: the home page and `/projects` list the pilot under
-"In the field now", with a link to the partners' project page, not to these
-results.
-
-To list the page, remove the noindex line and
-`eleventyExcludeFromCollections`, and add this card at the top of "Recently
-completed" on `/projects`:
-
-```html
-      <article class="result">
-        <div>
-          <p class="num"><mark>92%</mark></p>
-          <p class="claim">agreed the community should have a meaningful say in whether and under what conditions major data centres proceed, though residents were far apart on the risks of a data centre.</p>
-          <p class="where">Southern Highlands data centres. 157 people cast 4,823 votes on Pol.is and added 146 statements, and 37 ranked 13 conditions with quadratic voting. With Highlands Homegrown Economy, Regen Labs and BWD Strategic, September to October 2026.</p>
-          <a class="more" href="/a-better-model-data-center/">Read the results</a>
-        </div>
-        <div class="visual"><svg data-field="southern-highlands-data-centres" viewBox="0 0 160 160" aria-hidden="true"></svg></div>
-      </article>
-```
+Before it was listed, two versions were compared: version A at the page's
+first address, `/southern-highlands-data-centres/`, and version B at
+`/southern-highlands-data-centres/b/`. Version B, which opens on the
+principles, was kept. Version A, which opened on the open conversation, was
+retired; the repo's history has it. The page has since moved to
+`/a-better-model-data-center/`, and `src/site/_redirects` sends both old
+addresses here in one step. The rules are forced (`301!`): the host keeps
+files from earlier builds, and an ordinary rule doesn't apply where a file
+exists, so the old addresses would still serve old copies.
 
 ## Design rules
 
@@ -636,9 +624,6 @@ completed" on `/projects`:
   both halves of the process's position, whether and on what terms, in
   residents' own vote. Its ring shows the groups' colours: Not here on top,
   Worried, not settled at the sides, Open, if it's done well underneath.
-  The Projects card (under "Unlisted" until the page is listed) gives the
-  statement's overall figure, 92% (45 of 49), and counts the priority vote as
-  the page does (37 ballots).
 - The agreement ring. The circle's three-colour ring marks ground all three
   groups share: around the hero circle, around the 22 beside the shared
   statements and, small, beside each shared statement in the tool's "Where
