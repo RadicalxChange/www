@@ -32,12 +32,14 @@ groups said, in residents' own words; the priority vote (one ranked list of
 all 13 conditions); the open conversation (the map with the three groups
 along the line and a "Where would you sit?" tool, a card for each group, then
 what all three share: the count of shared statements, two uncommon-ground
-pairs and all 22 in a fold); what happens next; and, at the bottom, the
-independence and partner credits and the notes. The principles come first,
+pairs and all 22 in a fold); how the community shaped the model at the
+forum; what happens next; and, at the bottom, the independence and partner
+credits and the notes. The principles come first,
 so a reader knows the terms from the start. The sections after them are the
 evidence: how the pilot worked, then the small groups in residents' own
 words, the vote and the open conversation. Backgrounds alternate down the
-page.
+page; the forum section and What happens next share the last band, with a
+thin rule between them.
 
 The headline is "What Southern Highlands residents said about data centres":
 it reports what residents said and leaves the framing to the lede. An
@@ -100,8 +102,7 @@ completed" on `/projects`:
   "Communities are usually asked too late" says the pilot did not ask
   residents to endorse a data centre, and that an informed no is as valid as
   a conditional yes. The principles' lead says meeting the terms would not
-  mean a yes, and the vote's caption says the vote did not ask whether a
-  data centre should go ahead. The note under the principles carries the
+  mean a yes. The note under the principles carries the
   partner's own lines: the pilot is non-statutory and meant to inform public
   discussion and policy development, and it "should not be cited by any
   proponent, consultant or party to proceedings as evidence of community
@@ -264,7 +265,9 @@ completed" on `/projects`:
 
 - Photos: `src/site/assets/southern-highlands/forum-*.jpg`, web-sized copies
   of the forum photos by John Swainston (the "JDS" files in the project's
-  media folder).
+  media folder), except the forum section's two, `forum-feedback-tables.jpg`
+  and `forum-feedback-principles.jpg`: phone photos of the poster feedback,
+  re-encoded at 1200×900 with no metadata (no location, date or camera).
 - Link-preview image: `src/site/assets/southern-highlands-data-centres-og.png`
   (1200×630), rendered from the page's own fonts and copy, in the partners'
   colours. It shows the headline, a forum photo and the hero circle, each as
@@ -639,8 +642,9 @@ completed" on `/projects`:
   wherever residents were asked"; their lead reads "Residents split three
   ways on whether a data centre belongs here. But all three groups back the
   same terms for future development. Those terms came up in the small
-  groups, the priority vote and the open conversation. Residents turned them
-  into seven principles. Meeting them would not mean a yes." The finding is
+  groups, the priority vote and the open conversation. The project team
+  drafted seven principles from them. Meeting them would not mean a yes."
+  The finding is
   that all three groups back the same terms, and the last line keeps a no
   open. The cards' evidence rows show where the terms came up: the small
   groups, the priority vote and the open conversation.
@@ -654,6 +658,21 @@ completed" on `/projects`:
   gives the project's aim in plain words: residents helped set the terms for
   future development, to make the wrong kind less likely and the right kind
   more likely.
+- The vote's caption says the project team drafted the 13 conditions to
+  reflect the range of views, based on needs and priorities the community
+  had already shared at the Highlands Homegrown Economy opportunity mapping
+  workshop in 2025, and drawing on research from around the world and local
+  interviews.
+- "How the community shaped the model", after the open conversation, gives
+  the project team's account of the forum: the team drafted seven principles
+  and an approach (the Why, How, What and Who of the draft model) from the
+  preliminary results; residents gave feedback on posters that asked four
+  questions, given as the posters asked them; and the feedback led to three
+  updates. Two photos follow the questions, in the page's two-photo row:
+  residents at the tables, and the notes on the draft principles (hands, not
+  faces). It calls the model "the draft model", as the rest of the page
+  does, and links once to the partners' project page for it. The principles'
+  lead agrees with it: the project team drafted the principles.
 - What happens next says what the project team is writing (a full report
   and a handbook, so other communities can run the same process) and what
   happened at the forum, with the representatives pictured below and named
