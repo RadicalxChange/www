@@ -84,5 +84,6 @@
 /wp-content/uploads/2020/02/RXC-Chapter-Meetup-Guidelines-July-2019.pdf /community/code-of-conduct
 /wp-content/uploads/2020/02/Privacy-Policy.docx /privacy-policy
 
-# Southern Highlands data centres: the second version became the page
-/southern-highlands-data-centres/b/ /southern-highlands-data-centres/
+# Southern Highlands data centres: the page's old address, and the retired second version's, go to its new one
+/southern-highlands-data-centres/ /a-better-model-data-center/
+/southern-highlands-data-centres/* /a-better-model-data-center/

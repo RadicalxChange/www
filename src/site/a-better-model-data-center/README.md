@@ -1,4 +1,4 @@
-# /southern-highlands-data-centres — Southern Highlands data centre pilot
+# /a-better-model-data-center — Southern Highlands data centre pilot
 
 Standalone single-page microsite presenting the results of the Southern
 Highlands data centre pilot ("A Better Model for Data Centres"),
@@ -68,11 +68,12 @@ first button goes to the small groups, the second to "What happens next".
 ## Unlisted
 
 The page is unlisted for now. While it was, two versions were compared:
-version A at this address and version B at
-`/southern-highlands-data-centres/b/`. Version B, which opens on the
-principles, was kept and moved here. Version A, which opened on the open
-conversation, was retired; the repo's history has it. `src/site/_redirects`
-sends the old `b/` address here.
+version A at the page's first address, `/southern-highlands-data-centres/`,
+and version B at `/southern-highlands-data-centres/b/`. Version B, which
+opens on the principles, was kept. Version A, which opened on the open
+conversation, was retired; the repo's history has it. The page has since
+moved to `/a-better-model-data-center/`, and `src/site/_redirects` sends
+both old addresses here in one step.
 
 The page carries `<meta name="robots" content="noindex">`, and
 `eleventyExcludeFromCollections: true` keeps it out of the sitemap. Nothing
@@ -90,7 +91,7 @@ completed" on `/projects`:
           <p class="num"><mark>92%</mark></p>
           <p class="claim">agreed the community should have a meaningful say in whether and under what conditions major data centres proceed, though residents were far apart on the risks of a data centre.</p>
           <p class="where">Southern Highlands data centres. 157 people cast 4,823 votes on Pol.is and added 146 statements, and 37 ranked 13 conditions with quadratic voting. With Highlands Homegrown Economy, Regen Labs and BWD Strategic, September to October 2026.</p>
-          <a class="more" href="/southern-highlands-data-centres/">Read the results</a>
+          <a class="more" href="/a-better-model-data-center/">Read the results</a>
         </div>
         <div class="visual"><svg data-field="southern-highlands-data-centres" viewBox="0 0 160 160" aria-hidden="true"></svg></div>
       </article>
