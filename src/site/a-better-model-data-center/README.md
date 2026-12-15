@@ -73,7 +73,9 @@ and version B at `/southern-highlands-data-centres/b/`. Version B, which
 opens on the principles, was kept. Version A, which opened on the open
 conversation, was retired; the repo's history has it. The page has since
 moved to `/a-better-model-data-center/`, and `src/site/_redirects` sends
-both old addresses here in one step.
+both old addresses here in one step. The rules are forced (`301!`): the
+host keeps files from earlier builds, and an ordinary rule doesn't apply
+where a file exists, so the old addresses would still serve old copies.
 
 The page carries `<meta name="robots" content="noindex">`, and
 `eleventyExcludeFromCollections: true` keeps it out of the sitemap. Nothing

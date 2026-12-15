@@ -84,6 +84,7 @@
 /wp-content/uploads/2020/02/RXC-Chapter-Meetup-Guidelines-July-2019.pdf /community/code-of-conduct
 /wp-content/uploads/2020/02/Privacy-Policy.docx /privacy-policy
 
-# Southern Highlands data centres: the page's old address, and the retired second version's, go to its new one
-/southern-highlands-data-centres/ /a-better-model-data-center/
-/southern-highlands-data-centres/* /a-better-model-data-center/
+# Southern Highlands data centres: the page's old address, and the retired second version's, go to its new one.
+# Forced (301!): files from earlier builds stay on the host, and an ordinary rule doesn't apply where a file exists.
+/southern-highlands-data-centres/ /a-better-model-data-center/ 301!
+/southern-highlands-data-centres/* /a-better-model-data-center/ 301!
