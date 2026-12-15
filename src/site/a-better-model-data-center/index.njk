@@ -1,5 +1,5 @@
 ---
-permalink: /southern-highlands-data-centres/index.html
+permalink: /a-better-model-data-center/index.html
 eleventyExcludeFromCollections: true
 ---
 {% raw %}
@@ -12,7 +12,7 @@ eleventyExcludeFromCollections: true
 <meta property="og:type" content="website">
 <meta property="og:title" content="What Southern Highlands residents said about data centres">
 <meta property="og:description" content="Results from the Southern Highlands data centre pilot, September to October 2026: three groups, the terms they share, and what residents want most.">
-<meta property="og:url" content="https://www.radicalxchange.org/southern-highlands-data-centres/">
+<meta property="og:url" content="https://www.radicalxchange.org/a-better-model-data-center/">
 <meta property="og:site_name" content="RadicalxChange">
 <meta property="og:image" content="https://www.radicalxchange.org/assets/southern-highlands-data-centres-og.png">
 <meta property="og:image:secure_url" content="https://www.radicalxchange.org/assets/southern-highlands-data-centres-og.png">
@@ -25,7 +25,7 @@ eleventyExcludeFromCollections: true
 <meta name="twitter:description" content="Results from the Southern Highlands data centre pilot, September to October 2026: three groups, the terms they share, and what residents want most.">
 <meta name="twitter:image" content="https://www.radicalxchange.org/assets/southern-highlands-data-centres-og.png">
 <meta name="twitter:image:alt" content="What Southern Highlands residents said about data centres. Beside it, the full hall at the report-back forum in Mittagong, and a circle that reads: more than 3 in 4 in all three groups want a say in whether and how data centres proceed.">
-<link rel="canonical" href="https://www.radicalxchange.org/southern-highlands-data-centres/">
+<link rel="canonical" href="https://www.radicalxchange.org/a-better-model-data-center/">
 <link rel="icon" type="image/png" href="/images/logos/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1076,6 +1076,30 @@ footer{background:var(--navy);color:#fff}
 .mdl-photos{margin:0 0 40px}
 .mdl-photos figure:first-child img{object-position:50% 58%}
 .mdl-photos figure:last-child img{object-position:50% 22%}
+/* ---------- one text measure ----------
+   Running text below the hero shares one measure, 48.75rem, so on a wide screen it ends about where the middle card
+   ends in the page's rows of three. A fold or box of text, or a row with a mark before its text, takes the measure
+   as a whole, so its text ends at the same edge. Text in a card or column narrower than the measure fills it. These
+   rules override the widths set block by block above. From 901px up, running text breaks as late as it can, so
+   lines fill before they wrap; headings and the hero keep balance and pretty. */
+:root{--measure:48.75rem}
+.threads-leads,.threads-lead,.threads-note,
+.lead-row .deal-lead,.voices-also,
+.how p.cap,.finding,.qv-cap,.qv-echo,
+.map-top .map-lead,.gdesc,.small-note,#groups .cons,#groups .cons p,details.terms,.terms .rest-lead,
+.mdl-in,.mdl-ups,.mdl-end,
+.next .np,.next .reps-cap,
+.indep,.indep .big,.indep-more,details.fine,.arow p{max-width:var(--measure)}
+@media (min-width:901px){
+  /* the vote's explainer starts at the left edge like every other paragraph; the cost squares sit beside it */
+  .how{grid-template-columns:minmax(0,var(--measure)) minmax(max-content,1fr)}
+  .how .costs{grid-column:2;grid-row:1;justify-self:center}
+  .deal-lead,.threads-lead,.tc-prin p,.tc-ev dd,.who,.flow2 p,.qv .t,.gdesc,.mdl-asks li,.mdl-ups li,.asks-lead,.indep .big{text-wrap:wrap}
+}
+@media (min-width:62.01em){
+  /* the seventh principle's box spans the first two cards above it (20px is the cards' gap) */
+  .tseventh{max-width:calc((200% - 20px)/3)}
+}
 </style>
 </head>
 <body>

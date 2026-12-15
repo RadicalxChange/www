@@ -1,4 +1,4 @@
-# /southern-highlands-data-centres — Southern Highlands data centre pilot
+# /a-better-model-data-center — Southern Highlands data centre pilot
 
 Standalone single-page microsite presenting the results of the Southern
 Highlands data centre pilot ("A Better Model for Data Centres"),
@@ -68,11 +68,14 @@ first button goes to the small groups, the second to "What happens next".
 ## Unlisted
 
 The page is unlisted for now. While it was, two versions were compared:
-version A at this address and version B at
-`/southern-highlands-data-centres/b/`. Version B, which opens on the
-principles, was kept and moved here. Version A, which opened on the open
-conversation, was retired; the repo's history has it. `src/site/_redirects`
-sends the old `b/` address here.
+version A at the page's first address, `/southern-highlands-data-centres/`,
+and version B at `/southern-highlands-data-centres/b/`. Version B, which
+opens on the principles, was kept. Version A, which opened on the open
+conversation, was retired; the repo's history has it. The page has since
+moved to `/a-better-model-data-center/`, and `src/site/_redirects` sends
+both old addresses here in one step. The rules are forced (`301!`): the
+host keeps files from earlier builds, and an ordinary rule doesn't apply
+where a file exists, so the old addresses would still serve old copies.
 
 The page carries `<meta name="robots" content="noindex">`, and
 `eleventyExcludeFromCollections: true` keeps it out of the sitemap. Nothing
@@ -90,7 +93,7 @@ completed" on `/projects`:
           <p class="num"><mark>92%</mark></p>
           <p class="claim">agreed the community should have a meaningful say in whether and under what conditions major data centres proceed, though residents were far apart on the risks of a data centre.</p>
           <p class="where">Southern Highlands data centres. 157 people cast 4,823 votes on Pol.is and added 146 statements, and 37 ranked 13 conditions with quadratic voting. With Highlands Homegrown Economy, Regen Labs and BWD Strategic, September to October 2026.</p>
-          <a class="more" href="/southern-highlands-data-centres/">Read the results</a>
+          <a class="more" href="/a-better-model-data-center/">Read the results</a>
         </div>
         <div class="visual"><svg data-field="southern-highlands-data-centres" viewBox="0 0 160 160" aria-hidden="true"></svg></div>
       </article>
@@ -235,24 +238,34 @@ completed" on `/projects`:
   375px phone. Headless Chrome takes `--blink-settings=defaultFontSize=20`,
   but its window will not go narrower than about 500px, so check the phone
   in a browser's device emulation.
-- Every section opens with its heading and its text underneath, at a reading
-  width of about 46rem. "How it worked" puts who took part and the list of who
-  did what on the left, and the two presenters' photos on the right. "What
-  happens next" puts the asks beside the text, centred against it. Its text
-  and the asks' opening line are 1.18rem, the section leads' size, and the
-  text column is 1.5 times the asks' width, with lines capped at 40rem, so
-  the asks fill about two thirds to three quarters of the text's height at
-  the test sizes.
-  Each stacks to one column at 900px and under. After a wording change,
-  check these at 1728×966 with 20px text and at 1024px, for a column left
-  half empty.
+- Every section opens with its heading and its text underneath, at the
+  page's one text measure (below). "How it worked" puts who took part and
+  the list of who did what on the left, and the two presenters' photos on
+  the right. "What happens next" puts the asks beside the text, centred
+  against it. Its text and the asks' opening line are 1.18rem, the section
+  leads' size, and the text column is 1.5 times the asks' width, with its
+  lines filling it, so the two sides come out about the same height at the
+  test sizes. Each stacks to one column at 900px and under. After a wording
+  change, check these at 1728×966 with 20px text and at 1024px, for a column
+  left half empty.
+- One text measure. Running text below the hero shares one measure,
+  `--measure` (48.75rem), so on a wide screen it ends about where the middle
+  card ends in the rows of three. Section leads, notes, the vote's
+  explainer, the statements and notes folds and the About box all take it,
+  so their text ends at the same place; text in a card or a column narrower
+  than the measure fills it. The block at the end of the style sheet sets it
+  and overrides the older widths set block by block. From 901px up, running
+  text breaks as late as it can, so lines fill before they wrap and a
+  paragraph may end on one word; headings and the hero keep balance and
+  pretty.
 - The principles band under the hero opens with the forum photo, then three
   cards, one per heading of the model. The cards share rows, so each kind of
   evidence lines up across them, and stack to one column under 62em (in em,
   so a larger default text size stacks them sooner). Each card gives its
   evidence in the page's order: small groups, priority vote, open
-  conversation. Respect diversity runs under them as a slim bar, and the
-  not-consent note under that, in quiet type.
+  conversation. Respect diversity runs under the first two cards as a slim
+  bar (full width when the cards stack), and the not-consent note under
+  that, in quiet type.
 - How it worked is one list: the 48 invited delegates, with the 10 small
   groups and the 37 who voted indented inside their sessions; the 157 in the
   open conversation alongside; the 160+ at the forum where both came
