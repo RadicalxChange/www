@@ -265,7 +265,9 @@ completed" on `/projects`:
 
 - Photos: `src/site/assets/southern-highlands/forum-*.jpg`, web-sized copies
   of the forum photos by John Swainston (the "JDS" files in the project's
-  media folder).
+  media folder), except the forum section's two, `forum-feedback-tables.jpg`
+  and `forum-feedback-principles.jpg`: phone photos of the poster feedback,
+  re-encoded at 1200×900 with no metadata (no location, date or camera).
 - Link-preview image: `src/site/assets/southern-highlands-data-centres-og.png`
   (1200×630), rendered from the page's own fonts and copy, in the partners'
   colours. It shows the headline, a forum photo and the hero circle, each as
@@ -666,7 +668,9 @@ completed" on `/projects`:
   and an approach (the Why, How, What and Who of the draft model) from the
   preliminary results; residents gave feedback on posters that asked four
   questions, given as the posters asked them; and the feedback led to three
-  updates. It calls the model "the draft model", as the rest of the page
+  updates. Two photos follow the questions, in the page's two-photo row:
+  residents at the tables, and the notes on the draft principles (hands, not
+  faces). It calls the model "the draft model", as the rest of the page
   does, and links once to the partners' project page for it. The principles'
   lead agrees with it: the project team drafted the principles.
 - What happens next says what the project team is writing (a full report
