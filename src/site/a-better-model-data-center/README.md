@@ -238,24 +238,34 @@ completed" on `/projects`:
   375px phone. Headless Chrome takes `--blink-settings=defaultFontSize=20`,
   but its window will not go narrower than about 500px, so check the phone
   in a browser's device emulation.
-- Every section opens with its heading and its text underneath, at a reading
-  width of about 46rem. "How it worked" puts who took part and the list of who
-  did what on the left, and the two presenters' photos on the right. "What
-  happens next" puts the asks beside the text, centred against it. Its text
-  and the asks' opening line are 1.18rem, the section leads' size, and the
-  text column is 1.5 times the asks' width, with lines capped at 40rem, so
-  the asks fill about two thirds to three quarters of the text's height at
-  the test sizes.
-  Each stacks to one column at 900px and under. After a wording change,
-  check these at 1728×966 with 20px text and at 1024px, for a column left
-  half empty.
+- Every section opens with its heading and its text underneath, at the
+  page's one text measure (below). "How it worked" puts who took part and
+  the list of who did what on the left, and the two presenters' photos on
+  the right. "What happens next" puts the asks beside the text, centred
+  against it. Its text and the asks' opening line are 1.18rem, the section
+  leads' size, and the text column is 1.5 times the asks' width, with its
+  lines filling it, so the two sides come out about the same height at the
+  test sizes. Each stacks to one column at 900px and under. After a wording
+  change, check these at 1728×966 with 20px text and at 1024px, for a column
+  left half empty.
+- One text measure. Running text below the hero shares one measure,
+  `--measure` (48.75rem), so on a wide screen it ends about where the middle
+  card ends in the rows of three. Section leads, notes, the vote's
+  explainer, the statements and notes folds and the About box all take it,
+  so their text ends at the same place; text in a card or a column narrower
+  than the measure fills it. The block at the end of the style sheet sets it
+  and overrides the older widths set block by block. From 901px up, running
+  text breaks as late as it can, so lines fill before they wrap and a
+  paragraph may end on one word; headings and the hero keep balance and
+  pretty.
 - The principles band under the hero opens with the forum photo, then three
   cards, one per heading of the model. The cards share rows, so each kind of
   evidence lines up across them, and stack to one column under 62em (in em,
   so a larger default text size stacks them sooner). Each card gives its
   evidence in the page's order: small groups, priority vote, open
-  conversation. Respect diversity runs under them as a slim bar, and the
-  not-consent note under that, in quiet type.
+  conversation. Respect diversity runs under the first two cards as a slim
+  bar (full width when the cards stack), and the not-consent note under
+  that, in quiet type.
 - How it worked is one list: the 48 invited delegates, with the 10 small
   groups and the 37 who voted indented inside their sessions; the 157 in the
   open conversation alongside; the 160+ at the forum where both came
