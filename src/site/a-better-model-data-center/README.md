@@ -75,8 +75,7 @@ wording follows the page's. Its drawing shows the pilot's three opinion
 groups, one dot per person (`data-groups="44,47,13"`), in the order of the
 page's groups; `data-field="southern-highlands-data-centres"`, the page's
 first address, seeds it. The page is open to search engines and in the
-sitemap. The home page and `/projects` still list the pilot under "In the
-field now", with a link to the partners' project page.
+sitemap.
 
 Before it was listed, two versions were compared: version A at the page's
 first address, `/southern-highlands-data-centres/`, and version B at
