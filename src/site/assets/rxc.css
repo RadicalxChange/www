@@ -109,9 +109,9 @@ nav.primary a:hover{text-decoration:underline;text-underline-offset:.35em}
 .tools td a{color:var(--ink);text-underline-offset:.25em}
 .tools .foot{margin-top:1.25rem}
 
-/* Partners */
+/* Partners: the flex row keeps each name on one line where it fits; a name wider than the column wraps, in even lines, instead of widening the page */
 .partners ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem 2rem;font-family:var(--display);font-size:1.05rem;font-weight:500;color:var(--ink)}
-.partners li{white-space:nowrap}
+.partners li{text-wrap:balance}
 .partners p{max-width:var(--measure);color:var(--quiet);font-size:1.05rem}
 
 /* Latest */
