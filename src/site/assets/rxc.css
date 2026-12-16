@@ -162,15 +162,12 @@ footer .legal a:hover{text-decoration:underline}
 footer .legal ul{display:flex;gap:1.25rem}
 
 @media (max-width:960px){
-  nav.primary{display:none}
-  .mnav{display:block;position:static}
-  .bar{position:relative}
   .hero .wrap{grid-template-columns:1fr}
   .hero h1{max-width:none}
   .results{grid-template-columns:1fr}
   .latest,.wrap.field{grid-template-columns:1fr}
   .next dl{grid-template-columns:1fr 1fr}
-  footer .cols{grid-template-columns:1fr 1fr}
+  footer .cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   footer .cols > div:first-child{grid-column:1/-1}
 }
 @media (max-width:640px){
@@ -182,7 +179,8 @@ footer .legal ul{display:flex;gap:1.25rem}
   .tools th,.tools td{border:0;padding:.15rem 0;width:auto}
   .tools td.tried,.tools td.with{width:auto}
   .next dl{grid-template-columns:1fr}
-  footer .cols{grid-template-columns:1fr}
+  /* minmax(0,1fr): the column may be narrower than the signup form's natural width, as on 320px phones */
+  footer .cols{grid-template-columns:minmax(0,1fr)}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
@@ -332,7 +330,8 @@ body>div.grid,body>section.grid,body>main.grid{max-width:var(--wrap);margin-left
 /* mobile header: keep the menu button inside the bar */
 .mnav{display:none;align-items:center}
 .mnav summary{display:inline-flex;align-items:center;height:2.5rem;padding:0 .9rem;margin:0;line-height:1}
-@media (max-width:960px){.mnav{display:flex}.bar .wrap{min-height:3.75rem;padding-top:.5rem;padding-bottom:.5rem}}
+/* the menu button takes over at 960px, or at 60em when the text is larger than standard, before the full nav runs out of room */
+@media (max-width:960px),(max-width:60em){nav.primary{display:none}.mnav{display:flex;position:static}.bar{position:relative}.bar .wrap{min-height:3.75rem;padding-top:.5rem;padding-bottom:.5rem}}
 /* small screens: let long titles and metadata wrap */
 @media (max-width:640px){
   .list .meta,.live .status,.live .place,.chapters .meta,.posts .meta{white-space:normal}
