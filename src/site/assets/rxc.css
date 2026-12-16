@@ -301,7 +301,12 @@ img,video,iframe{max-width:100%}
 .article .related a{font-family:var(--display);font-weight:600;font-size:1.05rem;line-height:1.3;text-decoration:none}
 .article .related a:hover{text-decoration:underline}
 .article .related span{display:block;font-family:var(--display);font-size:.9rem;color:var(--quiet);margin-top:.2rem}
-@media (max-width:960px){.article .wrap{grid-template-columns:1fr}.article aside{position:static}.article .related ul{grid-template-columns:1fr}}
+@media (max-width:960px){.article .wrap{grid-template-columns:minmax(0,1fr)}.article aside{position:static}.article .related ul{grid-template-columns:1fr}}
+/* long URLs break instead of widening the page; markdown tables sit in a box that scrolls sideways when they are wider than the column */
+.article .wrap{overflow-wrap:break-word}
+.table-scroll{overflow-x:auto}
+/* the table's own 1rem size, so the space above the box (1.1em) is the space the table had */
+.prose .table-scroll{font-size:1rem}
 
 /* ---- legacy pages awaiting a template port (events, vision, fellowship, speakers, team/board popups) ---- */
 .bg-golden-fizz{background:var(--paper)!important}

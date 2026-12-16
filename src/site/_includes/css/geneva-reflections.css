@@ -304,6 +304,10 @@
 
 .geneva .gr-table-wrap {
   overflow-x: auto;
+  /* the screen-reader-only labels in the table headers are positioned: this
+     box has to be their containing block, or they escape its scrolling and
+     widen the page on phones */
+  position: relative;
 }
 .geneva .gr-table {
   width: 100%;

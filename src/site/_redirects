@@ -88,3 +88,7 @@
 # Forced (301!): files from earlier builds stay on the host, and an ordinary rule doesn't apply where a file exists.
 /southern-highlands-data-centres/ /a-better-model-data-center/ 301!
 /southern-highlands-data-centres/* /a-better-model-data-center/ 301!
+
+# Wiki contributor docs: kept in the repo for GitHub readers, not built into the site.
+# Forced (301!) for the same reason: their old files stay on the host.
+/wiki/_contributing/* https://github.com/RadicalxChange/www/tree/main/src/site/wiki/_contributing 301!
