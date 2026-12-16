@@ -49,6 +49,17 @@ module.exports = function (config) {
     .use(require("markdown-it-footnote"));
   markdown.renderer.rules.footnote_block_open = () => `<hr/>\n<ol>\n`;
   markdown.renderer.rules.footnote_block_close = () => `</ol>\n`;
+  // Wrap tables in a box that scrolls sideways (.table-scroll in rxc.css), so
+  // a table wider than a phone doesn't widen the page. The table keeps its
+  // own markup and semantics.
+  const renderToken = (tokens, idx, options, env, self) =>
+    self.renderToken(tokens, idx, options);
+  const tableOpen = markdown.renderer.rules.table_open || renderToken;
+  const tableClose = markdown.renderer.rules.table_close || renderToken;
+  markdown.renderer.rules.table_open = (tokens, idx, options, env, self) =>
+    `<div class="table-scroll">\n` + tableOpen(tokens, idx, options, env, self);
+  markdown.renderer.rules.table_close = (tokens, idx, options, env, self) =>
+    tableClose(tokens, idx, options, env, self) + `</div>\n`;
   config.setLibrary("md", markdown);
   config.addFilter("markdown", (value) => markdown.render(value));
   config.addFilter("latex", (content) => {

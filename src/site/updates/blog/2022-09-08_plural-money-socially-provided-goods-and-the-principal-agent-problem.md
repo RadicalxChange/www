@@ -20,6 +20,7 @@ In short, distributions of goods by decree, or by market, are inefficient and wo
 
 <div class="html">
 <figure>
+<div class="table-scroll">
 <table class="w-full">
   <tr>
     <th></th>
@@ -37,6 +38,7 @@ In short, distributions of goods by decree, or by market, are inefficient and wo
     <td>Empowering whoever can print money</td>
   </tr>
 </table>
+</div>
 </figure>
 </div>
 

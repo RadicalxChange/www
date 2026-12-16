@@ -1,11 +1,14 @@
+/* The list runs down in columns that wrap at this height. It is in rem so it
+   grows with the browser's text size: with larger text the list keeps its
+   three or four columns instead of wrapping into more that run past the window. */
 .chapters_list {
   @screen lg {
-    min-height: 1440px;
-    height: calc(1920px - 100vw);
+    min-height: 90rem;
+    height: calc(120rem - 100vw);
   }
 
   @screen xl {
-    min-height: 960px;
-    height: calc(2048px - 100vw);
+    min-height: 60rem;
+    height: calc(128rem - 100vw);
   }
 }
